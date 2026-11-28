@@ -171,14 +171,37 @@ static void FeebasSeedRng(u16 seed)
     sFeebasRngValue = seed;
 }
 
+// Pokémon Emerald Champions: an encounter table can carry its own odds per slot (the "chance"
+// values in src/data/wild_encounters.json, in percent, adding up to 100), so a table is not tied
+// to the fixed 20/20/10/10/10/10/5/5/4/4/1/1 slots. Returns the slot for a roll from 0 to 99.
+// Tables without their own odds (slotChances is NULL) keep the usual odds for their kind of table.
+STATIC_ASSERT(ENCOUNTER_CHANCE_LAND_MONS_TOTAL == 100, OwnSlotChancesNeedLandRollsFrom0To99);
+STATIC_ASSERT(ENCOUNTER_CHANCE_WATER_MONS_TOTAL == 100, OwnSlotChancesNeedWaterRollsFrom0To99);
+STATIC_ASSERT(ENCOUNTER_CHANCE_ROCK_SMASH_MONS_TOTAL == 100, OwnSlotChancesNeedRockSmashRollsFrom0To99);
+STATIC_ASSERT(ENCOUNTER_CHANCE_FISHING_MONS_TOTAL == 100, OwnSlotChancesNeedFishingRollsFrom0To99);
+u32 GetWildMonSlotFromOwnChances(const u8 *slotChances, u32 slotCount, u32 roll)
+{
+    u32 i, ceiling = 0;
+
+    for (i = 0; i < slotCount - 1; i++)
+    {
+        ceiling += slotChances[i];
+        if (roll < ceiling)
+            break;
+    }
+    return i;
+}
+
 // NUM_LAND_MONS_ENCOUNTER_SLOTS
-u32 ChooseWildMonIndex_Land(void)
+u32 ChooseWildMonIndex_Land(const struct WildPokemonInfo *wildMonInfo) // Pokémon Emerald Champions: takes the table
 {
     u8 wildMonIndex = 0;
     bool8 swap = FALSE;
     u8 rand = Random() % ENCOUNTER_CHANCE_LAND_MONS_TOTAL;
 
-    if (rand < ENCOUNTER_CHANCE_LAND_MONS_SLOT_0)
+    if (wildMonInfo != NULL && wildMonInfo->slotChances != NULL) // Pokémon Emerald Champions: the table's own odds
+        wildMonIndex = GetWildMonSlotFromOwnChances(wildMonInfo->slotChances, NUM_LAND_MONS_ENCOUNTER_SLOTS, rand);
+    else if (rand < ENCOUNTER_CHANCE_LAND_MONS_SLOT_0)
         wildMonIndex = 0;
     else if (rand >= ENCOUNTER_CHANCE_LAND_MONS_SLOT_0 && rand < ENCOUNTER_CHANCE_LAND_MONS_SLOT_1)
         wildMonIndex = 1;
@@ -245,13 +268,15 @@ u8 GetLandEncounterSlotForMatchCall(void)
 }
 
 // NUM_WATER_MONS_ENCOUNTER_SLOTS
-u32 ChooseWildMonIndex_Water(void)
+u32 ChooseWildMonIndex_Water(const struct WildPokemonInfo *wildMonInfo) // Pokémon Emerald Champions: takes the table
 {
     u32 wildMonIndex = 0;
     bool8 swap = FALSE;
     u8 rand = Random() % ENCOUNTER_CHANCE_WATER_MONS_TOTAL;
 
-    if (rand < ENCOUNTER_CHANCE_WATER_MONS_SLOT_0)
+    if (wildMonInfo != NULL && wildMonInfo->slotChances != NULL) // Pokémon Emerald Champions: the table's own odds
+        wildMonIndex = GetWildMonSlotFromOwnChances(wildMonInfo->slotChances, NUM_WATER_MONS_ENCOUNTER_SLOTS, rand);
+    else if (rand < ENCOUNTER_CHANCE_WATER_MONS_SLOT_0)
         wildMonIndex = 0;
     else if (rand >= ENCOUNTER_CHANCE_WATER_MONS_SLOT_0 && rand < ENCOUNTER_CHANCE_WATER_MONS_SLOT_1)
         wildMonIndex = 1;
@@ -291,13 +316,15 @@ u8 GetWaterEncounterSlotForMatchCall(void)
 
 
 // NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS
-u32 ChooseWildMonIndex_Rocks(void)
+u32 ChooseWildMonIndex_Rocks(const struct WildPokemonInfo *wildMonInfo) // Pokémon Emerald Champions: takes the table
 {
     u32 wildMonIndex = 0;
     bool8 swap = FALSE;
     u8 rand = Random() % ENCOUNTER_CHANCE_ROCK_SMASH_MONS_TOTAL;
 
-    if (rand < ENCOUNTER_CHANCE_ROCK_SMASH_MONS_SLOT_0)
+    if (wildMonInfo != NULL && wildMonInfo->slotChances != NULL) // Pokémon Emerald Champions: the table's own odds
+        wildMonIndex = GetWildMonSlotFromOwnChances(wildMonInfo->slotChances, NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS, rand);
+    else if (rand < ENCOUNTER_CHANCE_ROCK_SMASH_MONS_SLOT_0)
         wildMonIndex = 0;
     else if (rand >= ENCOUNTER_CHANCE_ROCK_SMASH_MONS_SLOT_0 && rand < ENCOUNTER_CHANCE_ROCK_SMASH_MONS_SLOT_1)
         wildMonIndex = 1;
@@ -351,9 +378,15 @@ u32 GetFishingSlotFromRoll(u32 roll)
     return i;
 }
 
-static u32 ChooseWildMonIndex_Fishing(u8 rod)
+static u32 ChooseWildMonIndex_Fishing(const struct WildPokemonInfo *wildMonInfo, u8 rod)
 {
-    u32 wildMonIndex = GetFishingSlotFromRoll(Random() % ENCOUNTER_CHANCE_FISHING_MONS_TOTAL);
+    u32 roll = Random() % ENCOUNTER_CHANCE_FISHING_MONS_TOTAL;
+    u32 wildMonIndex;
+
+    if (wildMonInfo != NULL && wildMonInfo->slotChances != NULL) // The table's own odds
+        wildMonIndex = GetWildMonSlotFromOwnChances(wildMonInfo->slotChances, NUM_FISHING_MONS_ENCOUNTER_SLOTS, roll);
+    else
+        wildMonIndex = GetFishingSlotFromRoll(roll);
 
     if (LURE_STEP_COUNT != 0 && (Random() % 10 < 2))
         wildMonIndex = NUM_FISHING_MONS_ENCOUNTER_SLOTS - 1 - wildMonIndex;
@@ -537,7 +570,7 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         if (OW_STORM_DRAIN >= GEN_8 && TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_WATER, ABILITY_STORM_DRAIN, &wildMonIndex, NUM_LAND_MONS_ENCOUNTER_SLOTS))
             break;
 
-        wildMonIndex = ChooseWildMonIndex_Land();
+        wildMonIndex = ChooseWildMonIndex_Land(wildMonInfo); // Pokémon Emerald Champions: the table can carry its own odds
         break;
     case WILD_AREA_WATER:
         if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_STEEL, ABILITY_MAGNET_PULL, &wildMonIndex, NUM_WATER_MONS_ENCOUNTER_SLOTS))
@@ -553,10 +586,10 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         if (OW_STORM_DRAIN >= GEN_8 && TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_WATER, ABILITY_STORM_DRAIN, &wildMonIndex, NUM_WATER_MONS_ENCOUNTER_SLOTS))
             break;
 
-        wildMonIndex = ChooseWildMonIndex_Water();
+        wildMonIndex = ChooseWildMonIndex_Water(wildMonInfo); // Pokémon Emerald Champions
         break;
     case WILD_AREA_ROCKS:
-        wildMonIndex = ChooseWildMonIndex_Rocks();
+        wildMonIndex = ChooseWildMonIndex_Rocks(wildMonInfo); // Pokémon Emerald Champions
         break;
     default:
     case WILD_AREA_FISHING:
@@ -577,7 +610,7 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
 // Pokémon Emerald Champions: not static, so test/fishing.c can call it.
 u16 GenerateFishingWildMon(const struct WildPokemonInfo *wildMonInfo, u8 rod)
 {
-    u8 wildMonIndex = ChooseWildMonIndex_Fishing(rod);
+    u8 wildMonIndex = ChooseWildMonIndex_Fishing(wildMonInfo, rod);
     enum Species wildMonSpecies = wildMonInfo->wildPokemon[wildMonIndex].species;
     u8 level = ChooseWildMonLevel(wildMonInfo->wildPokemon, wildMonIndex, WILD_AREA_FISHING);
 
@@ -987,22 +1020,22 @@ u16 GetLocalWildMon(bool8 *isWaterMon)
         return SPECIES_NONE;
     // Land Pokémon
     else if (landMonsInfo != NULL && waterMonsInfo == NULL)
-        return landMonsInfo->wildPokemon[ChooseWildMonIndex_Land()].species;
+        return landMonsInfo->wildPokemon[ChooseWildMonIndex_Land(landMonsInfo)].species; // Pokémon Emerald Champions: the table can carry its own odds
     // Water Pokémon
     else if (landMonsInfo == NULL && waterMonsInfo != NULL)
     {
         *isWaterMon = TRUE;
-        return waterMonsInfo->wildPokemon[ChooseWildMonIndex_Water()].species;
+        return waterMonsInfo->wildPokemon[ChooseWildMonIndex_Water(waterMonsInfo)].species; // Pokémon Emerald Champions: the table can carry its own odds
     }
     // Either land or water Pokémon
     if ((Random() % 100) < 80)
     {
-        return landMonsInfo->wildPokemon[ChooseWildMonIndex_Land()].species;
+        return landMonsInfo->wildPokemon[ChooseWildMonIndex_Land(landMonsInfo)].species; // Pokémon Emerald Champions: the table can carry its own odds
     }
     else
     {
         *isWaterMon = TRUE;
-        return waterMonsInfo->wildPokemon[ChooseWildMonIndex_Water()].species;
+        return waterMonsInfo->wildPokemon[ChooseWildMonIndex_Water(waterMonsInfo)].species; // Pokémon Emerald Champions: the table can carry its own odds
     }
 }
 
@@ -1018,7 +1051,7 @@ u16 GetLocalWaterMon(void)
         const struct WildPokemonInfo *waterMonsInfo = gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo;
 
         if (waterMonsInfo)
-            return waterMonsInfo->wildPokemon[ChooseWildMonIndex_Water()].species;
+            return waterMonsInfo->wildPokemon[ChooseWildMonIndex_Water(waterMonsInfo)].species; // Pokémon Emerald Champions: the table can carry its own odds
     }
     return SPECIES_NONE;
 }
