@@ -277,6 +277,7 @@ SINGLE_BATTLE_TEST("Berserker Gene confusion can be healed with used held items"
 
     GIVEN {
         ASSUME(gItemsInfo[ITEM_PERSIM_BERRY].holdEffect == HOLD_EFFECT_CURE_CONFUSION);
+        ASSUME(GetMoveEffect(MOVE_COVET) == EFFECT_STEAL_ITEM); // Pokémon Emerald Champions: Covet no longer steals, so this test is skipped
         PLAYER(SPECIES_WOBBUFFET) { Item(ITEM_BERSERK_GENE); }
         OPPONENT(SPECIES_WOBBUFFET) { Item(item); }
     } WHEN {
