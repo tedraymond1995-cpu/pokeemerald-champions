@@ -119,8 +119,27 @@ class WildEncounterAssembler:
                     macro_total_name = macro_base + group_name_mapping[-1] + "_TOTAL"
                     self.WriteLine()
     
-    def WriteMonInfos(self, name, mons, encounter_rate):
+    # Pokémon Emerald Champions: a table can carry its own odds per slot. Every mon of the table then
+    # has a "chance" (a whole number of percent, at least 1) and the chances add up to 100. Returns
+    # the list of chances, or None for a table that keeps the usual odds of its field type.
+    def GetOwnChances(self, name, mons, slot_count):
+        chances = [mon["chance"] for mon in mons if "chance" in mon]
+        if not chances:
+            return None
+        if len(chances) != len(mons):
+            raise Exception(f"{name}: {len(chances)} of {len(mons)} slots have a 'chance'. Give every slot one, or none.")
+        if slot_count is not None and len(mons) != slot_count:
+            raise Exception(f"{name}: a table with its own odds needs exactly {slot_count} slots, but it has {len(mons)}.")
+        for chance in chances:
+            if type(chance) is not int or chance < 1:
+                raise Exception(f"{name}: 'chance' must be a whole number of percent, at least 1 (found {chance!r}).")
+        if sum(chances) != 100:
+            raise Exception(f"{name}: the chances add up to {sum(chances)}, not 100.")
+        return chances
+
+    def WriteMonInfos(self, name, mons, encounter_rate, slot_count=None):
         info_name = name + "Info"
+        chances = self.GetOwnChances(name, mons, slot_count)
         self.WriteLine(f"const struct WildPokemon {name}[] =")
         self.WriteLine("{")
         for mon in mons:
@@ -131,7 +150,13 @@ class WildEncounterAssembler:
 
         self.WriteLine("};")
         self.WriteLine()
-        self.WriteLine(f"const struct WildPokemonInfo {info_name} = {{ {encounter_rate}, {name} }};")
+        if chances is not None:
+            # Pokémon Emerald Champions: the table's own odds per slot
+            self.WriteLine(f"const u8 {name}_Chances[] = {{ {', '.join(str(chance) for chance in chances)} }};")
+            self.WriteLine()
+            self.WriteLine(f"const struct WildPokemonInfo {info_name} = {{ {encounter_rate}, {name}, {name}_Chances }};")
+        else:
+            self.WriteLine(f"const struct WildPokemonInfo {info_name} = {{ {encounter_rate}, {name} }};")
         self.WriteLine()
     
     def WriteTerminator(self):
@@ -202,6 +227,11 @@ class WildEncounterAssembler:
 
     def WriteEncounters(self):
         wild_encounter_groups = self.json_data["wild_encounter_groups"]
+        # Pokémon Emerald Champions: how many slots each field type has, to check tables with their own odds
+        slot_counts = {}
+        for wild_encounter_group in wild_encounter_groups:
+            for field in wild_encounter_group.get("fields", []):
+                slot_counts[field["type"]] = len(field["encounter_rates"])
         for wild_encounter_group in wild_encounter_groups:
             headers = {}
             headers["label"] = wild_encounter_group["label"]
@@ -252,7 +282,7 @@ class WildEncounterAssembler:
                     mons = mons_entry["mons"]
 
                     mon_array_name = base_label + "_" + mon_type.title().replace("_", "")
-                    self.WriteMonInfos(mon_array_name, mons, encounter_rate)
+                    self.WriteMonInfos(mon_array_name, mons, encounter_rate, slot_counts.get(mon_type))
                     headers["data"][shared_label][time][mon_type] = mon_array_name + "Info"
                 self.WriteLine(f"#endif")
 

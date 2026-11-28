@@ -2520,7 +2520,7 @@ bool32 TryFindHiddenPokemon(void)
             }
             else
             {
-                species = gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo->wildPokemon[ChooseWildMonIndex_Land()].species;
+                species = gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo->wildPokemon[ChooseWildMonIndex_Land(gWildMonHeaders[headerId].encounterTypes[timeOfDay].landMonsInfo)].species; // Pokémon Emerald Champions: the table can carry its own odds
                 environment = ENCOUNTER_TYPE_LAND;
             }
             break;
@@ -2538,7 +2538,7 @@ bool32 TryFindHiddenPokemon(void)
                 }
                 else
                 {
-                    species = gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo->wildPokemon[ChooseWildMonIndex_Water()].species;
+                    species = gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo->wildPokemon[ChooseWildMonIndex_Water(gWildMonHeaders[headerId].encounterTypes[timeOfDay].waterMonsInfo)].species; // Pokémon Emerald Champions: the table can carry its own odds
                     environment = ENCOUNTER_TYPE_WATER;
 
                 }

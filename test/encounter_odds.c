@@ -1,0 +1,217 @@
+// Pokémon Emerald Champions: an encounter table can carry its own odds per slot (the "chance"
+// values in src/data/wild_encounters.json), so a table is not tied to the fixed
+// 20/20/10/10/10/10/5/5/4/4/1/1 slots. The owner's tables use simple schemes: two common
+// Pokémon and the same odds for everything else.
+#include "global.h"
+#include "test/test.h"
+#include "battle.h"
+#include "pokemon.h"
+#include "wild_encounter.h"
+#include "constants/maps.h"
+#include "constants/rtc.h"
+#include "constants/species.h"
+#include "constants/wild_encounter.h"
+
+struct ExpectedOdds
+{
+    u16 species;
+    u8 odds;
+};
+
+// 15% for the two commons, 10% for the rest, and the three Meowths share one 10%.
+static const struct ExpectedOdds sLittleGrotto[] =
+{
+    {SPECIES_SKITTY, 15},
+    {SPECIES_GLAMEOW, 15},
+    {SPECIES_SHINX, 10},
+    {SPECIES_ESPURR, 10},
+    {SPECIES_LITLEO, 10},
+    {SPECIES_SNEASEL, 10},
+    {SPECIES_SNEASEL_HISUI, 10},
+    {SPECIES_PURRLOIN, 10},
+    {SPECIES_MEOWTH, 4},
+    {SPECIES_MEOWTH_ALOLA, 3},
+    {SPECIES_MEOWTH_GALAR, 3},
+};
+
+// 10% for the two commons, 8% for the rest.
+static const struct ExpectedOdds sRoute101[] =
+{
+    {SPECIES_AZURILL, 10},
+    {SPECIES_CLEFFA, 10},
+    {SPECIES_FLABEBE, 8},
+    {SPECIES_IGGLYBUFF, 8},
+    {SPECIES_SNUBBULL, 8},
+    {SPECIES_FIDOUGH, 8},
+    {SPECIES_RALTS, 8},
+    {SPECIES_MIME_JR, 8},
+    {SPECIES_TOGEPI, 8},
+    {SPECIES_TINKATINK, 8},
+    {SPECIES_IMPIDIMP, 8},
+    {SPECIES_DEDENNE, 8},
+};
+
+static const struct WildPokemonInfo *GetLandTable(u32 mapGroup, u32 mapNum)
+{
+    u32 i;
+
+    for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
+    {
+        if (gWildMonHeaders[i].mapGroup == mapGroup && gWildMonHeaders[i].mapNum == mapNum)
+            return gWildMonHeaders[i].encounterTypes[TIME_OF_DAY_DEFAULT].landMonsInfo;
+    }
+    return NULL;
+}
+
+// How many of the 100 possible rolls give the species.
+static u32 GetOwnOdds(const struct WildPokemonInfo *info, u32 slotCount, enum Species species)
+{
+    u32 roll, odds = 0;
+
+    for (roll = 0; roll < 100; roll++)
+    {
+        u32 slot = GetWildMonSlotFromOwnChances(info->slotChances, slotCount, roll);
+
+        if (slot < slotCount && info->wildPokemon[slot].species == species)
+            odds++;
+    }
+    return odds;
+}
+
+// Fails unless the table gives exactly the expected Pokémon, with the expected odds, at one level.
+static void ExpectLandTable(const struct WildPokemonInfo *info, const struct ExpectedOdds *expected, u32 count, u32 level)
+{
+    u32 i, total = 0;
+
+    EXPECT(info != NULL);
+    EXPECT(info->slotChances != NULL);
+    for (i = 0; i < count; i++)
+    {
+        EXPECT_EQ(GetOwnOdds(info, NUM_LAND_MONS_ENCOUNTER_SLOTS, expected[i].species), expected[i].odds);
+        total += expected[i].odds;
+    }
+    // The expected odds cover all 100 rolls, so nothing else can be in the table.
+    EXPECT_EQ(total, 100);
+    for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
+    {
+        EXPECT_EQ(info->wildPokemon[i].minLevel, level);
+        EXPECT_EQ(info->wildPokemon[i].maxLevel, level);
+    }
+}
+
+static void ExpectOwnChancesAreValid(const struct WildPokemonInfo *info, u32 slotCount)
+{
+    u32 i, total = 0;
+
+    if (info == NULL || info->slotChances == NULL)
+        return;
+    for (i = 0; i < slotCount; i++)
+    {
+        EXPECT_GT(info->slotChances[i], 0);
+        EXPECT_NE(info->wildPokemon[i].species, SPECIES_NONE);
+        total += info->slotChances[i];
+    }
+    EXPECT_EQ(total, 100);
+}
+
+TEST("Encounter odds: a table's own chances decide the slot for every roll")
+{
+    static const u8 sLandChances[NUM_LAND_MONS_ENCOUNTER_SLOTS] = {8, 7, 15, 10, 10, 10, 10, 10, 10, 4, 3, 3};
+    static const u8 sWaterChances[NUM_WATER_MONS_ENCOUNTER_SLOTS] = {50, 20, 20, 9, 1};
+    u32 roll, i;
+    u8 landCounts[NUM_LAND_MONS_ENCOUNTER_SLOTS] = {0};
+    u8 waterCounts[NUM_WATER_MONS_ENCOUNTER_SLOTS] = {0};
+
+    for (roll = 0; roll < 100; roll++)
+    {
+        u32 landSlot = GetWildMonSlotFromOwnChances(sLandChances, NUM_LAND_MONS_ENCOUNTER_SLOTS, roll);
+        u32 waterSlot = GetWildMonSlotFromOwnChances(sWaterChances, NUM_WATER_MONS_ENCOUNTER_SLOTS, roll);
+
+        EXPECT_LT(landSlot, NUM_LAND_MONS_ENCOUNTER_SLOTS);
+        EXPECT_LT(waterSlot, NUM_WATER_MONS_ENCOUNTER_SLOTS);
+        landCounts[landSlot]++;
+        waterCounts[waterSlot]++;
+    }
+    for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
+        EXPECT_EQ(landCounts[i], sLandChances[i]);
+    for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
+        EXPECT_EQ(waterCounts[i], sWaterChances[i]);
+}
+
+TEST("Encounter odds: the Little Grotto has its locked cat table (15% Skitty and Glameow, 10% the rest, the Meowths share 10%)")
+{
+    const struct WildPokemonInfo *info = GetLandTable(MAP_GROUP(MAP_LITTLEROOT_TOWN_GROTTO), MAP_NUM(MAP_LITTLEROOT_TOWN_GROTTO));
+
+    ExpectLandTable(info, sLittleGrotto, ARRAY_COUNT(sLittleGrotto), 4);
+}
+
+TEST("Encounter odds: Route 101 has its locked Fairy table (10% Azurill and Cleffa, 8% the rest)")
+{
+    const struct WildPokemonInfo *info = GetLandTable(MAP_GROUP(MAP_ROUTE101), MAP_NUM(MAP_ROUTE101));
+
+    ExpectLandTable(info, sRoute101, ARRAY_COUNT(sRoute101), 3);
+}
+
+TEST("Encounter odds: every table with its own odds adds up to 100 and has no empty slot")
+{
+    u32 i;
+
+    for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
+    {
+        const struct WildEncounterTypes *types = &gWildMonHeaders[i].encounterTypes[TIME_OF_DAY_DEFAULT];
+
+        ExpectOwnChancesAreValid(types->landMonsInfo, NUM_LAND_MONS_ENCOUNTER_SLOTS);
+        ExpectOwnChancesAreValid(types->waterMonsInfo, NUM_WATER_MONS_ENCOUNTER_SLOTS);
+        ExpectOwnChancesAreValid(types->rockSmashMonsInfo, NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS);
+        ExpectOwnChancesAreValid(types->fishingMonsInfo, NUM_FISHING_MONS_ENCOUNTER_SLOTS);
+    }
+}
+
+// Littleroot's pond is a locked table that fits the usual slots, so it carries no odds of its own.
+TEST("Encounter odds: a table without its own odds keeps the usual slots")
+{
+    u32 i;
+
+    for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
+    {
+        if (gWildMonHeaders[i].mapGroup == MAP_GROUP(MAP_LITTLEROOT_TOWN) && gWildMonHeaders[i].mapNum == MAP_NUM(MAP_LITTLEROOT_TOWN))
+            break;
+    }
+    EXPECT(gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED));
+    EXPECT(gWildMonHeaders[i].encounterTypes[TIME_OF_DAY_DEFAULT].fishingMonsInfo != NULL);
+    EXPECT(gWildMonHeaders[i].encounterTypes[TIME_OF_DAY_DEFAULT].fishingMonsInfo->slotChances == NULL);
+}
+
+TEST("Encounter odds: wild Pokémon in the Little Grotto and on Route 101 come from their tables")
+{
+    u32 i, j, level = 0, count = 0, mapGroup = 0, mapNum = 0;
+    const struct ExpectedOdds *expected = NULL;
+    const struct WildPokemonInfo *info;
+    u16 seen[NUM_LAND_MONS_ENCOUNTER_SLOTS] = {0};
+
+    PARAMETRIZE { mapGroup = MAP_GROUP(MAP_LITTLEROOT_TOWN_GROTTO); mapNum = MAP_NUM(MAP_LITTLEROOT_TOWN_GROTTO); expected = sLittleGrotto; count = ARRAY_COUNT(sLittleGrotto); level = 4; }
+    PARAMETRIZE { mapGroup = MAP_GROUP(MAP_ROUTE101); mapNum = MAP_NUM(MAP_ROUTE101); expected = sRoute101; count = ARRAY_COUNT(sRoute101); level = 3; }
+
+    info = GetLandTable(mapGroup, mapNum);
+    EXPECT(info != NULL);
+    for (i = 0; i < 1000; i++)
+    {
+        u32 species;
+
+        EXPECT(TryGenerateWildMon(info, WILD_AREA_LAND, 0));
+        species = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES);
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_LEVEL), level);
+        for (j = 0; j < count; j++)
+        {
+            if (species == expected[j].species)
+            {
+                seen[j]++;
+                break;
+            }
+        }
+        EXPECT_LT(j, count);
+    }
+    // 1,000 encounters miss a 3% Pokémon about once in 10^13 tries.
+    for (j = 0; j < count; j++)
+        EXPECT_GT(seen[j], 0);
+}

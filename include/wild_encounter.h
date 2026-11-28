@@ -26,6 +26,7 @@ struct WildPokemonInfo
 {
     u8 encounterRate;
     const struct WildPokemon *wildPokemon;
+    const u8 *slotChances; // Pokémon Emerald Champions: the table's own odds per slot, in percent (they add up to 100). NULL: the usual odds for its kind of table.
 };
 
 struct WildEncounterTypes
@@ -70,9 +71,11 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
 bool8 AreLegendariesInSootopolisPreventingEncounters(void);
 u16 GetCurrentMapWildMonHeaderId(void);
 bool8 CheckFeebasAtCoords(s16 x, s16 y);
-u32 ChooseWildMonIndex_Land(void);
-u32 ChooseWildMonIndex_Water(void);
-u32 ChooseWildMonIndex_Rocks(void);
+// Pokémon Emerald Champions: these take the table, which can carry its own odds per slot.
+u32 ChooseWildMonIndex_Land(const struct WildPokemonInfo *wildMonInfo);
+u32 ChooseWildMonIndex_Water(const struct WildPokemonInfo *wildMonInfo);
+u32 ChooseWildMonIndex_Rocks(const struct WildPokemonInfo *wildMonInfo);
+u32 GetWildMonSlotFromOwnChances(const u8 *slotChances, u32 slotCount, u32 roll); // Pokémon Emerald Champions
 u32 ChooseHiddenMonIndex(void);
 u32 GetFishingSlotFromRoll(u32 roll); // Pokémon Emerald Champions: one fishing table per area
 u16 GenerateFishingWildMon(const struct WildPokemonInfo *wildMonInfo, u8 rod);
