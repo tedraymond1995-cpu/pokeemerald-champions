@@ -65,7 +65,7 @@ sudo apt-get install -y gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-n
 make -j$(nproc)
 ```
 
-A clean build takes about 8 minutes on 2 cores and produces `pokeemerald.gba`. `make check` runs the test suite (about 5,900 tests, about 45 minutes on 2 cores). Seven upstream tests fail because of this hack's rules and are expected: six in `test/battle/exp.c` (hard level caps stop EXP) and the Embargo EV test in `test/battle/move_effect/embargo.c` (no EVs). Everything else should pass.
+A clean build takes about 8 minutes on 2 cores and produces `pokeemerald.gba`. `make check` runs the test suite (about 5,900 tests, 20 to 45 minutes on 2 cores). The cloud workspace can restart during a long background run and kill it; running the suite in foreground chunks by the first letter of the test name (`make check TESTS="A"`, then `"B"` and so on, plus `"("`, the digits and the lowercase letters) loses at most one chunk. Seven upstream tests fail because of this hack's rules and are expected: six in `test/battle/exp.c` (hard level caps stop EXP) and the Embargo EV test in `test/battle/move_effect/embargo.c` (no EVs). Everything else should pass.
 
 ## Workflow
 
