@@ -22,6 +22,8 @@ LavaridgeTown_Mart_Pokemart:
 	.2byte ITEM_REVIVE
 	.2byte ITEM_SUPER_REPEL
 	.2byte ITEM_X_SPEED
+	@ Pokémon Emerald Champions: Honey evolves Ursaring, as in Run & Bun.
+	.2byte ITEM_HONEY
 	pokemartlistend
 
 LavaridgeTown_Mart_EventScript_ExpertM::
