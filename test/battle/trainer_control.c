@@ -39,19 +39,19 @@ TEST("CreateNPCTrainerPartyForTrainer generates customized Pokémon")
     EXPECT(GetMonData(&testParty[0], MON_DATA_HELD_ITEM, 0) == ITEM_ASSAULT_VEST);
     EXPECT(GetMonData(&testParty[1], MON_DATA_HELD_ITEM, 0) == ITEM_NONE);
 
-    EXPECT(GetMonData(&testParty[0], MON_DATA_HP_IV, 0) == 25);
-    EXPECT(GetMonData(&testParty[0], MON_DATA_ATK_IV, 0) == 26);
-    EXPECT(GetMonData(&testParty[0], MON_DATA_DEF_IV, 0) == 27);
-    EXPECT(GetMonData(&testParty[0], MON_DATA_SPEED_IV, 0) == 28);
-    EXPECT(GetMonData(&testParty[0], MON_DATA_SPATK_IV, 0) == 29);
-    EXPECT(GetMonData(&testParty[0], MON_DATA_SPDEF_IV, 0) == 30);
+    EXPECT(GetMonData(&testParty[0], MON_DATA_HP_IV, 0) == 31); // Pokémon Emerald Champions: trainer IVs are always 31
+    EXPECT(GetMonData(&testParty[0], MON_DATA_ATK_IV, 0) == 31); // Pokémon Emerald Champions: trainer IVs are always 31
+    EXPECT(GetMonData(&testParty[0], MON_DATA_DEF_IV, 0) == 31); // Pokémon Emerald Champions: trainer IVs are always 31
+    EXPECT(GetMonData(&testParty[0], MON_DATA_SPEED_IV, 0) == 31); // Pokémon Emerald Champions: trainer IVs are always 31
+    EXPECT(GetMonData(&testParty[0], MON_DATA_SPATK_IV, 0) == 31); // Pokémon Emerald Champions: trainer IVs are always 31
+    EXPECT(GetMonData(&testParty[0], MON_DATA_SPDEF_IV, 0) == 31); // Pokémon Emerald Champions: trainer IVs are always 31
 
-    EXPECT(GetMonData(&testParty[1], MON_DATA_HP_IV, 0) == 0);
-    EXPECT(GetMonData(&testParty[1], MON_DATA_ATK_IV, 0) == 0);
-    EXPECT(GetMonData(&testParty[1], MON_DATA_DEF_IV, 0) == 0);
-    EXPECT(GetMonData(&testParty[1], MON_DATA_SPEED_IV, 0) == 0);
-    EXPECT(GetMonData(&testParty[1], MON_DATA_SPATK_IV, 0) == 0);
-    EXPECT(GetMonData(&testParty[1], MON_DATA_SPDEF_IV, 0) == 0);
+    EXPECT(GetMonData(&testParty[1], MON_DATA_HP_IV, 0) == 31); // Pokémon Emerald Champions: trainer IVs are always 31
+    EXPECT(GetMonData(&testParty[1], MON_DATA_ATK_IV, 0) == 31); // Pokémon Emerald Champions: trainer IVs are always 31
+    EXPECT(GetMonData(&testParty[1], MON_DATA_DEF_IV, 0) == 31); // Pokémon Emerald Champions: trainer IVs are always 31
+    EXPECT(GetMonData(&testParty[1], MON_DATA_SPEED_IV, 0) == 31); // Pokémon Emerald Champions: trainer IVs are always 31
+    EXPECT(GetMonData(&testParty[1], MON_DATA_SPATK_IV, 0) == 31); // Pokémon Emerald Champions: trainer IVs are always 31
+    EXPECT(GetMonData(&testParty[1], MON_DATA_SPDEF_IV, 0) == 31); // Pokémon Emerald Champions: trainer IVs are always 31
 
     EXPECT(GetMonData(&testParty[0], MON_DATA_HP_EV, 0) == 252);
     EXPECT(GetMonData(&testParty[0], MON_DATA_ATK_EV, 0) == 0);

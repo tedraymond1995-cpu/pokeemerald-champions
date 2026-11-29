@@ -120,6 +120,52 @@ void MakePartnerGenerator(struct TrainerGenerator *trainerGen, const struct Trai
     trainerGen->localRngState = LocalRandomSeed(otID);
 }
 
+// Pokémon Emerald Champions: every trainer Pokémon has perfect IVs and a fitting nature
+// (B_CHAMPIONS_PERFECT_TRAINERS in include/config/battle.h; the rules are in docs/champions/trainers.md).
+// IVs are 31 in every stat. The one exception is a Trick Room Pokémon: when its IVs line says 0 Speed and
+// 31 everywhere else, it keeps the 0 Speed.
+static u32 GetChampionsTrainerIVs(u32 iv)
+{
+    const u32 perfect = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31);
+    if (iv == TRAINER_PARTY_IVS(31, 31, 31, 0, 31, 31))
+        return iv;
+    return perfect;
+}
+
+// The nature, when the party doesn't give one: only physical attacks raise Attack and lower Sp. Atk
+// (Adamant); only special ones the other way (Modest); both kinds raise the higher base attacking stat
+// and lower the lower base defense (Lonely, Naughty, Mild, Rash); no attacks raise the lower base
+// defense and lower Attack (Bold, Calm). Ties go to Attack and to Defense.
+static u32 GetChampionsTrainerNature(struct Pokemon *mon)
+{
+    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+    u32 physical = 0, special = 0;
+    bool32 attackHigher = gSpeciesInfo[species].baseAttack >= gSpeciesInfo[species].baseSpAttack;
+    bool32 defenseLower = gSpeciesInfo[species].baseDefense <= gSpeciesInfo[species].baseSpDefense;
+
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+    {
+        enum Move move = GetMonData(mon, MON_DATA_MOVE1 + i);
+        if (move == MOVE_NONE)
+            continue;
+        if (GetMoveCategory(move) == DAMAGE_CATEGORY_PHYSICAL)
+            physical++;
+        else if (GetMoveCategory(move) == DAMAGE_CATEGORY_SPECIAL)
+            special++;
+    }
+    if (physical && !special)
+        return NATURE_ADAMANT;
+    if (special && !physical)
+        return NATURE_MODEST;
+    if (physical && special)
+    {
+        if (attackHigher)
+            return defenseLower ? NATURE_LONELY : NATURE_NAUGHTY;
+        return defenseLower ? NATURE_MILD : NATURE_RASH;
+    }
+    return defenseLower ? NATURE_BOLD : NATURE_CALM;
+}
+
 void GenerateMonFromTrainerMon(struct Pokemon *mon, const struct TrainerMon *trainerMon, struct TrainerGenerator *trainer)
 {
     u32 data;
@@ -148,8 +194,21 @@ void GenerateMonFromTrainerMon(struct Pokemon *mon, const struct TrainerMon *tra
         SetMonData(mon, MON_DATA_SPEED_EV, &trainerMon->ev[5]);
     }
 
-    SetMonData(mon, MON_DATA_IVS, &trainerMon->iv);
+    if (B_CHAMPIONS_PERFECT_TRAINERS) // Pokémon Emerald Champions
+    {
+        data = GetChampionsTrainerIVs(trainerMon->iv);
+        SetMonData(mon, MON_DATA_IVS, &data);
+    }
+    else
+    {
+        SetMonData(mon, MON_DATA_IVS, &trainerMon->iv);
+    }
     CustomTrainerPartyAssignMoves(mon, trainerMon);
+    if (B_CHAMPIONS_PERFECT_TRAINERS && trainerMon->nature == NATURE_HARDY) // Pokémon Emerald Champions: Hardy means none was given
+    {
+        data = GetChampionsTrainerNature(mon);
+        SetMonData(mon, MON_DATA_HIDDEN_NATURE, &data);
+    }
     SetMonData(mon, MON_DATA_HELD_ITEM, &trainerMon->heldItem);
 
     bool32 abilitySet = FALSE;

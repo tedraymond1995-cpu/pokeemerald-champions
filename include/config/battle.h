@@ -457,4 +457,8 @@
 #define B_POOL_RULE_MEGA_STONE_CLAUSE       FALSE    // Pick only 1 Pokémon with a Mega Stone.
 #define B_POOL_RULE_Z_CRYSTAL_CLAUSE        FALSE    // Pick only 1 Pokémon with a Z-Crystal.
 
+// Pokémon Emerald Champions: every trainer Pokémon gets 31 IVs and, when its party gives no nature,
+// one that fits its moves (GenerateMonFromTrainerMon in src/trainer_util.c; docs/champions/trainers.md).
+#define B_CHAMPIONS_PERFECT_TRAINERS TRUE
+
 #endif // GUARD_CONFIG_BATTLE_H
