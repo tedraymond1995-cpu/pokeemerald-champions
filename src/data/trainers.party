@@ -233,33 +233,33 @@ Pic: Aqua Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move
 
 Carvanha @ Oran Berry
 Level: 11
 Ability: Rough Skin
-Nature: Naive
+Nature: Jolly
 - Bite
-- Water Pulse
 - Aqua Jet
 - Poison Fang
+- Leer
 
 Croagunk @ Salac Berry
 Level: 12
 Ability: Poison Touch
-Nature: Hasty
+Nature: Naive
+- Fake Out
 - Belch
 - Rock Smash
 - Poison Sting
-- Fake Out
 
 Exeggcute @ Oran Berry
 Level: 11
 Ability: Harvest
-Nature: Relaxed
-- Confusion
-- Bullet Seed
+Nature: Bold
 - Leech Seed
+- Confusion
+- Mega Drain
 - Stun Spore
 
 === TRAINER_MARCEL ===
@@ -2193,9 +2193,29 @@ Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon @ Nugget
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Skwovet @ Oran Berry
+Level: 10
+Ability: Cheek Pouch
+- Stuff Cheeks
+- Bite
+- Tackle
+- Tail Whip
+
+Pawmi
+Level: 9
+Ability: Static
+- Nuzzle
+- Quick Attack
+- Charge
+- Scratch
+
+Lechonk @ Oran Berry
+Level: 10
+Ability: Thick Fat
+- Mud Shot
+- Echoed Voice
+- Disarming Voice
+- Tail Whip
 
 === TRAINER_DAPHNE ===
 Name: DAPHNE
@@ -6019,9 +6039,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
+Shinx @ Oran Berry
+Level: 7
+Ability: Intimidate
+- Spark
+- Leer
+- Charge
+- Tackle
+
 Poochyena
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 6
+Ability: Quick Feet
+- Bite
+- Howl
+- Tackle
+- Leer
 
 === TRAINER_BILLY ===
 Name: BILLY
@@ -6032,13 +6064,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Starly
+Level: 8
+Ability: Keen Eye
+- Wing Attack
+- Quick Attack
+- Growl
+- Tackle
 
-Seedot
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mudbray @ Oran Berry
+Level: 8
+Ability: Stamina
+- Double Kick
+- Bulldoze
+- Rock Smash
+- Iron Defense
 
 === TRAINER_JOSH ===
 Name: JOSH
@@ -6285,13 +6325,29 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mareep @ Oran Berry
+Level: 7
+Ability: Static
+- Thunder Wave
+- Cotton Spore
+- Thunder Shock
+- Growl
 
-Taillow
-Level: 3
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nickit @ Oran Berry
+Level: 7
+Ability: Unburden
+Nature: Jolly
+- Beat Up
+- Snarl
+- Quick Attack
+- Tail Whip
+
+Smoliv @ Oran Berry
+Level: 8
+Ability: Early Bird
+- Magical Leaf
+- Absorb
+- Growth
 
 === TRAINER_TIMMY ===
 Name: TIMMY
@@ -9579,15 +9635,22 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move
 
-Snivy
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Snivy @ Oran Berry
+Level: 7
+Ability: Overgrow
+- Vine Whip
+- Leer
+- Tackle
 
-Mudkip
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mudkip @ Oran Berry
+Level: 6
+Ability: Torrent
+- Water Gun
+- Rock Smash
+- Growl
+- Tackle
 
 === TRAINER_BRENDAN_ROUTE_110_MUDKIP ===
 Name: BRENDAN
@@ -9640,13 +9703,20 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-Tepig
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tepig @ Oran Berry
+Level: 7
+Ability: Blaze
+- Ember
+- Tail Whip
+- Tackle
 
-Treecko
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Treecko @ Oran Berry
+Level: 6
+Ability: Overgrow
+- Leafage
+- Quick Attack
+- Leer
+- Pound
 
 === TRAINER_BRENDAN_ROUTE_110_TREECKO ===
 Name: BRENDAN
@@ -9697,15 +9767,22 @@ Pic: Brendan
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move
 
-Oshawott
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Oshawott @ Oran Berry
+Level: 7
+Ability: Torrent
+- Water Gun
+- Tail Whip
+- Tackle
 
-Torchic
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Torchic @ Oran Berry
+Level: 6
+Ability: Blaze
+- Ember
+- Quick Attack
+- Growl
+- Scratch
 
 === TRAINER_BRENDAN_ROUTE_110_TORCHIC ===
 Name: BRENDAN
@@ -9756,15 +9833,22 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move
 
-Snivy
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Snivy @ Oran Berry
+Level: 7
+Ability: Overgrow
+- Vine Whip
+- Leer
+- Tackle
 
-Mudkip
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mudkip @ Oran Berry
+Level: 6
+Ability: Torrent
+- Water Gun
+- Rock Smash
+- Growl
+- Tackle
 
 === TRAINER_MAY_ROUTE_110_MUDKIP ===
 Name: MAY
@@ -9815,15 +9899,22 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move
 
-Tepig
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tepig @ Oran Berry
+Level: 7
+Ability: Blaze
+- Ember
+- Tail Whip
+- Tackle
 
-Treecko
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Treecko @ Oran Berry
+Level: 6
+Ability: Overgrow
+- Leafage
+- Quick Attack
+- Leer
+- Pound
 
 === TRAINER_MAY_ROUTE_110_TREECKO ===
 Name: MAY
@@ -9874,15 +9965,22 @@ Pic: May
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move
 
-Oshawott
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Oshawott @ Oran Berry
+Level: 7
+Ability: Torrent
+- Water Gun
+- Tail Whip
+- Tackle
 
-Torchic
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Torchic @ Oran Berry
+Level: 6
+Ability: Blaze
+- Ember
+- Quick Attack
+- Growl
+- Scratch
 
 === TRAINER_MAY_ROUTE_110_TORCHIC ===
 Name: MAY
@@ -11148,13 +11246,22 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Cutiefly @ Oran Berry
+Level: 8
+Ability: Shield Dust
+Nature: Timid
+- Stun Spore
+- Fairy Wind
+- Absorb
+- Struggle Bug
 
-Shroomish
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Fidough @ Oran Berry
+Level: 9
+Ability: Own Tempo
+- Covet
+- Baby-Doll Eyes
+- Bite
+- Lick
 
 === TRAINER_HALEY_1 ===
 Name: HALEY
@@ -11352,13 +11459,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Wurmple
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pineco
+Level: 6
+Ability: Sturdy
+- Self-Destruct
+- Protect
+- Bug Bite
+- Tackle
 
-Wurmple
-Level: 4
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Grubbin @ Oran Berry
+Level: 7
+Ability: Swarm
+- Bug Bite
+- Bite
+- Vise Grip
+- String Shot
 
 === TRAINER_LYLE ===
 Name: LYLE
@@ -13071,9 +13186,20 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Magikarp
+Remoraid @ Scope Lens
+Level: 8
+Ability: Sniper
+- Focus Energy
+- Water Gun
+- Aurora Beam
+
+Chinchou @ Oran Berry
 Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: Volt Absorb
+- Electro Ball
+- Bubble Beam
+- Thunder Wave
+- Charge
 
 === TRAINER_HAILEY ===
 Name: HAILEY
