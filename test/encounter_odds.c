@@ -87,6 +87,56 @@ static const struct ExpectedOdds sEmberGrottoGrass[] =
     {SPECIES_SIZZLIPEDE, 8},
 };
 
+// The three lists the owner picked for the last grass areas before the first boss: 10% for the
+// two commons, 8% for the rest.
+static const struct ExpectedOdds sRoute102[] =
+{
+    {SPECIES_LOTAD, 10},
+    {SPECIES_SEEDOT, 10},
+    {SPECIES_SHROOMISH, 8},
+    {SPECIES_BUDEW, 8},
+    {SPECIES_COTTONEE, 8},
+    {SPECIES_PETILIL, 8},
+    {SPECIES_BOUNSWEET, 8},
+    {SPECIES_CAPSAKID, 8},
+    {SPECIES_FERROSEED, 8},
+    {SPECIES_PHANTUMP, 8},
+    {SPECIES_APPLIN, 8},
+    {SPECIES_EXEGGCUTE, 8},
+};
+
+static const struct ExpectedOdds sRoute104[] =
+{
+    {SPECIES_TAILLOW, 10},
+    {SPECIES_WINGULL, 10},
+    {SPECIES_STARLY, 8},
+    {SPECIES_ROOKIDEE, 8},
+    {SPECIES_FLETCHLING, 8},
+    {SPECIES_SWABLU, 8},
+    {SPECIES_NOIBAT, 8},
+    {SPECIES_ZUBAT, 8},
+    {SPECIES_DODUO, 8},
+    {SPECIES_MURKROW, 8},
+    {SPECIES_RUFFLET, 8},
+    {SPECIES_DRIFLOON, 8},
+};
+
+static const struct ExpectedOdds sPetalburgWoods[] =
+{
+    {SPECIES_WURMPLE, 10},
+    {SPECIES_SURSKIT, 10},
+    {SPECIES_CATERPIE, 8},
+    {SPECIES_TAROUNTULA, 8},
+    {SPECIES_NYMBLE, 8},
+    {SPECIES_KRICKETOT, 8},
+    {SPECIES_DWEBBLE, 8},
+    {SPECIES_COMBEE, 8},
+    {SPECIES_WEEDLE, 8},
+    {SPECIES_JOLTIK, 8},
+    {SPECIES_VENIPEDE, 8},
+    {SPECIES_SEWADDLE, 8},
+};
+
 static const struct WildPokemonInfo *GetLandTable(u32 mapGroup, u32 mapNum)
 {
     u32 i;
@@ -200,6 +250,13 @@ TEST("Encounter odds: the Ember Grotto's grass has its locked Fire table (10% Nu
     const struct WildPokemonInfo *info = GetLandTable(MAP_GROUP(MAP_OLDALE_TOWN_EMBER_GROTTO), MAP_NUM(MAP_OLDALE_TOWN_EMBER_GROTTO));
 
     ExpectLandTable(info, sEmberGrottoGrass, ARRAY_COUNT(sEmberGrottoGrass), 4);
+}
+
+TEST("Encounter odds: Route 102, Route 104 and Petalburg Woods have their locked Grass, Flying and Bug tables")
+{
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE102), MAP_NUM(MAP_ROUTE102)), sRoute102, ARRAY_COUNT(sRoute102), 5);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE104), MAP_NUM(MAP_ROUTE104)), sRoute104, ARRAY_COUNT(sRoute104), 6);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_PETALBURG_WOODS), MAP_NUM(MAP_PETALBURG_WOODS)), sPetalburgWoods, ARRAY_COUNT(sPetalburgWoods), 7);
 }
 
 TEST("Encounter odds: every table with its own odds adds up to 100 and has no empty slot")
