@@ -25,6 +25,12 @@ FallarborTown_Mart_Pokemart:
 	.2byte ITEM_X_DEFENSE
 	.2byte ITEM_DIRE_HIT
 	.2byte ITEM_GUARD_SPEC
+	@ Pokémon Emerald Champions: evolution items, as in Run & Bun.
+	.2byte ITEM_SHINY_STONE
+	.2byte ITEM_DUSK_STONE
+	.2byte ITEM_KINGS_ROCK
+	.2byte ITEM_METAL_COAT
+	.2byte ITEM_PROTECTOR
 	pokemartlistend
 
 FallarborTown_Mart_EventScript_Woman::

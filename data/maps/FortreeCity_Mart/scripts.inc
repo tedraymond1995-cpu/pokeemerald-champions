@@ -23,6 +23,15 @@ FortreeCity_Mart_Pokemart:
 	.2byte ITEM_REVIVE
 	.2byte ITEM_SUPER_REPEL
 	.2byte ITEM_WOOD_MAIL
+	@ Pokémon Emerald Champions: evolution items, as in Run & Bun (Reaper Cloth from the draft).
+	.2byte ITEM_DRAGON_SCALE
+	.2byte ITEM_UPGRADE
+	.2byte ITEM_ELECTIRIZER
+	.2byte ITEM_MAGMARIZER
+	.2byte ITEM_PROTECTOR
+	.2byte ITEM_DUBIOUS_DISC
+	.2byte ITEM_PRISM_SCALE
+	.2byte ITEM_REAPER_CLOTH
 	pokemartlistend
 
 FortreeCity_Mart_EventScript_Woman::
