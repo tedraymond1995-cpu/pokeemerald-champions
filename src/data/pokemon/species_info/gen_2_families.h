@@ -6056,7 +6056,9 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sUrsaringLevelUpLearnset,
         .teachableLearnset = sUrsaringTeachableLearnset,
     #if P_GEN_8_CROSS_EVOS
-        .evolutions = EVOLUTION({EVO_ITEM, ITEM_PEAT_BLOCK, SPECIES_URSALUNA, CONDITIONS({IF_REGION, REGION_HISUI}, {IF_TIME, TIME_NIGHT})},
+        // Pokémon Emerald Champions: Honey evolves Ursaring, used like a stone, anywhere and at any time
+        // (the owner's rule; it was a Peat Block at night, and only in Hisui, so it could never happen).
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_HONEY, SPECIES_URSALUNA},
                                 {EVO_NONE, 0, SPECIES_URSALUNA_BLOODMOON}),
     #endif
     },
