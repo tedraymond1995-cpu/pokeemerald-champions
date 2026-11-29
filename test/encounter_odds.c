@@ -52,6 +52,41 @@ static const struct ExpectedOdds sRoute101[] =
     {SPECIES_DEDENNE, 8},
 };
 
+// Zigzagoon is about a third of the route, so players who are not doing a Nuzlocke can farm its
+// Rare Candy; the other eleven share the rest evenly.
+static const struct ExpectedOdds sRoute103[] =
+{
+    {SPECIES_ZIGZAGOON, 34},
+    {SPECIES_WHISMUR, 6},
+    {SPECIES_LILLIPUP, 6},
+    {SPECIES_LECHONK, 6},
+    {SPECIES_BUNEARY, 6},
+    {SPECIES_MINCCINO, 6},
+    {SPECIES_STUFFUL, 6},
+    {SPECIES_HELIOPTILE, 6},
+    {SPECIES_TANDEMAUS, 6},
+    {SPECIES_DUNSPARCE, 6},
+    {SPECIES_TEDDIURSA, 6},
+    {SPECIES_WOOLOO, 6},
+};
+
+// The Fire list of the EMBER GROTTO, east of Oldale Town: 10% for the two commons, 8% for the rest.
+static const struct ExpectedOdds sEmberGrottoGrass[] =
+{
+    {SPECIES_NUMEL, 10},
+    {SPECIES_SLUGMA, 10},
+    {SPECIES_VULPIX, 8},
+    {SPECIES_GROWLITHE, 8},
+    {SPECIES_PONYTA, 8},
+    {SPECIES_HOUNDOUR, 8},
+    {SPECIES_MAGBY, 8},
+    {SPECIES_DARUMAKA, 8},
+    {SPECIES_LITWICK, 8},
+    {SPECIES_SALANDIT, 8},
+    {SPECIES_CHARCADET, 8},
+    {SPECIES_SIZZLIPEDE, 8},
+};
+
 static const struct WildPokemonInfo *GetLandTable(u32 mapGroup, u32 mapNum)
 {
     u32 i;
@@ -153,6 +188,20 @@ TEST("Encounter odds: Route 101 has its locked Fairy table (10% Azurill and Clef
     ExpectLandTable(info, sRoute101, ARRAY_COUNT(sRoute101), 3);
 }
 
+TEST("Encounter odds: Route 103 has its locked Normal table (34% Zigzagoon, 6% the rest)")
+{
+    const struct WildPokemonInfo *info = GetLandTable(MAP_GROUP(MAP_ROUTE103), MAP_NUM(MAP_ROUTE103));
+
+    ExpectLandTable(info, sRoute103, ARRAY_COUNT(sRoute103), 4);
+}
+
+TEST("Encounter odds: the Ember Grotto's grass has its locked Fire table (10% Numel and Slugma, 8% the rest)")
+{
+    const struct WildPokemonInfo *info = GetLandTable(MAP_GROUP(MAP_OLDALE_TOWN_EMBER_GROTTO), MAP_NUM(MAP_OLDALE_TOWN_EMBER_GROTTO));
+
+    ExpectLandTable(info, sEmberGrottoGrass, ARRAY_COUNT(sEmberGrottoGrass), 4);
+}
+
 TEST("Encounter odds: every table with its own odds adds up to 100 and has no empty slot")
 {
     u32 i;
@@ -217,8 +266,8 @@ TEST("Encounter odds: wild Pokémon in the Little Grotto and on Route 101 come f
         EXPECT_GT(seen[j], 0);
 }
 
-// EMBER GROTTO, east of Oldale Town: Fire types in the grass and something else in the pond. Its
-// lists are still drafts, so these tests check the tables against themselves, not against a list.
+// EMBER GROTTO, east of Oldale Town: Fire types in the grass and something else in the pond. The
+// pond's list is still a draft, so these tests check its table against itself, not against a list.
 static const struct WildEncounterTypes *GetEmberGrottoTables(void)
 {
     u32 i;
