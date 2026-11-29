@@ -135,3 +135,59 @@ AI_DOUBLE_BATTLE_TEST("Run & Bun AI: no hard switch in doubles")
         TURN { MOVE(playerLeft, MOVE_ROCK_SLIDE); MOVE(playerRight, MOVE_CELEBRATE); EXPECT_MOVE(opponentLeft, MOVE_SWORDS_DANCE); }
     }
 }
+
+// Pokémon Emerald Champions: the four rules that make this AI smarter than Run & Bun's.
+
+AI_DOUBLE_BATTLE_TEST("Run & Bun AI (smarter): in doubles a hit gets +4 when the partner's hit finishes the same target")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_WOBBUFFET) { HP(70); Speed(1); Moves(MOVE_CELEBRATE); }
+        PLAYER(SPECIES_WOBBUFFET) { Speed(2); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_DRATINI) { Speed(3); Moves(MOVE_DRAGON_RAGE); }
+        OPPONENT(SPECIES_DRATINI) { Speed(4); Moves(MOVE_DRAGON_RAGE); }
+    } WHEN {
+        TURN { MOVE(playerLeft, MOVE_CELEBRATE); MOVE(playerRight, MOVE_CELEBRATE);
+               SCORE_EQ_VAL(opponentLeft, MOVE_DRAGON_RAGE, AI_SCORE_DEFAULT + 8 + 4, target:playerLeft);
+               SCORE_EQ_VAL(opponentLeft, MOVE_DRAGON_RAGE, AI_SCORE_DEFAULT + 8, target:playerRight); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI (smarter): a kill with a drawback gets -3 when a clean move also kills")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_WOBBUFFET) { HP(1); Speed(1); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_MACHAMP) { Speed(100); Moves(MOVE_CLOSE_COMBAT, MOVE_BODY_SLAM); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE);
+               SCORE_EQ_VAL(opponent, MOVE_BODY_SLAM, AI_SCORE_DEFAULT + 8 + 6);
+               SCORE_EQ_VAL(opponent, MOVE_CLOSE_COMBAT, AI_SCORE_DEFAULT + 8 + 6 - 3); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI (smarter): a hit stopped by Focus Sash gets +2, and a multi-hit move that breaks it counts as a kill")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_WOBBUFFET) { Level(5); Speed(1); Item(ITEM_FOCUS_SASH); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_MACHAMP) { Speed(100); Moves(MOVE_BODY_SLAM, MOVE_DOUBLE_KICK); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE);
+               SCORE_EQ_VAL(opponent, MOVE_BODY_SLAM, AI_SCORE_DEFAULT + 8 + 2);
+               SCORE_EQ_VAL(opponent, MOVE_DOUBLE_KICK, AI_SCORE_DEFAULT + 8 + 6); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI (smarter): a switch-in your priority move OHKOs counts as slower")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_DRAGONITE) { HP(20); Speed(50); Moves(MOVE_EXTREME_SPEED); }
+        OPPONENT(SPECIES_ZIGZAGOON) { HP(1); Speed(1); Moves(MOVE_TACKLE); }
+        OPPONENT(SPECIES_JOLTEON) { HP(10); Speed(100); Moves(MOVE_THUNDERBOLT); }
+        OPPONENT(SPECIES_SNORLAX) { Speed(1); Moves(MOVE_BODY_SLAM); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_EXTREME_SPEED); EXPECT_SEND_OUT(opponent, 2); }
+    }
+}

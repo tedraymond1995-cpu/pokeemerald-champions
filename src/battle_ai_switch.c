@@ -1539,6 +1539,27 @@ static u32 GetBestMonRunAndBun(struct Pokemon *party, int lastId, enum BattlerId
         }
         aiOHKO = (aiBest >= gBattleMons[opposingBattler].hp);
         playerOHKO = (playerBest >= gBattleMons[battler].hp);
+
+        // Pokémon Emerald Champions "smarter" rule 4: a priority move that OHKOs goes first, so a mon
+        // the player can OHKO with priority counts as slower, and one that can OHKO with priority as faster.
+        {
+            bool32 aiPriorityKO = FALSE, playerPriorityKO = FALSE;
+            for (u32 moveIndex = 0; moveIndex < MAX_MON_MOVES; moveIndex++)
+            {
+                enum Move aiMove = gBattleMons[battler].moves[moveIndex];
+                enum Move playerMove = gBattleMons[opposingBattler].moves[moveIndex];
+                if (aiMove != MOVE_NONE && !IsBattleMoveStatus(aiMove) && GetMovePriority(aiMove) > 0 && gBattleMons[battler].pp[moveIndex] > 0
+                 && AI_GetDamage(battler, opposingBattler, moveIndex, AI_SWITCHIN_ATTACKING, gAiLogicData) >= gBattleMons[opposingBattler].hp)
+                    aiPriorityKO = TRUE;
+                if (playerMove != MOVE_NONE && !IsBattleMoveStatus(playerMove) && GetMovePriority(playerMove) > 0 && gBattleMons[opposingBattler].pp[moveIndex] > 0
+                 && gAiLogicData->simulatedDmg[opposingBattler][battler][moveIndex].maximum >= gBattleMons[battler].hp)
+                    playerPriorityKO = TRUE;
+            }
+            if (playerPriorityKO && !aiPriorityKO)
+                faster = FALSE;
+            else if (aiPriorityKO && !playerPriorityKO)
+                faster = TRUE;
+        }
         player2HKO = (playerBest * 2 >= gBattleMons[battler].hp);
 
         if (hardSwitch && !((faster && !playerOHKO) || (!faster && !player2HKO)))

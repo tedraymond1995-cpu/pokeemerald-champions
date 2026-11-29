@@ -85,6 +85,74 @@ static bool32 RB_MoveKills(enum BattlerId battlerAtk, enum BattlerId battlerDef,
     return !CanEndureHit(battlerAtk, battlerDef, move);
 }
 
+// Pokémon Emerald Champions "smarter" rule 2: a drawback is recoil, lowering its own stats, or recharging.
+static bool32 RB_MoveHasDrawback(enum Move move)
+{
+    u32 i;
+    enum BattleMoveEffects effect = GetMoveEffect(move);
+
+    if (effect == EFFECT_RECOIL || effect == EFFECT_MAX_HP_50_RECOIL || effect == EFFECT_CHLOROBLAST)
+        return TRUE;
+    for (i = 0; i < GetMoveAdditionalEffectCount(move); i++)
+    {
+        const struct AdditionalEffect *additional = GetMoveAdditionalEffectById(move, i);
+        if (additional->self && (additional->moveEffect == MOVE_EFFECT_STAT_MINUS || additional->moveEffect == MOVE_EFFECT_RECHARGE))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// Pokémon Emerald Champions "smarter" rule 2: another move without a drawback also kills.
+static bool32 RB_HasCleanKill(enum BattlerId battlerAtk, enum BattlerId battlerDef, u32 skipIndex)
+{
+    u32 i;
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        enum Move other = gBattleMons[battlerAtk].moves[i];
+        if (i == skipIndex || gBattleMons[battlerAtk].pp[i] == 0 || RB_MoveHasDrawback(other))
+            continue;
+        if (RB_MoveKills(battlerAtk, battlerDef, i))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// Pokémon Emerald Champions "smarter" rule 3: the hit would KO, but a full-HP Focus Sash or Sturdy stops it.
+static bool32 RB_KillStoppedByEndure(enum BattlerId battlerAtk, enum BattlerId battlerDef, u32 moveIndex)
+{
+    enum Move move = gBattleMons[battlerAtk].moves[moveIndex];
+
+    if (!RB_IsDamagingMove(move) || IsExplosionMove(move) || GetMoveEffect(move) == EFFECT_FINAL_GAMBIT || GetMoveEffect(move) == EFFECT_ROLLOUT)
+        return FALSE;
+    return RB_RolledDamage(battlerAtk, battlerDef, moveIndex) >= gBattleMons[battlerDef].hp && CanEndureHit(battlerAtk, battlerDef, move);
+}
+
+// Pokémon Emerald Champions "smarter" rule 1: in doubles, this hit doesn't KO the target alone, but it does
+// together with the partner's best hit on the same target.
+static bool32 RB_PartnerFinishes(enum BattlerId battlerAtk, enum BattlerId battlerDef, u32 moveIndex)
+{
+    enum BattlerId partner;
+    u32 i, best = 0, mine;
+
+    if (!IsDoubleBattle() || IsBattlerAlly(battlerAtk, battlerDef))
+        return FALSE;
+    partner = GetPartnerBattler(battlerAtk);
+    if (!IsBattlerAlive(partner) || RB_MoveKills(battlerAtk, battlerDef, moveIndex))
+        return FALSE;
+    mine = RB_RolledDamage(battlerAtk, battlerDef, moveIndex);
+    if (mine == 0)
+        return FALSE;
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        enum Move move = gBattleMons[partner].moves[i];
+        if (!RB_IsDamagingMove(move) || RB_IsSpecialDamagingMove(move) || gBattleMons[partner].pp[i] == 0)
+            continue;
+        if (RB_RolledDamage(partner, battlerDef, i) > best)
+            best = RB_RolledDamage(partner, battlerDef, i);
+    }
+    return best != 0 && mine + best >= gBattleMons[battlerDef].hp && !CanEndureHit(battlerAtk, battlerDef, gBattleMons[battlerAtk].moves[moveIndex]);
+}
+
 // The highest rolled damage among the AI's normal damaging moves. A move that kills always counts as highest.
 static bool32 RB_IsHighestDamageMove(enum BattlerId battlerAtk, enum BattlerId battlerDef, u32 moveIndex)
 {
@@ -288,6 +356,14 @@ static s32 RB_ScoreDamagingMove(enum BattlerId battlerAtk, enum BattlerId battle
         if (IsMoxieTypeAbility(gAiLogicData->abilities[battlerAtk]))
             score += 1;
     }
+
+    // Pokémon Emerald Champions "smarter" rules (docs/champions/ai.md, "Smarter than Run & Bun").
+    if (RB_MoveKills(battlerAtk, battlerDef, moveIndex) && RB_MoveHasDrawback(move) && RB_HasCleanKill(battlerAtk, battlerDef, moveIndex))
+        score -= 3; // 2: no wasted kills
+    if (RB_KillStoppedByEndure(battlerAtk, battlerDef, moveIndex))
+        score += 2; // 3: the next hit wins through the Sash or Sturdy
+    if (RB_PartnerFinishes(battlerAtk, battlerDef, moveIndex))
+        score += 4; // 1: doubles focus
 
     if (GetMoveCriticalHitStage(move) > 0 && gAiLogicData->effectiveness[battlerAtk][battlerDef][moveIndex] > UQ_4_12(1.0) && RB_Chance(50))
         score += 1;

@@ -118,9 +118,16 @@ The AI almost never switches. It only does so in singles, when all of these are 
 
 Then it switches 50% of the time, to the best of those Pokémon by the scores above. In doubles it never switches.
 
-## Where this AI differs from Run & Bun
+## Smarter than Run & Bun
 
-- Run & Bun has a bug in the mid-battle switch: once one Pokémon in the back is faster than yours, it treats every later Pokémon as faster too. Here each Pokémon is checked on its own.
+These rules are new in Emerald Champions. They sit on top of everything above.
+
+1. **Doubles focus.** In doubles, a hit that doesn't knock out a target alone gets +4 when it does together with its partner's strongest hit on the same target. Both enemies see this, so they team up on one of your Pokémon.
+2. **No wasted kills.** When two or more of its moves knock you out, the ones with a drawback get -3: recoil (Double-Edge, Brave Bird, Flare Blitz, Head Smash ...), lowering its own stats (Close Combat, Overheat, Draco Meteor, Superpower ...) or recharging (Hyper Beam, Giga Impact ...). It takes the clean kill.
+3. **It sees Focus Sash and Sturdy.** A hit that would knock you out but is stopped by a Focus Sash or Sturdy at full HP doesn't count as a kill, but gets +2, because the next hit wins. A multi-hit move (Double Kick, Bullet Seed, Rock Blast ...) goes through the Sash or Sturdy, so it counts as a kill. Mold Breaker goes through Sturdy too. The same is true the other way: when it checks whether you can knock it out, its own Sash or Sturdy counts, and your multi-hit moves go through them.
+4. **Smarter switch-ins.** When it picks who to send in, a priority move that knocks out in one hit goes first. If your Pokémon can knock one of its Pokémon out with a priority move (Quick Attack, Extreme Speed, Aqua Jet, Sucker Punch ...), that Pokémon counts as slower than yours. If its Pokémon can knock yours out with priority and yours can't do the same, it counts as faster. This is used for the switch-in scores and for the mid-battle switch check.
+
+It also fixes a Run & Bun bug: in the mid-battle switch, Run & Bun treats every Pokémon after the first faster one as faster too. Here each Pokémon is checked on its own.
 
 ## For the team
 
