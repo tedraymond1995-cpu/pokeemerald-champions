@@ -78,3 +78,40 @@ TEST("Evolutions: every Combee is female and becomes Vespiquen at level 21")
         EXPECT_EQ(GetEvolutionTargetSpecies(&mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, NULL, CHECK_EVO), SPECIES_VESPIQUEN);
     }
 }
+
+// It was 1 Salandit in 8, like Combee. Salazzle still needs a female Salandit, so now every Salandit can get there.
+TEST("Evolutions: every Salandit is female and becomes Salazzle at level 33")
+{
+    u32 personality;
+    struct Pokemon mon;
+
+    for (personality = 0; personality < 256; personality++)
+    {
+        CreateMon(&mon, SPECIES_SALANDIT, 32, personality, OTID_STRUCT_PLAYER_ID);
+        EXPECT_EQ(GetMonGender(&mon), MON_FEMALE);
+        EXPECT_EQ(GetEvolutionTargetSpecies(&mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, NULL, CHECK_EVO), SPECIES_NONE);
+        CreateMon(&mon, SPECIES_SALANDIT, 33, personality, OTID_STRUCT_PLAYER_ID);
+        EXPECT_EQ(GetMonGender(&mon), MON_FEMALE);
+        EXPECT_EQ(GetEvolutionTargetSpecies(&mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, NULL, CHECK_EVO), SPECIES_SALAZZLE);
+    }
+}
+
+// It needed a level gained in battle, and the Endless Candy is how levels are gained in this game.
+// EVO_MODE_NORMAL is the check a candy makes; the check after a battle (EVO_MODE_BATTLE_ONLY) accepts the same evolutions.
+TEST("Evolutions: Tandemaus evolves at level 25 from any level-up, a candy included")
+{
+    u32 personality = 0, mode = 0;
+    enum Species expected = SPECIES_NONE;
+    struct Pokemon mon;
+
+    PARAMETRIZE { personality = 1;   mode = EVO_MODE_NORMAL;      expected = SPECIES_MAUSHOLD_FOUR; }
+    PARAMETRIZE { personality = 99;  mode = EVO_MODE_NORMAL;      expected = SPECIES_MAUSHOLD_FOUR; }
+    PARAMETRIZE { personality = 100; mode = EVO_MODE_NORMAL;      expected = SPECIES_MAUSHOLD_THREE; } // 1 in 100, as before
+    PARAMETRIZE { personality = 1;   mode = EVO_MODE_BATTLE_ONLY; expected = SPECIES_MAUSHOLD_FOUR; }
+    PARAMETRIZE { personality = 100; mode = EVO_MODE_BATTLE_ONLY; expected = SPECIES_MAUSHOLD_THREE; }
+
+    CreateMon(&mon, SPECIES_TANDEMAUS, 24, personality, OTID_STRUCT_PLAYER_ID);
+    EXPECT_EQ(GetEvolutionTargetSpecies(&mon, mode, ITEM_NONE, NULL, NULL, CHECK_EVO), SPECIES_NONE);
+    CreateMon(&mon, SPECIES_TANDEMAUS, 25, personality, OTID_STRUCT_PLAYER_ID);
+    EXPECT_EQ(GetEvolutionTargetSpecies(&mon, mode, ITEM_NONE, NULL, NULL, CHECK_EVO), expected);
+}
