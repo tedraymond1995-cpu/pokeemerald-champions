@@ -106,6 +106,7 @@ struct MoveInfo
     u16 accuracy:7;
     u16 target:9;
     u8 pp;
+    u8 championsSetupPP; // Pokémon Emerald Champions: 1 or 2 for setup moves (their PP in the game), else 0
     union {
         u8 effect;
         u8 powerOverride;
@@ -297,9 +298,20 @@ static inline enum MoveTarget GetMoveTarget(enum Move moveId)
     return target;
 }
 
+// Pokémon Emerald Champions: setup moves have 1 PP (+2 or more) or 2 PP (+1) in the game
+// (docs/champions/setup_moves.md). Test builds keep the vanilla PP, so upstream's battle tests can use a
+// setup move more than once; test/setup_pp.c checks the game's values with GetMovePPWithSetupRule.
+static inline u32 GetMovePPWithSetupRule(enum Move moveId, bool32 setupRule)
+{
+    moveId = SanitizeMoveId(moveId);
+    if (setupRule && gMovesInfo[moveId].championsSetupPP != 0)
+        return gMovesInfo[moveId].championsSetupPP;
+    return gMovesInfo[moveId].pp;
+}
+
 static inline u32 GetMovePP(enum Move moveId)
 {
-    return gMovesInfo[SanitizeMoveId(moveId)].pp;
+    return GetMovePPWithSetupRule(moveId, !TESTING);
 }
 
 static inline enum ZEffect GetMoveZEffect(enum Move moveId)
@@ -319,6 +331,12 @@ static inline u32 GetMoveZPowerOverride(enum Move moveId)
 static inline s32 GetMovePriority(enum Move moveId)
 {
     return gMovesInfo[SanitizeMoveId(moveId)].priority;
+}
+
+// Pokémon Emerald Champions: a setup move, a status move that raises the user's stats.
+static inline bool32 IsChampionsSetupMove(enum Move moveId)
+{
+    return gMovesInfo[SanitizeMoveId(moveId)].championsSetupPP != 0;
 }
 
 static inline u32 GetMoveStrikeCount(enum Move moveId)

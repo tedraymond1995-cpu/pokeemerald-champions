@@ -204,6 +204,18 @@ void GenerateMonFromTrainerMon(struct Pokemon *mon, const struct TrainerMon *tra
         SetMonData(mon, MON_DATA_IVS, &trainerMon->iv);
     }
     CustomTrainerPartyAssignMoves(mon, trainerMon);
+    if (trainerMon->setupPP) // Pokémon Emerald Champions: "Setup PP: N" gives each setup move N PP
+    {
+        for (u32 i = 0; i < MAX_MON_MOVES; i++)
+        {
+            enum Move move = GetMonData(mon, MON_DATA_MOVE1 + i);
+            if (IsChampionsSetupMove(move))
+            {
+                data = trainerMon->setupPP;
+                SetMonData(mon, MON_DATA_PP1 + i, &data);
+            }
+        }
+    }
     if (B_CHAMPIONS_PERFECT_TRAINERS && trainerMon->nature == NATURE_HARDY) // Pokémon Emerald Champions: Hardy means none was given
     {
         data = GetChampionsTrainerNature(mon);
