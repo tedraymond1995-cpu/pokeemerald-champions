@@ -175,6 +175,7 @@ enum RandomTag
     RNG_AI_SCORE_TIE_DOUBLES_MOVE,
     RNG_AI_SCORE_TIE_DOUBLES_TARGET,
     RNG_AI_SCORE_TIE_SINGLES,
+    RNG_AI_RUN_AND_BUN, // Pokémon Emerald Champions: the random parts of Run & Bun's move scoring
     RNG_AI_SWITCH_HASBADODDS,
     RNG_AI_SWITCH_BADLY_POISONED,
     RNG_AI_SWITCH_CURSED,

@@ -1,0 +1,137 @@
+#include "global.h"
+#include "test/battle.h"
+#include "battle_ai_util.h"
+
+// Pokémon Emerald Champions: tests for the Run & Bun trainer AI (AI_FLAG_RUN_AND_BUN, src/battle_ai_run_and_bun.c).
+// The rules are written out for players in docs/champions/ai.md.
+// In tests an unforced roll takes its highest value, so RB_Chance() is FALSE unless the test rolls it.
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI: the highest-damage move gets +8 (the 20% roll)")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_BULBASAUR) { Level(50); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_CHARMANDER) { Level(5); Moves(MOVE_TACKLE, MOVE_EMBER); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE);
+               SCORE_EQ_VAL(opponent, MOVE_EMBER, AI_SCORE_DEFAULT + 8);
+               SCORE_EQ_VAL(opponent, MOVE_TACKLE, AI_SCORE_DEFAULT); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI: the highest-damage move gets +6 80% of the time")
+{
+    PASSES_RANDOMLY(80, 100, RNG_AI_RUN_AND_BUN);
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_BULBASAUR) { Level(50); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_CHARMANDER) { Level(5); Moves(MOVE_TACKLE, MOVE_EMBER); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE); SCORE_EQ_VAL(opponent, MOVE_EMBER, AI_SCORE_DEFAULT + 6); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI: a kill gets +6 when faster and +3 when slower")
+{
+    u32 speed, bonus;
+    PARAMETRIZE { speed = 100; bonus = 6; }
+    PARAMETRIZE { speed = 1;   bonus = 3; }
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_WOBBUFFET) { HP(1); Speed(50); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_ZIGZAGOON) { Speed(speed); Moves(MOVE_TACKLE); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE); SCORE_EQ_VAL(opponent, MOVE_TACKLE, AI_SCORE_DEFAULT + 8 + bonus); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI: setup moves get +6, but never when the foe can KO first")
+{
+    u32 hp;
+    PARAMETRIZE { hp = 400; }
+    PARAMETRIZE { hp = 1; }
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_WOBBUFFET) { Speed(1); Moves(MOVE_TACKLE); }
+        OPPONENT(SPECIES_SCYTHER) { HP(hp); MaxHP(400); Speed(100); Moves(MOVE_SWORDS_DANCE, MOVE_SCRATCH); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_TACKLE);
+               if (hp == 400) SCORE_EQ_VAL(opponent, MOVE_SWORDS_DANCE, AI_SCORE_DEFAULT + 6);
+               else           SCORE_LT_VAL(opponent, MOVE_SWORDS_DANCE, AI_SCORE_DEFAULT); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI: Protect gets -1 on the turn the mon comes out in singles")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_PROTECT, MOVE_TACKLE); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE); SCORE_EQ_VAL(opponent, MOVE_PROTECT, AI_SCORE_DEFAULT + 5); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI: Fake Out gets +9 on the first turn out only")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_WOBBUFFET) { Level(50); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_MEOWTH) { Level(5); Moves(MOVE_FAKE_OUT, MOVE_BODY_SLAM); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE); SCORE_GT(opponent, MOVE_FAKE_OUT, MOVE_BODY_SLAM); }
+        TURN { MOVE(player, MOVE_CELEBRATE); SCORE_LT(opponent, MOVE_FAKE_OUT, MOVE_BODY_SLAM); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI: after a KO it sends the mon that is faster and OHKOs, not the first in the party")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_WOBBUFFET) { HP(20); Speed(50); Moves(MOVE_TACKLE); }
+        OPPONENT(SPECIES_ZIGZAGOON) { HP(1); Speed(1); Moves(MOVE_TACKLE); }
+        OPPONENT(SPECIES_SLOWPOKE) { Speed(1); Moves(MOVE_SPLASH); }
+        OPPONENT(SPECIES_JOLTEON) { Speed(100); Moves(MOVE_THUNDERBOLT); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_TACKLE); EXPECT_SEND_OUT(opponent, 2); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI: it never switches while it has a usable move")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_GOLEM) { Level(50); Speed(1); Moves(MOVE_ROCK_SLIDE); }
+        OPPONENT(SPECIES_SCYTHER) { Level(20); Speed(100); Moves(MOVE_SCRATCH); }
+        OPPONENT(SPECIES_SKARMORY) { Level(50); Speed(100); Moves(MOVE_STEEL_WING); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_ROCK_SLIDE); EXPECT_MOVE(opponent, MOVE_SCRATCH); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI: hard switch half the time when every move is useless")
+{
+    PASSES_RANDOMLY(50, 100, RNG_AI_SWITCH_ALL_SCORES_BAD);
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_GOLEM) { Level(50); Speed(1); Moves(MOVE_ROCK_SLIDE); }
+        OPPONENT(SPECIES_SCYTHER) { Level(20); Speed(100); Moves(MOVE_SWORDS_DANCE); }
+        OPPONENT(SPECIES_SKARMORY) { Level(50); Speed(100); Moves(MOVE_STEEL_WING); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_ROCK_SLIDE); EXPECT_SWITCH(opponent, 1); }
+    }
+}
+
+AI_DOUBLE_BATTLE_TEST("Run & Bun AI: no hard switch in doubles")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_GOLEM) { Level(50); Speed(1); Moves(MOVE_ROCK_SLIDE); }
+        PLAYER(SPECIES_WOBBUFFET) { Speed(2); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_SCYTHER) { Level(20); Speed(100); Moves(MOVE_SWORDS_DANCE); }
+        OPPONENT(SPECIES_WOBBUFFET) { Speed(3); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_SKARMORY) { Level(50); Speed(100); Moves(MOVE_STEEL_WING); }
+    } WHEN {
+        TURN { MOVE(playerLeft, MOVE_ROCK_SLIDE); MOVE(playerRight, MOVE_CELEBRATE); EXPECT_MOVE(opponentLeft, MOVE_SWORDS_DANCE); }
+    }
+}

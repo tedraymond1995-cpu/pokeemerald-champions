@@ -155,4 +155,8 @@
 #define Z_EFFECT_RESTORE_HP_LOWER_THRESHOLD   ENABLE_RECOVERY_THRESHOLD // threshold used for moves you could conceivably use more than once
 #define Z_EFFECT_RESTORE_HP_HIGHER_THRESHOLD  90                        // these moves are one-time use or drop your HP
 
+// Pokémon Emerald Champions: every trainer uses the Run & Bun AI (AI_FLAG_CHAMPIONS_TRAINER), whatever
+// its AI line in trainers.party says. The rules are in docs/champions/ai.md.
+#define AI_CHAMPIONS_ALL_TRAINERS TRUE
+
 #endif // GUARD_CONFIG_AI_H

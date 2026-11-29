@@ -1431,6 +1431,10 @@ bool32 ShouldSwitch(enum BattlerId battler)
     if (gAiThinkingStruct->aiFlags[switchContext.battler] & AI_FLAG_SEQUENCE_SWITCHING)
         return FALSE;
 
+    // Pokémon Emerald Champions: Run & Bun's AI only hard switches after its moves are scored (ModifySwitchAfterMoveScoring).
+    if (gAiThinkingStruct->aiFlags[switchContext.battler] & AI_FLAG_RUN_AND_BUN)
+        return FALSE;
+
     if (switchContext.eligiblePartyMons == 0)
         return FALSE;
 
@@ -1475,6 +1479,129 @@ bool32 ShouldSwitch(enum BattlerId battler)
     if (ShouldSwitchIfLoses1v1(&switchContext))
         return TRUE;
     return FALSE;
+}
+
+// Pokémon Emerald Champions: Run & Bun's switch-in choice (AI_FLAG_RUN_AND_BUN; docs/champions/ai.md).
+// Each mon in the back is scored against the player's mon on the field and the highest score is sent;
+// ties go to the first in party order:
+//   +5 faster and OHKOs it              +4 slower, OHKOs it and isn't OHKO'd
+//   +3 faster and deals a bigger share of HP than it takes
+//   +2 slower and deals a bigger share of HP than it takes
+//   +1 faster                           -1 slower and OHKO'd                 0 otherwise
+//   Ditto +2; Wynaut and Wobbuffet +2 unless slower and OHKO'd.
+// For a hard switch (hardSwitch TRUE) a mon only counts if it is faster and not OHKO'd, or slower and
+// not 2HKO'd. Run & Bun has a bug there (one faster mon makes it think every later mon is faster);
+// this game checks each mon on its own.
+static u32 GetBestMonRunAndBun(struct Pokemon *party, int lastId, enum BattlerId battler, enum BattlerId opposingBattler, enum BattlerId battlerIn1, enum BattlerId battlerIn2, bool32 hardSwitch)
+{
+    s32 bestScore = -100;
+    u32 bestId = PARTY_SIZE;
+    struct AiLogicData *savedAiLogicData = AllocSaveAiLogicData();
+    struct BattlePokemon *savedBattleMons = AllocSaveBattleMons();
+    u32 savedNotOnField = gBattleStruct->battlerState[battler].notOnField;
+
+    gBattleStruct->battlerState[battler].notOnField = FALSE;
+
+    for (u32 monIndex = 0; monIndex < lastId; monIndex++)
+    {
+        s32 score = 0;
+        u32 aiBest = 0, playerBest = 0;
+        bool32 faster, aiOHKO = FALSE, playerOHKO = FALSE, player2HKO = FALSE;
+        enum Species species;
+
+        if (!IsValidForBattle(&party[monIndex]))
+            continue;
+        if (IsPartyMonOnFieldOrChosenToSwitch(battler, monIndex, battlerIn1, battlerIn2))
+            continue;
+        if (IsPartyMonPlannedToBeSwitchedInByPartner(monIndex, battler))
+            continue;
+
+        InitializeSwitchinCandidate(battler, monIndex, &party[monIndex]);
+        faster = AI_IsFaster(battler, opposingBattler, MOVE_NONE, MOVE_NONE, DONT_CONSIDER_PRIORITY);
+
+        for (u32 moveIndex = 0; moveIndex < MAX_MON_MOVES; moveIndex++)
+        {
+            enum Move aiMove = gBattleMons[battler].moves[moveIndex];
+            enum Move playerMove = gBattleMons[opposingBattler].moves[moveIndex];
+
+            if (aiMove != MOVE_NONE && !IsBattleMoveStatus(aiMove) && gBattleMons[battler].pp[moveIndex] > 0)
+            {
+                u32 dmg = AI_GetDamage(battler, opposingBattler, moveIndex, AI_SWITCHIN_ATTACKING, gAiLogicData);
+                if (dmg > aiBest)
+                    aiBest = dmg;
+            }
+            if (playerMove != MOVE_NONE && !IsBattleMoveStatus(playerMove) && gBattleMons[opposingBattler].pp[moveIndex] > 0)
+            {
+                u32 dmg = gAiLogicData->simulatedDmg[opposingBattler][battler][moveIndex].maximum;
+                if (dmg > playerBest)
+                    playerBest = dmg;
+            }
+        }
+        aiOHKO = (aiBest >= gBattleMons[opposingBattler].hp);
+        playerOHKO = (playerBest >= gBattleMons[battler].hp);
+        player2HKO = (playerBest * 2 >= gBattleMons[battler].hp);
+
+        if (hardSwitch && !((faster && !playerOHKO) || (!faster && !player2HKO)))
+            continue;
+
+        if (faster && aiOHKO)
+            score = 5;
+        else if (!faster && aiOHKO && !playerOHKO)
+            score = 4;
+        else if (aiBest * 100 / max(1, gBattleMons[opposingBattler].maxHP) > playerBest * 100 / max(1, gBattleMons[battler].maxHP))
+            score = faster ? 3 : 2;
+        else if (faster)
+            score = 1;
+        else if (playerOHKO)
+            score = -1;
+
+        species = GetMonData(&party[monIndex], MON_DATA_SPECIES);
+        if (species == SPECIES_DITTO)
+            score += 2;
+        else if ((species == SPECIES_WYNAUT || species == SPECIES_WOBBUFFET) && !(!faster && playerOHKO))
+            score += 2;
+
+        if (score > bestScore)
+        {
+            bestScore = score;
+            bestId = monIndex;
+        }
+    }
+
+    gBattleStruct->battlerState[battler].notOnField = savedNotOnField;
+    FreeRestoreAiLogicData(savedAiLogicData);
+    FreeRestoreBattleMons(savedBattleMons);
+    SetBattlerAiData(battler, gAiLogicData);
+    return bestId;
+}
+
+// Pokémon Emerald Champions: Run & Bun's hard switch. Singles only: every move scores 5 or more below
+// the default (Encore, PP stall, a Choice lock ...), the AI mon has at least half its HP, a mon in the
+// back passes the hard-switch check above, and then a 50% chance.
+static bool32 ShouldHardSwitchRunAndBun(struct SwitchAiContext *switchContext)
+{
+    enum BattlerId battler = switchContext->battler;
+    u32 monId;
+
+    if (IsDoubleBattle())
+        return FALSE;
+    for (u32 moveIndex = 0; moveIndex < MAX_MON_MOVES; moveIndex++)
+    {
+        if (gBattleMons[battler].moves[moveIndex] == MOVE_NONE)
+            continue;
+        if (gAiBattleData->finalScore[battler][switchContext->opposingBattler][moveIndex] > AI_SCORE_DEFAULT - 5)
+            return FALSE;
+    }
+    if (gBattleMons[battler].hp * 2 < gBattleMons[battler].maxHP)
+        return FALSE;
+    monId = GetBestMonRunAndBun(switchContext->party, switchContext->lastId, battler, switchContext->opposingBattler,
+                                switchContext->battlerIn1, switchContext->battlerIn2, TRUE);
+    if (monId == PARTY_SIZE)
+        return FALSE;
+    if (!RandomPercentage(RNG_AI_SWITCH_ALL_SCORES_BAD, 50))
+        return FALSE;
+    gBattleStruct->AI_monToSwitchIntoId[battler] = monId;
+    return TRUE;
 }
 
 bool32 ShouldSwitchIfAllScoresBad(struct SwitchAiContext *switchContext)
@@ -1549,6 +1676,17 @@ void ModifySwitchAfterMoveScoring(enum BattlerId battler)
 
     if (switchContext.eligiblePartyMons == 0)
         return;
+
+    // Pokémon Emerald Champions: Run & Bun's hard switch replaces the other switch rules.
+    if (gAiThinkingStruct->aiFlags[battler] & AI_FLAG_RUN_AND_BUN)
+    {
+        switchContext.opposingBattler = GetOppositeBattler(battler);
+        if (ShouldHardSwitchRunAndBun(&switchContext))
+            gAiLogicData->shouldSwitch |= (1u << battler);
+        else
+            gAiLogicData->shouldSwitch &= ~(1u << battler);
+        return;
+    }
 
     if (ShouldSwitchIfAllScoresBad(&switchContext))
         gAiLogicData->shouldSwitch |= (1u << battler);
@@ -2624,6 +2762,10 @@ u32 GetMostSuitableMonToSwitchInto(enum BattlerId battler, enum SwitchType switc
         bestMonId = GetNextMonInParty(party, lastId, battler, battlerIn1, battlerIn2);
         return bestMonId;
     }
+
+    // Pokémon Emerald Champions: Run & Bun's switch-in scores, singles and doubles alike.
+    if (gAiThinkingStruct->aiFlags[battler] & AI_FLAG_RUN_AND_BUN)
+        return GetBestMonRunAndBun(party, lastId, battler, opposingBattler, battlerIn1, battlerIn2, FALSE);
 
     // Only use better mon selection if AI_FLAG_SMART_MON_CHOICES is set for the trainer.
     if (gAiThinkingStruct->aiFlags[battler] & AI_FLAG_SMART_MON_CHOICES && !IsDoubleBattle()) // Double Battles aren't included in AI_FLAG_SMART_MON_CHOICE. Defaults to regular switch in logic
