@@ -60,3 +60,21 @@ TEST("Evolutions: Honey is used on a Pokémon from the bag, like an evolution st
     EXPECT(GetItemFieldFunc(ITEM_HONEY) == GetItemFieldFunc(ITEM_FIRE_STONE));
     EXPECT(GetItemEffect(ITEM_HONEY) == GetItemEffect(ITEM_FIRE_STONE));
 }
+
+// It was 1 Combee in 8. Vespiquen still needs a female Combee, so now every Combee can get there.
+TEST("Evolutions: every Combee is female and becomes Vespiquen at level 21")
+{
+    u32 personality;
+    struct Pokemon mon;
+
+    // The low byte of the personality decides the gender, so this covers every case.
+    for (personality = 0; personality < 256; personality++)
+    {
+        CreateMon(&mon, SPECIES_COMBEE, 20, personality, OTID_STRUCT_PLAYER_ID);
+        EXPECT_EQ(GetMonGender(&mon), MON_FEMALE);
+        EXPECT_EQ(GetEvolutionTargetSpecies(&mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, NULL, CHECK_EVO), SPECIES_NONE);
+        CreateMon(&mon, SPECIES_COMBEE, 21, personality, OTID_STRUCT_PLAYER_ID);
+        EXPECT_EQ(GetMonGender(&mon), MON_FEMALE);
+        EXPECT_EQ(GetEvolutionTargetSpecies(&mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, NULL, CHECK_EVO), SPECIES_VESPIQUEN);
+    }
+}
