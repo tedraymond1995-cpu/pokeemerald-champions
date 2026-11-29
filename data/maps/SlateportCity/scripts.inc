@@ -744,8 +744,7 @@ SlateportCity_EventScript_ChooseBerryPowderItem::
 	case 7, SlateportCity_EventScript_Calcium
 	case 8, SlateportCity_EventScript_Zinc
 	case 9, SlateportCity_EventScript_HPUp
-	case 10, SlateportCity_EventScript_PPUp
-	case 11, SlateportCity_EventScript_CancelPowderItemSelect
+	case 10, SlateportCity_EventScript_CancelPowderItemSelect @ Pokémon Emerald Champions: no PP Up
 	case MULTI_B_PRESSED, SlateportCity_EventScript_CancelPowderItemSelect
 	end
 
