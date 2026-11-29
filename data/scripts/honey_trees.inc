@@ -2,10 +2,11 @@
 @ Each honey tree is a one-time wild encounter that takes its area's encounter: the
 @ player shakes the tree instead of catching in that area's grass or water. A tree is a
 @ sign bg_event on the tree's tiles that runs the tree's own script (in its map's
-@ scripts.inc). That script checks and sets the tree's flag, puts the tree's encounter
-@ table (constants/honey_trees.h) in VAR_0x8008 and goes to EventScript_ShakeHoneyTree.
-@ StartHoneyTreeBattle (src/honey_trees.c) picks the Pokémon from the table by weight;
-@ its level is the current level cap minus 2.
+@ scripts.inc). That script checks the tree's flag, puts the tree's encounter table
+@ (constants/honey_trees.h) in VAR_0x8008, calls EventScript_PickHoneyTreeMon, then sets
+@ the flag and goes to EventScript_ShakeHoneyTree. PickHoneyTreeMon (src/honey_trees.c)
+@ picks the Pokémon by weight among the families the player hasn't caught (prizes only
+@ after Brawly); if none is left, the tree stays unshaken. Its level is the cap minus 2.
 @ A HONEY TREE sign stands next to each tree and uses EventScript_HoneyTreeSign.
 @ To add a tree: give it a flag, copy a tree script, and add the bg_events and the sign.
 
@@ -16,6 +17,16 @@ EventScript_HoneyTreeSign::
 EventScript_AskShakeHoneyTree::
 	msgbox Text_HoneyTreeAskShake, MSGBOX_YESNO
 	return
+
+EventScript_PickHoneyTreeMon::
+	special PickHoneyTreeMon
+	goto_if_eq VAR_RESULT, SPECIES_NONE, EventScript_HoneyTreeNothingLeft
+	return
+
+EventScript_HoneyTreeNothingLeft::
+	msgbox Text_HoneyTreeNothingLeft, MSGBOX_DEFAULT
+	releaseall
+	end
 
 EventScript_HoneyTreeLeaveAlone::
 	releaseall
@@ -44,8 +55,10 @@ Text_HoneyTreeSign:
 	.string "HONEY TREE\p"
 	.string "POKéMON come to this tree for its\n"
 	.string "sweet honey. Shake it to meet one.\p"
-	.string "A tree can only be shaken once.\n"
-	.string "The further your journey, the\l"
+	.string "A tree can only be shaken once, and\n"
+	.string "it never brings a POKéMON whose\l"
+	.string "family you have already caught.\p"
+	.string "The further your journey, the\n"
 	.string "stronger the POKéMON that come.$"
 
 Text_HoneyTreeAskShake:
@@ -56,6 +69,11 @@ Text_HoneyTreeAskShake:
 Text_HoneyTreeUsed:
 	.string "The sweet smell is gone.\n"
 	.string "No more POKéMON will come here.$"
+
+Text_HoneyTreeNothingLeft:
+	.string "The leaves rustle, but no new\n"
+	.string "POKéMON come down right now.\p"
+	.string "Maybe later in your journey…$"
 
 Text_HoneyTreePokemonFell:
 	.string "A POKéMON tumbled out of the tree!$"

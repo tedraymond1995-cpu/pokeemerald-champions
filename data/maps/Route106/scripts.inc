@@ -53,7 +53,8 @@ Route106_EventScript_HoneyTree::
 	goto_if_set FLAG_HONEY_TREE_ROUTE_106, EventScript_HoneyTreeUsed
 	call EventScript_AskShakeHoneyTree
 	goto_if_eq VAR_RESULT, NO, EventScript_HoneyTreeLeaveAlone
-	setflag FLAG_HONEY_TREE_ROUTE_106
 	setvar VAR_0x8008, HONEY_TREE_TABLE_SHARED
+	call EventScript_PickHoneyTreeMon
+	setflag FLAG_HONEY_TREE_ROUTE_106
 	goto EventScript_ShakeHoneyTree
 	end
