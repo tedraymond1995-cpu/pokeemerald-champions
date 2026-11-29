@@ -77,6 +77,8 @@ struct Pokemon
 
     int friendship;
     int friendship_line;
+    int setup_pp; // Pokémon Emerald Champions
+    int setup_pp_line;
 
     struct String nature;
     int nature_line;
@@ -1473,6 +1475,14 @@ static bool parse_trainer(struct Parser *p, const struct Parsed *parsed, struct 
                 if (!token_int(p, &value, &pokemon->friendship))
                     any_error = !show_parse_error(p);
             }
+            else if (is_literal_token(&key, "Setup PP")) // Pokémon Emerald Champions
+            {
+                if (pokemon->setup_pp_line)
+                    any_error = !set_show_parse_error(p, key.location, "duplicate 'Setup PP'");
+                pokemon->setup_pp_line = value.location.line;
+                if (!token_int(p, &value, &pokemon->setup_pp))
+                    any_error = !show_parse_error(p);
+            }
             else if (is_literal_token(&key, "Nature"))
             {
                 if (pokemon->nature_line)
@@ -1521,7 +1531,7 @@ static bool parse_trainer(struct Parser *p, const struct Parsed *parsed, struct 
             }
             else
             {
-                any_error = !set_show_parse_error(p, key.location, "expected one of 'EVs', 'IVs', 'Ability', 'Level', 'Ball', 'Happiness', 'Nature', 'Shiny', 'Dynamax Level', 'Gigantamax', or 'Tera Type'");
+                any_error = !set_show_parse_error(p, key.location, "expected one of 'EVs', 'IVs', 'Ability', 'Level', 'Ball', 'Happiness', 'Setup PP', 'Nature', 'Shiny', 'Dynamax Level', 'Gigantamax', or 'Tera Type'");
             }
         }
 
@@ -2076,6 +2086,12 @@ static void fprint_trainers(const char *output_path, FILE *f, struct Parsed *par
             else
             {
                 fprintf(f, "            .ball = POKEBALL_COUNT,\n");
+            }
+
+            if (pokemon->setup_pp_line) // Pokémon Emerald Champions
+            {
+                fprintf(f, "#line %d\n", pokemon->setup_pp_line);
+                fprintf(f, "            .setupPP = %d,\n", pokemon->setup_pp);
             }
 
             if (pokemon->friendship_line)
