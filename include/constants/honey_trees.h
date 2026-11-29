@@ -12,4 +12,8 @@
 // The Pokémon from a honey tree is this many levels below the current level cap.
 #define HONEY_TREE_LEVELS_BELOW_CAP 2
 
+// The prizes (Heracross, Pinsir, Zangoose, Scyther) only come from trees once this is set:
+// Brawly, the first gym in this hack.
+#define HONEY_TREE_PRIZE_FLAG FLAG_DEFEATED_DEWFORD_GYM
+
 #endif // GUARD_CONSTANTS_HONEY_TREES_H
