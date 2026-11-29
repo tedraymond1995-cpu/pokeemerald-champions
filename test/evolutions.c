@@ -115,3 +115,72 @@ TEST("Evolutions: Tandemaus evolves at level 25 from any level-up, a candy inclu
     CreateMon(&mon, SPECIES_TANDEMAUS, 25, personality, OTID_STRUCT_PLAYER_ID);
     EXPECT_EQ(GetEvolutionTargetSpecies(&mon, mode, ITEM_NONE, NULL, NULL, CHECK_EVO), expected);
 }
+
+// It needed a Remoraid in the party: a hidden rule, and a Nuzlocke player may never get a Remoraid.
+TEST("Evolutions: Mantyke becomes Mantine at level 20 with no Remoraid in the party")
+{
+    u32 mode = 0;
+    struct Pokemon mon;
+
+    PARAMETRIZE { mode = EVO_MODE_NORMAL; }      // the Endless Candy
+    PARAMETRIZE { mode = EVO_MODE_BATTLE_ONLY; } // a level gained in battle
+
+    ZeroPlayerPartyMons();
+    CreateMon(&mon, SPECIES_MANTYKE, 19, 0, OTID_STRUCT_PLAYER_ID);
+    EXPECT_EQ(GetEvolutionTargetSpecies(&mon, mode, ITEM_NONE, NULL, NULL, CHECK_EVO), SPECIES_NONE);
+    CreateMon(&mon, SPECIES_MANTYKE, 20, 0, OTID_STRUCT_PLAYER_ID);
+    EXPECT_EQ(GetEvolutionTargetSpecies(&mon, mode, ITEM_NONE, NULL, NULL, CHECK_EVO), SPECIES_MANTINE);
+}
+
+// Trade evolutions can't happen in a solo game. These two items now work from the bag, like Honey and the stones.
+TEST("Evolutions: the Dragon Scale and the King's Rock are used from the bag, like an evolution stone")
+{
+    u32 item = 0;
+
+    PARAMETRIZE { item = ITEM_DRAGON_SCALE; }
+    PARAMETRIZE { item = ITEM_KINGS_ROCK; }
+
+    EXPECT_EQ(GetItemType(item), ITEM_USE_PARTY_MENU);
+    EXPECT(GetItemFieldFunc(item) == ItemUseOutOfBattle_EvolutionStone);
+    EXPECT(GetItemFieldFunc(item) == GetItemFieldFunc(ITEM_FIRE_STONE));
+    EXPECT(GetItemEffect(item) == GetItemEffect(ITEM_FIRE_STONE));
+}
+
+TEST("Evolutions: the Dragon Scale evolves Seadra, and the King's Rock evolves Slowpoke and Poliwhirl")
+{
+    u32 species = 0, item = 0, expected = 0;
+
+    PARAMETRIZE { species = SPECIES_SEADRA;    item = ITEM_DRAGON_SCALE; expected = SPECIES_KINGDRA; }
+    PARAMETRIZE { species = SPECIES_SLOWPOKE;  item = ITEM_KINGS_ROCK;   expected = SPECIES_SLOWKING; }
+    PARAMETRIZE { species = SPECIES_POLIWHIRL; item = ITEM_KINGS_ROCK;   expected = SPECIES_POLITOED; }
+    // The wrong item, or a Pokémon the item is not for, does nothing.
+    PARAMETRIZE { species = SPECIES_SEADRA;    item = ITEM_KINGS_ROCK;   expected = SPECIES_NONE; }
+    PARAMETRIZE { species = SPECIES_HORSEA;    item = ITEM_DRAGON_SCALE; expected = SPECIES_NONE; }
+    PARAMETRIZE { species = SPECIES_SLOWBRO;   item = ITEM_KINGS_ROCK;   expected = SPECIES_NONE; }
+
+    EXPECT_EQ(GetItemEvolution(species, 40, item), expected);
+}
+
+// The King's Rock keeps its held effect, and the level-up branches are untouched.
+TEST("Evolutions: the King's Rock still makes foes flinch when held, and Slowpoke still becomes Slowbro at level 37")
+{
+    struct Pokemon mon;
+
+    EXPECT_EQ(GetItemHoldEffect(ITEM_KINGS_ROCK), HOLD_EFFECT_FLINCH);
+    CreateMon(&mon, SPECIES_SLOWPOKE, 36, 0, OTID_STRUCT_PLAYER_ID);
+    EXPECT_EQ(GetEvolutionTargetSpecies(&mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, NULL, CHECK_EVO), SPECIES_NONE);
+    CreateMon(&mon, SPECIES_SLOWPOKE, 37, 0, OTID_STRUCT_PLAYER_ID);
+    EXPECT_EQ(GetEvolutionTargetSpecies(&mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, NULL, CHECK_EVO), SPECIES_SLOWBRO);
+}
+
+// Only the approved cases changed: the other held evolution items wait for the owner's go-ahead.
+TEST("Evolutions: other held evolution items still can't be used from the bag")
+{
+    u32 item = 0;
+
+    PARAMETRIZE { item = ITEM_METAL_COAT; }
+    PARAMETRIZE { item = ITEM_RAZOR_CLAW; }
+    PARAMETRIZE { item = ITEM_MAGMARIZER; }
+
+    EXPECT(GetItemFieldFunc(item) != ItemUseOutOfBattle_EvolutionStone);
+}
