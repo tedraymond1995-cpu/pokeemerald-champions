@@ -241,6 +241,164 @@
           }
         },
         {
+          "map": "MAP_OLDALE_TOWN_EMBER_GROTTO",
+          "base_label": "gOldaleTown_EmberGrotto",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_NUMEL",
+                "chance": 10
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_SLUGMA",
+                "chance": 10
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_VULPIX",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_GROWLITHE",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_PONYTA",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_HOUNDOUR",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_MAGBY",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_DARUMAKA",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_LITWICK",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_SALANDIT",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_CHARCADET",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_SIZZLIPEDE",
+                "chance": 8
+              }
+            ]
+          },
+          "fishing_mons": {
+            "encounter_rate": 30,
+            "mons": [
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_BARBOACH",
+                "chance": 9
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_BARBOACH",
+                "chance": 9
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_BARBOACH",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_WOOPER",
+                "chance": 9
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_WOOPER",
+                "chance": 9
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_WOOPER",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_WOOPER_PALDEA",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_WOOPER_PALDEA",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_SHELLOS",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_SHELLOS",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_TYMPOLE",
+                "chance": 8
+              },
+              {
+                "min_level": 4,
+                "max_level": 4,
+                "species": "SPECIES_TYMPOLE",
+                "chance": 8
+              }
+            ]
+          }
+        },
+        {
           "map": "MAP_ROUTE104_PETAL_GROTTO",
           "base_label": "gRoute104_PetalGrotto",
           "land_mons": {

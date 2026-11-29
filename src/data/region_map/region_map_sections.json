@@ -1654,6 +1654,14 @@
       "y": 7,
       "width": 1,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_EMBER_GROTTO",
+      "name": "EMBER GROTTO",
+      "x": 4,
+      "y": 9,
+      "width": 1,
+      "height": 1
     }
   ]
 }

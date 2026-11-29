@@ -8019,12 +8019,32 @@ static u32 GetBattleMonCatchRate(struct BattlePokemon *battleMon)
     return gSpeciesInfo[species].catchRate;
 }
 
+// Pokémon Emerald Champions: the wild Pokémon that always hold a Rare Candy (Zigzagoon, Linoone and
+// their Galarian forms) are always caught, by any ball, at any level and any HP. Players who are not
+// doing a Nuzlocke can then farm the candies with Poké Balls (the owner's rule). The check uses the
+// real species, so a wild Ditto that has transformed into one of them gets no free catch.
+static bool32 IsWildMonAlwaysCaught(u32 wildMonBattler)
+{
+    switch (GetMonData(GetBattlerMon(wildMonBattler), MON_DATA_SPECIES))
+    {
+    case SPECIES_ZIGZAGOON:
+    case SPECIES_LINOONE:
+    case SPECIES_ZIGZAGOON_GALAR:
+    case SPECIES_LINOONE_GALAR:
+        return TRUE;
+    default:
+        return FALSE;
+    }
+}
+
 static u32 ComputeCaptureOdds(u32 wildMonBattler, u32 playerBattler)
 {
     struct BallData ball;
     ComputeBallData(wildMonBattler, playerBattler, &ball);
 
     if (ball.guaranteedCapture)
+        return CAPTURE_GUARANTEED;
+    if (IsWildMonAlwaysCaught(wildMonBattler)) // Pokémon Emerald Champions
         return CAPTURE_GUARANTEED;
     struct BattlePokemon *battleMon = &gBattleMons[wildMonBattler];
     u32 odds = (battleMon->maxHP * 3 -  battleMon->hp * 2);

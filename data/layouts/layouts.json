@@ -9345,6 +9345,17 @@
       "border_filepath": "data/layouts/Route104_PetalGrotto/border.bin",
       "blockdata_filepath": "data/layouts/Route104_PetalGrotto/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_OLDALE_TOWN_EMBER_GROTTO",
+      "name": "OldaleTown_EmberGrotto_Layout",
+      "width": 20,
+      "height": 14,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/OldaleTown_EmberGrotto/border.bin",
+      "blockdata_filepath": "data/layouts/OldaleTown_EmberGrotto/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

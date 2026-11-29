@@ -7,6 +7,7 @@
 #include "battle.h"
 #include "pokemon.h"
 #include "wild_encounter.h"
+#include "constants/items.h"
 #include "constants/maps.h"
 #include "constants/rtc.h"
 #include "constants/species.h"
@@ -213,5 +214,57 @@ TEST("Encounter odds: wild Pokémon in the Little Grotto and on Route 101 come f
     }
     // 1,000 encounters miss a 3% Pokémon about once in 10^13 tries.
     for (j = 0; j < count; j++)
+        EXPECT_GT(seen[j], 0);
+}
+
+// EMBER GROTTO, east of Oldale Town: Fire types in the grass and something else in the pond. Its
+// lists are still drafts, so these tests check the tables against themselves, not against a list.
+static const struct WildEncounterTypes *GetEmberGrottoTables(void)
+{
+    u32 i;
+
+    for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
+    {
+        if (gWildMonHeaders[i].mapGroup == MAP_GROUP(MAP_OLDALE_TOWN_EMBER_GROTTO) && gWildMonHeaders[i].mapNum == MAP_NUM(MAP_OLDALE_TOWN_EMBER_GROTTO))
+            return &gWildMonHeaders[i].encounterTypes[TIME_OF_DAY_DEFAULT];
+    }
+    return NULL;
+}
+
+TEST("Encounter odds: the Ember Grotto has a grass table and a fishing table with their own odds")
+{
+    const struct WildEncounterTypes *types = GetEmberGrottoTables();
+
+    EXPECT(types != NULL);
+    EXPECT(types->landMonsInfo != NULL);
+    EXPECT(types->landMonsInfo->slotChances != NULL);
+    EXPECT(types->fishingMonsInfo != NULL);
+    EXPECT(types->fishingMonsInfo->slotChances != NULL);
+}
+
+TEST("Encounter odds: fishing uses a table's own odds (the Ember Grotto's pond)")
+{
+    u32 i, j;
+    u16 seen[NUM_FISHING_MONS_ENCOUNTER_SLOTS] = {0};
+    const struct WildEncounterTypes *types = GetEmberGrottoTables();
+    const struct WildPokemonInfo *info;
+
+    EXPECT(types != NULL);
+    info = types->fishingMonsInfo;
+    EXPECT(info != NULL);
+    EXPECT(info->slotChances != NULL);
+    for (i = 0; i < 1000; i++)
+    {
+        u32 species = GenerateFishingWildMon(info, SUPER_ROD);
+
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES), species);
+        for (j = 0; j < NUM_FISHING_MONS_ENCOUNTER_SLOTS; j++)
+        {
+            if (info->wildPokemon[j].species == species)
+                seen[j]++;
+        }
+    }
+    // Every Pokémon of the table turns up: each slot's species was hooked at least once.
+    for (j = 0; j < NUM_FISHING_MONS_ENCOUNTER_SLOTS; j++)
         EXPECT_GT(seen[j], 0);
 }
