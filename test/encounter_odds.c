@@ -137,6 +137,73 @@ static const struct ExpectedOdds sPetalburgWoods[] =
     {SPECIES_SEWADDLE, 8},
 };
 
+// The fishing lists the owner picked for the five spots before the first boss: 26% for the two
+// commons, 16% for the other three. Water that leads to the ocean has fish only (his rule), so
+// Route 103 and Route 104 hold fish; the Ember Grotto, Route 102 and Petalburg City are ponds.
+static const struct ExpectedOdds sEmberGrottoPond[] =
+{
+    {SPECIES_TADBULB, 26},
+    {SPECIES_MARILL, 26},
+    {SPECIES_CROAGUNK, 16},
+    {SPECIES_DEWPIDER, 16},
+    {SPECIES_SLOWPOKE, 16},
+};
+
+static const struct ExpectedOdds sRoute103Fish[] =
+{
+    {SPECIES_CARVANHA, 26},
+    {SPECIES_SKRELP, 26},
+    {SPECIES_TYNAMO, 16},
+    {SPECIES_BARBOACH, 16},
+    {SPECIES_MANTYKE, 16},
+};
+
+static const struct ExpectedOdds sRoute102Pond[] =
+{
+    {SPECIES_CORPHISH, 26},
+    {SPECIES_MARILL, 26},
+    {SPECIES_DEWPIDER, 16},
+    {SPECIES_CHEWTLE, 16},
+    {SPECIES_BUIZEL, 16},
+};
+
+static const struct ExpectedOdds sPetalburgPonds[] =
+{
+    {SPECIES_PSYDUCK, 26},
+    {SPECIES_SLOWPOKE, 26},
+    {SPECIES_DUCKLETT, 16},
+    {SPECIES_GOLDEEN, 16},
+    {SPECIES_DRATINI, 16},
+};
+
+static const struct ExpectedOdds sRoute104Fish[] =
+{
+    {SPECIES_CHINCHOU, 26},
+    {SPECIES_HORSEA, 26},
+    {SPECIES_SKRELP, 16},
+    {SPECIES_MANTYKE, 16},
+    {SPECIES_WIGLETT, 16},
+};
+
+static const struct WildEncounterTypes *GetTables(u32 mapGroup, u32 mapNum)
+{
+    u32 i;
+
+    for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
+    {
+        if (gWildMonHeaders[i].mapGroup == mapGroup && gWildMonHeaders[i].mapNum == mapNum)
+            return &gWildMonHeaders[i].encounterTypes[TIME_OF_DAY_DEFAULT];
+    }
+    return NULL;
+}
+
+static const struct WildPokemonInfo *GetFishingTable(u32 mapGroup, u32 mapNum)
+{
+    const struct WildEncounterTypes *types = GetTables(mapGroup, mapNum);
+
+    return types != NULL ? types->fishingMonsInfo : NULL;
+}
+
 static const struct WildPokemonInfo *GetLandTable(u32 mapGroup, u32 mapNum)
 {
     u32 i;
@@ -165,7 +232,7 @@ static u32 GetOwnOdds(const struct WildPokemonInfo *info, u32 slotCount, enum Sp
 }
 
 // Fails unless the table gives exactly the expected Pokémon, with the expected odds, at one level.
-static void ExpectLandTable(const struct WildPokemonInfo *info, const struct ExpectedOdds *expected, u32 count, u32 level)
+static void ExpectTable(const struct WildPokemonInfo *info, u32 slotCount, const struct ExpectedOdds *expected, u32 count, u32 level)
 {
     u32 i, total = 0;
 
@@ -173,16 +240,26 @@ static void ExpectLandTable(const struct WildPokemonInfo *info, const struct Exp
     EXPECT(info->slotChances != NULL);
     for (i = 0; i < count; i++)
     {
-        EXPECT_EQ(GetOwnOdds(info, NUM_LAND_MONS_ENCOUNTER_SLOTS, expected[i].species), expected[i].odds);
+        EXPECT_EQ(GetOwnOdds(info, slotCount, expected[i].species), expected[i].odds);
         total += expected[i].odds;
     }
     // The expected odds cover all 100 rolls, so nothing else can be in the table.
     EXPECT_EQ(total, 100);
-    for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; i++)
+    for (i = 0; i < slotCount; i++)
     {
         EXPECT_EQ(info->wildPokemon[i].minLevel, level);
         EXPECT_EQ(info->wildPokemon[i].maxLevel, level);
     }
+}
+
+static void ExpectLandTable(const struct WildPokemonInfo *info, const struct ExpectedOdds *expected, u32 count, u32 level)
+{
+    ExpectTable(info, NUM_LAND_MONS_ENCOUNTER_SLOTS, expected, count, level);
+}
+
+static void ExpectFishingTable(u32 mapGroup, u32 mapNum, const struct ExpectedOdds *expected, u32 count, u32 level)
+{
+    ExpectTable(GetFishingTable(mapGroup, mapNum), NUM_FISHING_MONS_ENCOUNTER_SLOTS, expected, count, level);
 }
 
 static void ExpectOwnChancesAreValid(const struct WildPokemonInfo *info, u32 slotCount)
@@ -323,18 +400,19 @@ TEST("Encounter odds: wild Pokémon in the Little Grotto and on Route 101 come f
         EXPECT_GT(seen[j], 0);
 }
 
-// EMBER GROTTO, east of Oldale Town: Fire types in the grass and something else in the pond. The
-// pond's list is still a draft, so these tests check its table against itself, not against a list.
+// EMBER GROTTO, east of Oldale Town: Fire types in the grass and something else in the pond.
 static const struct WildEncounterTypes *GetEmberGrottoTables(void)
 {
-    u32 i;
+    return GetTables(MAP_GROUP(MAP_OLDALE_TOWN_EMBER_GROTTO), MAP_NUM(MAP_OLDALE_TOWN_EMBER_GROTTO));
+}
 
-    for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
-    {
-        if (gWildMonHeaders[i].mapGroup == MAP_GROUP(MAP_OLDALE_TOWN_EMBER_GROTTO) && gWildMonHeaders[i].mapNum == MAP_NUM(MAP_OLDALE_TOWN_EMBER_GROTTO))
-            return &gWildMonHeaders[i].encounterTypes[TIME_OF_DAY_DEFAULT];
-    }
-    return NULL;
+TEST("Encounter odds: the five fishing spots before the first boss have their locked tables (26% the two commons, 16% the rest)")
+{
+    ExpectFishingTable(MAP_GROUP(MAP_OLDALE_TOWN_EMBER_GROTTO), MAP_NUM(MAP_OLDALE_TOWN_EMBER_GROTTO), sEmberGrottoPond, ARRAY_COUNT(sEmberGrottoPond), 4);
+    ExpectFishingTable(MAP_GROUP(MAP_ROUTE103), MAP_NUM(MAP_ROUTE103), sRoute103Fish, ARRAY_COUNT(sRoute103Fish), 4);
+    ExpectFishingTable(MAP_GROUP(MAP_ROUTE102), MAP_NUM(MAP_ROUTE102), sRoute102Pond, ARRAY_COUNT(sRoute102Pond), 5);
+    ExpectFishingTable(MAP_GROUP(MAP_PETALBURG_CITY), MAP_NUM(MAP_PETALBURG_CITY), sPetalburgPonds, ARRAY_COUNT(sPetalburgPonds), 6);
+    ExpectFishingTable(MAP_GROUP(MAP_ROUTE104), MAP_NUM(MAP_ROUTE104), sRoute104Fish, ARRAY_COUNT(sRoute104Fish), 6);
 }
 
 TEST("Encounter odds: the Ember Grotto has a grass table and a fishing table with their own odds")
@@ -348,15 +426,20 @@ TEST("Encounter odds: the Ember Grotto has a grass table and a fishing table wit
     EXPECT(types->fishingMonsInfo->slotChances != NULL);
 }
 
-TEST("Encounter odds: fishing uses a table's own odds (the Ember Grotto's pond)")
+TEST("Encounter odds: the Super Rod hooks only the Pokémon of a spot's list, at the list's level, and all of them turn up")
 {
-    u32 i, j;
-    u16 seen[NUM_FISHING_MONS_ENCOUNTER_SLOTS] = {0};
-    const struct WildEncounterTypes *types = GetEmberGrottoTables();
+    u32 i, j, level = 0, count = 0, mapGroup = 0, mapNum = 0;
+    const struct ExpectedOdds *expected = NULL;
     const struct WildPokemonInfo *info;
+    u16 seen[NUM_FISHING_MONS_ENCOUNTER_SLOTS] = {0};
 
-    EXPECT(types != NULL);
-    info = types->fishingMonsInfo;
+    PARAMETRIZE { mapGroup = MAP_GROUP(MAP_OLDALE_TOWN_EMBER_GROTTO); mapNum = MAP_NUM(MAP_OLDALE_TOWN_EMBER_GROTTO); expected = sEmberGrottoPond; count = ARRAY_COUNT(sEmberGrottoPond); level = 4; }
+    PARAMETRIZE { mapGroup = MAP_GROUP(MAP_ROUTE103); mapNum = MAP_NUM(MAP_ROUTE103); expected = sRoute103Fish; count = ARRAY_COUNT(sRoute103Fish); level = 4; }
+    PARAMETRIZE { mapGroup = MAP_GROUP(MAP_ROUTE102); mapNum = MAP_NUM(MAP_ROUTE102); expected = sRoute102Pond; count = ARRAY_COUNT(sRoute102Pond); level = 5; }
+    PARAMETRIZE { mapGroup = MAP_GROUP(MAP_PETALBURG_CITY); mapNum = MAP_NUM(MAP_PETALBURG_CITY); expected = sPetalburgPonds; count = ARRAY_COUNT(sPetalburgPonds); level = 6; }
+    PARAMETRIZE { mapGroup = MAP_GROUP(MAP_ROUTE104); mapNum = MAP_NUM(MAP_ROUTE104); expected = sRoute104Fish; count = ARRAY_COUNT(sRoute104Fish); level = 6; }
+
+    info = GetFishingTable(mapGroup, mapNum);
     EXPECT(info != NULL);
     EXPECT(info->slotChances != NULL);
     for (i = 0; i < 1000; i++)
@@ -364,13 +447,18 @@ TEST("Encounter odds: fishing uses a table's own odds (the Ember Grotto's pond)"
         u32 species = GenerateFishingWildMon(info, SUPER_ROD);
 
         EXPECT_EQ(GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES), species);
-        for (j = 0; j < NUM_FISHING_MONS_ENCOUNTER_SLOTS; j++)
+        EXPECT_EQ(GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_LEVEL), level);
+        for (j = 0; j < count; j++)
         {
-            if (info->wildPokemon[j].species == species)
+            if (species == expected[j].species)
+            {
                 seen[j]++;
+                break;
+            }
         }
+        EXPECT_LT(j, count);
     }
-    // Every Pokémon of the table turns up: each slot's species was hooked at least once.
-    for (j = 0; j < NUM_FISHING_MONS_ENCOUNTER_SLOTS; j++)
+    // 1,000 casts miss a 16% Pokémon about once in 10^75 tries.
+    for (j = 0; j < count; j++)
         EXPECT_GT(seen[j], 0);
 }
