@@ -3018,14 +3018,17 @@ const struct ItemInfo gItemsInfo[] =
     #else
         .price = 100,
     #endif
+        // Pokémon Emerald Champions: Honey is used on a Pokémon like an evolution stone and evolves
+        // Ursaring into Ursaluna. It no longer attracts wild Pokémon when used in the field.
         .description = COMPOUND_STRING(
             "A sweet honey that\n"
-            "attracts wild\n"
-            "Pokémon when used."),
+            "makes Ursaring\n"
+            "evolve."),
         .pocket = POCKET_ITEMS,
-        .sortType = ITEM_TYPE_STATUS_RECOVERY,
-        .type = ITEM_USE_FIELD,
-        .fieldUseFunc = ItemUseOutOfBattle_Honey,
+        .sortType = ITEM_TYPE_EVOLUTION_ITEM,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_EvolutionStone,
+        .effect = gItemEffect_EvoItem,
         .flingPower = 30,
         .iconPic = gItemIcon_Honey,
         .iconPalette = gItemIconPalette_Honey,
