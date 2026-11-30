@@ -5607,7 +5607,7 @@ static const u16 sResortGorgeousDeluxeRewards[] = {
     ITEM_STARDUST,
     ITEM_STAR_PIECE,
     ITEM_NUGGET,
-    ITEM_RARE_CANDY
+    ITEM_BIG_NUGGET // Pokémon Emerald Champions: was a Rare Candy; Rare Candies are counted (24 in the game)
 };
 
 static u16 SampleResortGorgeousReward(void)

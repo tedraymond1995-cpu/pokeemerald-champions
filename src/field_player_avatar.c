@@ -901,6 +901,10 @@ static void PlayerNotOnBikeMoving(enum Direction direction, u16 heldKeys)
             gPlayerAvatar.creeping = TRUE;
             PlayerWalkSlow(direction);
         }
+        else if (heldKeys & B_BUTTON) // Pokémon Emerald Champions: hold B to surf faster, as in Run & Bun
+        {
+            PlayerWalkFaster(direction);
+        }
         else
         {
             // speed 2 is fast, same speed as running

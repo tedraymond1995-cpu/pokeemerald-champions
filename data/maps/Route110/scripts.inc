@@ -999,3 +999,13 @@ Route110_EventScript_HoneyTree::
 	setflag FLAG_HONEY_TREE_ROUTE_110
 	goto EventScript_ShakeHoneyTree
 	end
+
+@ Pokémon Emerald Champions: the Trick House is closed for now. It isn't needed to progress,
+@ and its prizes don't count toward the game's Rare Candies and Heart Scales.
+Route110_EventScript_TrickHouseClosed::
+	msgbox Route110_Text_TrickHouseClosed, MSGBOX_NPC
+	end
+
+Route110_Text_TrickHouseClosed:
+	.string "The TRICK MASTER is away on a trip.\n"
+	.string "His house stays locked until he's back.$"

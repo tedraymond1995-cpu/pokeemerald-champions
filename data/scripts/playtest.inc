@@ -173,7 +173,7 @@ Playtest_EventScript_Setup::
 	additem ITEM_ULTRA_BALL, 50
 	additem ITEM_FULL_RESTORE, 20
 	additem ITEM_MAX_REVIVE, 20
-	additem ITEM_ESCAPE_ROPE, 10
+	additem ITEM_ESCAPE_ROPE
 	special Playtest_SetMaxMoney
 
 	@ A level 100 team (the starters and the Johto starters, fully evolved).

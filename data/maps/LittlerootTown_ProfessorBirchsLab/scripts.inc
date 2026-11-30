@@ -129,12 +129,14 @@ LittlerootTown_ProfessorBirchsLab_EventScript_GoSeeRival::
 	end
 
 LittlerootTown_ProfessorBirchsLab_EventScript_AgreeToSeeRival::
-	@ Pokémon Emerald Champions: the Infinite Repel and the Endless Candy come with the starter.
+	@ Pokémon Emerald Champions: the Infinite Repel, the Endless Candy and the Escape Rope come with the starter.
+	@ The Escape Rope is a key item here (I_KEY_ESCAPE_ROPE), so it is never used up, and marts don't sell it.
 	@ Poké Balls wait until after the rival (the rival hands them over here, as in vanilla).
 	@ The Super Rod comes from the fisherman on Route 103's west rock.
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_TakeTheseSupplies, MSGBOX_DEFAULT
 	giveitem ITEM_INFINITE_REPEL
 	giveitem ITEM_ENDLESS_CANDY
+	giveitem ITEM_ESCAPE_ROPE
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_GetRivalToTeachYou, MSGBOX_DEFAULT
 	clearflag FLAG_HIDE_ROUTE_101_BOY
 	setvar VAR_BIRCH_LAB_STATE, 3
