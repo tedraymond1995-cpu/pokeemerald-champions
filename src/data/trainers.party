@@ -74,7 +74,6 @@ Comments can be added as C comment blocks
 
 /*Comments can also be on a single line*/
 
-
 === TRAINER_NONE ===
 Name:
 Class: Pkmn Trainer 1
@@ -2613,13 +2612,24 @@ Class: Rich Boy
 Pic: Rich Boy
 Gender: Male
 Music: Rich
-Items: Full Restore
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon @ Nugget
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Persian @ Oran Berry
+Level: 21
+Ability: Technician
+- Fake Out
+- Bite
+- Pay Day
+- Feint
+
+Granbull @ Oran Berry
+Level: 21
+Ability: Intimidate
+- Bite
+- Play Rough
+- Fire Fang
+- Headbutt
 
 === TRAINER_MOLLIE ===
 Name: MOLLIE
@@ -4888,33 +4898,57 @@ Class: Leader
 Pic: Leader Roxanne
 Gender: Female
 Music: Female
-Items: Potion / Potion
 Double Battle: No
 AI: Basic Trainer
 
-Geodude
-Level: 12
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
-- Defense Curl
-- Rock Throw
-- Rock Tomb
-
-Geodude
-Level: 12
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
-- Defense Curl
-- Rock Throw
-- Rock Tomb
-
 Nosepass @ Oran Berry
-Level: 15
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Block
-- Harden
-- Tackle
+Level: 23
+Ability: Sturdy
+- Stealth Rock
+- Thunder Wave
 - Rock Tomb
+- Volt Switch
+
+Tyrunt @ Oran Berry
+Level: 23
+Ability: Strong Jaw
+- Bite
+- Rock Tomb
+- Dragon Tail
+- Stomp
+
+Amaura @ Oran Berry
+Level: 23
+Ability: Refrigerate
+- Echoed Voice
+- Aurora Beam
+- Thunder Wave
+- Freeze-Dry
+
+Omanyte @ Oran Berry
+Level: 23
+Ability: Shell Armor
+- Water Pulse
+- Ancient Power
+- Rock Blast
+- Mud Shot
+
+Larvitar @ Oran Berry
+Level: 23
+Ability: Guts
+- Rock Slide
+- Bite
+- Dig
+- Payback
+
+Aerodactyl @ Sitrus Berry
+Level: 24
+Ability: Rock Head
+Nature: Jolly
+- Rock Slide
+- Crunch
+- Aerial Ace
+- Ice Fang
 
 === TRAINER_BRAWLY_1 ===
 Name: BRAWLY
@@ -6115,10 +6149,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
-Level: 10
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
+Rolycoly @ Oran Berry
+Level: 21
+Ability: Steam Engine
+- Stealth Rock
+- Rapid Spin
+- Rock Tomb
+- Smack Down
+
+Carbink
+Level: 21
+Ability: Sturdy
+- Reflect
+- Rock Tomb
+- Smack Down
+- Harden
 
 === TRAINER_TOMMY ===
 Name: TOMMY
@@ -6129,13 +6174,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
-Level: 8
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+Bonsly @ Oran Berry
+Level: 21
+Ability: Rock Head
+- Sucker Punch
+- Rock Tomb
+- Low Kick
+- Fake Tears
 
-Geodude
-Level: 8
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Rockruff @ Oran Berry
+Level: 21
+Ability: Vital Spirit
+- Rock Throw
+- Bite
+- Sand Attack
+- Rock Tomb
 
 === TRAINER_JOEY ===
 Name: JOEY
@@ -6482,16 +6535,26 @@ Double Battle: No
 AI: Check Bad Move
 
 Magikarp
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 18
+Ability: Swift Swim
+- Flail
+- Bounce
+- Tackle
 
 Magikarp
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 18
+Ability: Swift Swim
+- Flail
+- Bounce
+- Tackle
 
-Magikarp
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gyarados @ Oran Berry
+Level: 20
+Ability: Intimidate
+- Bite
+- Thrash
+- Twister
+- Ice Fang
 
 === TRAINER_CLAUDE ===
 Name: CLAUDE
@@ -8976,13 +9039,29 @@ Music: Twins
 Double Battle: Yes
 AI: Check Bad Move
 
-Seedot
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Plusle @ Oran Berry
+Level: 20
+Ability: Plus
+- Helping Hand
+- Electro Ball
+- Encore
+- Nuzzle
 
-Lotad
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Minun @ Oran Berry
+Level: 20
+Ability: Minus
+- Helping Hand
+- Electro Ball
+- Encore
+- Nuzzle
+
+Pachirisu
+Level: 20
+Ability: Volt Absorb
+- Follow Me
+- Nuzzle
+- Spark
+- Super Fang
 
 === TRAINER_MIU_AND_YUKI ===
 Name: MIU & YUKI
@@ -10806,13 +10885,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
-Level: 8
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Dwebble @ White Herb
+Level: 22
+Ability: Sturdy
+- Shell Smash
+- Rock Blast
+- Bug Bite
+- X-Scissor
 
-Geodude
-Level: 8
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Anorith @ Oran Berry
+Level: 22
+Ability: Battle Armor
+- Aqua Jet
+- Metal Claw
+- Ancient Power
+- Fury Cutter
 
 === TRAINER_BRENDEN ===
 Name: BRENDEN
@@ -11109,13 +11196,37 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Lotad
-Level: 13
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Pignite @ Sitrus Berry
+Level: 26
+Ability: Blaze
+- Flame Charge
+- Arm Thrust
+- Heat Crash
+- Rollout
 
-Tepig
-Level: 15
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Staravia @ Oran Berry
+Level: 25
+Ability: Intimidate
+- Wing Attack
+- Quick Attack
+- Aerial Ace
+- Steel Wing
+
+Kirlia @ Oran Berry
+Level: 25
+Ability: Trace
+- Psybeam
+- Draining Kiss
+- Thunder Wave
+- Calm Mind
+
+Grovyle @ Oran Berry
+Level: 25
+Ability: Overgrow
+- Leaf Blade
+- Quick Attack
+- X-Scissor
+- Pursuit
 
 === TRAINER_BRENDAN_RUSTBORO_MUDKIP ===
 Name: BRENDAN
@@ -11126,13 +11237,37 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Wingull
-Level: 13
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Servine @ Sitrus Berry
+Level: 26
+Ability: Overgrow
+- Leaf Blade
+- Coil
+- Leech Seed
+- Aerial Ace
 
-Snivy
-Level: 15
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Staravia @ Oran Berry
+Level: 25
+Ability: Intimidate
+- Wing Attack
+- Quick Attack
+- Aerial Ace
+- Steel Wing
+
+Kirlia @ Oran Berry
+Level: 25
+Ability: Trace
+- Psybeam
+- Draining Kiss
+- Thunder Wave
+- Calm Mind
+
+Marshtomp @ Oran Berry
+Level: 25
+Ability: Torrent
+- Mud Shot
+- Water Pulse
+- Rock Tomb
+- Protect
 
 === TRAINER_PAXTON ===
 Name: PAXTON
@@ -11233,13 +11368,37 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Slugma
-Level: 13
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Dewott @ Sitrus Berry
+Level: 26
+Ability: Torrent
+- Razor Shell
+- Water Pulse
+- Fury Cutter
+- Revenge
 
-Oshawott
-Level: 15
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Staravia @ Oran Berry
+Level: 25
+Ability: Intimidate
+- Wing Attack
+- Quick Attack
+- Aerial Ace
+- Steel Wing
+
+Kirlia @ Oran Berry
+Level: 25
+Ability: Trace
+- Psybeam
+- Draining Kiss
+- Thunder Wave
+- Calm Mind
+
+Combusken @ Oran Berry
+Level: 25
+Ability: Blaze
+- Double Kick
+- Flame Charge
+- Peck
+- Bulk Up
 
 === TRAINER_MAY_RUSTBORO_MUDKIP ===
 Name: MAY
@@ -11250,13 +11409,37 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-Wingull
-Level: 13
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Servine @ Sitrus Berry
+Level: 26
+Ability: Overgrow
+- Leaf Blade
+- Coil
+- Leech Seed
+- Aerial Ace
 
-Snivy
-Level: 15
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Staravia @ Oran Berry
+Level: 25
+Ability: Intimidate
+- Wing Attack
+- Quick Attack
+- Aerial Ace
+- Steel Wing
+
+Kirlia @ Oran Berry
+Level: 25
+Ability: Trace
+- Psybeam
+- Draining Kiss
+- Thunder Wave
+- Calm Mind
+
+Marshtomp @ Oran Berry
+Level: 25
+Ability: Torrent
+- Mud Shot
+- Water Pulse
+- Rock Tomb
+- Protect
 
 === TRAINER_MAXIE_MAGMA_HIDEOUT ===
 Name: MAXIE
@@ -11337,13 +11520,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Lotad
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Skiploom @ Oran Berry
+Level: 20
+Ability: Infiltrator
+- Sleep Powder
+- Bullet Seed
+- Acrobatics
+- Leech Seed
 
-Shroomish
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Jigglypuff @ Oran Berry
+Level: 20
+Ability: Competitive
+- Sing
+- Disarming Voice
+- Rollout
+- Defense Curl
 
 === TRAINER_JANICE ===
 Name: JANICE
@@ -11549,21 +11740,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Wurmple
-Level: 3
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Beautifly @ Oran Berry
+Level: 19
+Ability: Swarm
+- Gust
+- Mega Drain
+- Stun Spore
+- Bug Bite
 
-Wurmple
-Level: 3
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Wurmple
-Level: 3
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Wurmple
-Level: 3
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dustox
+Level: 19
+Ability: Shield Dust
+- Confusion
+- Toxic
+- Protect
+- Bug Bite
 
 === TRAINER_JOSE ===
 Name: JOSE
@@ -11638,13 +11829,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Nincada
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ninjask
+Level: 20
+Ability: Speed Boost
+- Baton Pass
+- Fury Cutter
+- Aerial Ace
+- Swords Dance
 
-Nincada
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Shedinja
+Level: 20
+Ability: Wonder Guard
+- Shadow Sneak
+- Fury Cutter
+- Confuse Ray
+- Sand Attack
 
 === TRAINER_JAMES_2 ===
 Name: JAMES
@@ -14425,13 +14624,37 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Lotad
-Level: 13
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Pignite @ Sitrus Berry
+Level: 26
+Ability: Blaze
+- Flame Charge
+- Arm Thrust
+- Heat Crash
+- Rollout
 
-Tepig
-Level: 15
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Staravia @ Oran Berry
+Level: 25
+Ability: Intimidate
+- Wing Attack
+- Quick Attack
+- Aerial Ace
+- Steel Wing
+
+Kirlia @ Oran Berry
+Level: 25
+Ability: Trace
+- Psybeam
+- Draining Kiss
+- Thunder Wave
+- Calm Mind
+
+Grovyle @ Oran Berry
+Level: 25
+Ability: Overgrow
+- Leaf Blade
+- Quick Attack
+- X-Scissor
+- Pursuit
 
 === TRAINER_MAY_RUSTBORO_TORCHIC ===
 Name: MAY
@@ -14442,13 +14665,37 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Torkoal
-Level: 13
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Dewott @ Sitrus Berry
+Level: 26
+Ability: Torrent
+- Razor Shell
+- Water Pulse
+- Fury Cutter
+- Revenge
 
-Oshawott
-Level: 15
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Staravia @ Oran Berry
+Level: 25
+Ability: Intimidate
+- Wing Attack
+- Quick Attack
+- Aerial Ace
+- Steel Wing
+
+Kirlia @ Oran Berry
+Level: 25
+Ability: Trace
+- Psybeam
+- Draining Kiss
+- Thunder Wave
+- Calm Mind
+
+Combusken @ Oran Berry
+Level: 25
+Ability: Blaze
+- Double Kick
+- Flame Charge
+- Peck
+- Bulk Up
 
 === TRAINER_ROXANNE_2 ===
 Name: ROXANNE

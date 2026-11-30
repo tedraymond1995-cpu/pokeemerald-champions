@@ -689,15 +689,15 @@
 #define FLAG_ITEM_ROUTE_106_RARE_CANDY  0x278 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_ROUTE_106_X_ATTACK  0x279 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_ROUTE_107_NEVER_MELT_ICE  0x27A // Pokémon Emerald Champions: item ball
-#define FLAG_UNUSED_0x27B  0x27B // Unused Flag
-#define FLAG_UNUSED_0x27C  0x27C // Unused Flag
-#define FLAG_UNUSED_0x27D  0x27D // Unused Flag
-#define FLAG_UNUSED_0x27E  0x27E // Unused Flag
-#define FLAG_UNUSED_0x27F  0x27F // Unused Flag
-#define FLAG_UNUSED_0x280  0x280 // Unused Flag
-#define FLAG_UNUSED_0x281  0x281 // Unused Flag
-#define FLAG_UNUSED_0x282  0x282 // Unused Flag
-#define FLAG_UNUSED_0x283  0x283 // Unused Flag
+#define FLAG_HIDE_ROUTE_116_RIVAL  0x27B // Pokémon Emerald Champions: rival at Rusturf Tunnel after Roxanne
+#define FLAG_ITEM_ROUTE_104_RARE_CANDY_LYLE  0x27C // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_ROUTE_104_RARE_CANDY_IVAN  0x27D // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_ROUTE_104_HEART_SCALE  0x27E // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_PETAL_GROTTO_FAIRY_FEATHER  0x27F // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_RUSTBORO_CITY_DRAGON_FANG  0x280 // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_RUSTBORO_CITY_HEART_SCALE_1  0x281 // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_RUSTBORO_CITY_HEART_SCALE_2  0x282 // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_RUSTBORO_CITY_X_SP_DEF  0x283 // Pokémon Emerald Champions: item ball
 #define FLAG_UNUSED_0x284  0x284 // Unused Flag
 #define FLAG_UNUSED_0x285  0x285 // Unused Flag
 #define FLAG_UNUSED_0x286  0x286 // Unused Flag

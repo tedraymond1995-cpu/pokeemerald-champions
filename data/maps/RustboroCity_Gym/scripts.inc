@@ -17,7 +17,18 @@ RustboroCity_Gym_EventScript_RoxanneDefeated::
 	msgbox RustboroCity_Gym_Text_StoneBadgeInfoTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_DEFEATED_RUSTBORO_GYM
 	setflag FLAG_BADGE01_GET
-	setvar VAR_RUSTBORO_CITY_STATE, 1
+	@ Pokémon Emerald Champions: the Devon Goods and the Letter are done before Brawly, so Rustboro's
+	@ theft and Mr. Stone's errands are skipped (state 8 = after vanilla's rival scene). The road to
+	@ Wattson opens: Rusturf Tunnel's rocks are gone, Wanda's boyfriend waits inside with HM Strength,
+	@ and the rival waits at the tunnel mouth on Route 116.
+	setvar VAR_RUSTBORO_CITY_STATE, 8
+	setflag FLAG_HIDE_RUSTURF_TUNNEL_ROCK_1
+	setflag FLAG_HIDE_RUSTURF_TUNNEL_ROCK_2
+	setflag FLAG_RUSTURF_TUNNEL_OPENED
+	setflag FLAG_HIDE_ROUTE_116_WANDAS_BOYFRIEND
+	clearflag FLAG_HIDE_RUSTURF_TUNNEL_WANDAS_BOYFRIEND
+	clearflag FLAG_HIDE_RUSTURF_TUNNEL_WANDA
+	clearflag FLAG_HIDE_ROUTE_116_RIVAL
 	addvar VAR_PETALBURG_GYM_STATE, 1
 	setvar VAR_0x8008, 1
 	call Common_EventScript_SetGymTrainers

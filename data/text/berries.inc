@@ -4,10 +4,11 @@ PetalburgCity_Gym_Text_GiveEnigmaBerry:
 	.string "I'd like you to have it.$"
 
 Route104_Text_PlantBerriesInSoilTakeThis:
-	.string "If you see BERRIES growing in loamy\n"
-	.string "soil, feel free to take them.\p"
-	.string "But make sure you plant a BERRY in the\n"
-	.string "same spot. That's common courtesy.\p"
+	@ Pokémon Emerald Champions: berries are finite (trees never regrow, soil can't be planted)
+	.string "BERRY trees around here only bear\n"
+	.string "fruit once. When a tree's picked\l"
+	.string "clean, it never grows back.\p"
+	.string "So think before you take them all.\n"
 	.string "Here, I'll share this with you.$"
 
 Route104_Text_TrainersOftenMakeMonHoldBerries:
@@ -151,18 +152,15 @@ Route104_PrettyPetalFlowerShop_Text_IntroLearnAboutBerries:
 	.string "BERRIES?$"
 
 Route104_PrettyPetalFlowerShop_Text_BerriesExplanation:
+	@ Pokémon Emerald Champions: berries are finite
 	.string "BERRIES grow on trees that thrive\n"
 	.string "only in soft, loamy soil.\p"
-	.string "If you take some BERRIES, be sure to\n"
-	.string "plant one in the loamy soil again.\p"
-	.string "A planted BERRY will soon sprout,\n"
-	.string "grow into a plant, flower beautifully,\l"
-	.string "then grow BERRIES again.\p"
-	.string "I want to see the whole wide world\n"
-	.string "filled with beautiful flowers.\l"
-	.string "That's my dream.\p"
-	.string "Please help me, {PLAYER}{KUN}. Plant BERRIES\n"
-	.string "and bring more flowers into the world.$"
+	.string "Each tree bears one big crop, and once\n"
+	.string "it's picked clean, it won't grow back.\p"
+	.string "And sadly, nothing we plant will take\n"
+	.string "root in this soil anymore.\p"
+	.string "So treasure every BERRY you find,\n"
+	.string "{PLAYER}{KUN}.$"
 
 Route104_PrettyPetalFlowerShop_Text_FlowersBringHappiness:
 	.string "Flowers bring so much happiness to\n"
@@ -176,14 +174,11 @@ Route104_PrettyPetalFlowerShop_Text_YouCanHaveThis:
 	.string "of it. You can have this.$"
 
 Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation:
-	.string "While BERRY plants are growing,\n"
-	.string "water them with the WAILMER PAIL.\p"
-	.string "Oh, another thing.\p"
-	.string "If you don't pick BERRIES for a while,\n"
-	.string "they'll drop off onto the ground.\l"
-	.string "But they'll sprout again.\p"
-	.string "Isn't that awesome?\n"
-	.string "It's like they have the will to live.$"
+	@ Pokémon Emerald Champions: no Wailmer Pail (soil can't be planted)
+	.string "I wanted to give you a watering can,\n"
+	.string "but nothing grows from new seeds here.\p"
+	.string "The BERRY trees out there are all\n"
+	.string "there is. Pick them wisely!$"
 
 Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers:
 	.string "I'm trying to be like my big sisters.\n"
@@ -192,11 +187,9 @@ Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers:
 	.string "It's for you!$"
 
 Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries:
-	.string "You can plant a BERRY and grow it big,\n"
-	.string "or you can make a POKéMON hold it.\p"
-	.string "But now they have a machine that mixes\n"
-	.string "up different BERRIES and makes candies\l"
-	.string "for POKéMON.\p"
+	@ Pokémon Emerald Champions: berries are finite
+	.string "You can make a POKéMON hold a BERRY,\n"
+	.string "or mix BERRIES into candies.\p"
 	.string "I want some candy, too.$"
 
 SootopolisCity_Text_NameIsKiriHaveOneOfThese:
