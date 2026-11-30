@@ -231,6 +231,100 @@ static u32 GetOwnOdds(const struct WildPokemonInfo *info, u32 slotCount, enum Sp
     return odds;
 }
 
+// Splits 2 and 3 (to Brawly), locked by the owner on 30 Nov 2026.
+static const struct ExpectedOdds sRoute110[] =
+{
+    {SPECIES_ELECTRIKE, 10},
+    {SPECIES_PLUSLE, 10},
+    {SPECIES_MINUN, 8},
+    {SPECIES_PICHU, 8},
+    {SPECIES_MAREEP, 8},
+    {SPECIES_BLITZLE, 8},
+    {SPECIES_ELEKID, 8},
+    {SPECIES_PAWMI, 8},
+    {SPECIES_YAMPER, 8},
+    {SPECIES_EMOLGA, 8},
+    {SPECIES_VOLTORB, 8},
+    {SPECIES_TOXEL, 8},
+};
+
+static const struct ExpectedOdds sDewfordGrass[] =
+{
+    {SPECIES_ABRA, 10},
+    {SPECIES_SPOINK, 10},
+    {SPECIES_NATU, 8},
+    {SPECIES_DROWZEE, 8},
+    {SPECIES_MEDITITE, 8},
+    {SPECIES_CHINGLING, 8},
+    {SPECIES_MUNNA, 8},
+    {SPECIES_WOOBAT, 8},
+    {SPECIES_HATENNA, 8},
+    {SPECIES_FLITTLE, 8},
+    {SPECIES_SMOOCHUM, 8},
+    {SPECIES_INKAY, 8},
+};
+
+static const struct ExpectedOdds sGraniteCave[] =
+{
+    {SPECIES_ARON, 10},
+    {SPECIES_GEODUDE, 10},
+    {SPECIES_ROGGENROLA, 8},
+    {SPECIES_TOGEDEMARU, 8},
+    {SPECIES_NACLI, 8},
+    {SPECIES_NOSEPASS, 8},
+    {SPECIES_ONIX, 8},
+    {SPECIES_BRONZOR, 8},
+    {SPECIES_KLINK, 8},
+    {SPECIES_PAWNIARD, 8},
+    {SPECIES_TINKATINK, 8},
+    {SPECIES_VAROOM, 8},
+};
+
+static const struct ExpectedOdds sRoute109Fish[] =
+{
+    {SPECIES_FINNEON, 26},
+    {SPECIES_REMORAID, 26},
+    {SPECIES_ARROKUDA, 16},
+    {SPECIES_GOLDEEN, 16},
+    {SPECIES_LUVDISC, 16},
+};
+
+static const struct ExpectedOdds sSlateportFish[] =
+{
+    {SPECIES_REMORAID, 26},
+    {SPECIES_CARVANHA, 26},
+    {SPECIES_CHINCHOU, 16},
+    {SPECIES_SKRELP, 16},
+    {SPECIES_TYNAMO, 16},
+};
+
+static const struct ExpectedOdds sDewfordFish[] =
+{
+    {SPECIES_ARROKUDA, 26},
+    {SPECIES_FINNEON, 26},
+    {SPECIES_QWILFISH, 16},
+    {SPECIES_WISHIWASHI, 16},
+    {SPECIES_BASCULIN, 16},
+};
+
+static const struct ExpectedOdds sRoute106Fish[] =
+{
+    {SPECIES_MANTYKE, 26},
+    {SPECIES_FINNEON, 26},
+    {SPECIES_BRUXISH, 16},
+    {SPECIES_ARROKUDA, 16},
+    {SPECIES_FEEBAS, 16},
+};
+
+static const struct ExpectedOdds sRoute107Fish[] =
+{
+    {SPECIES_CARVANHA, 26},
+    {SPECIES_REMORAID, 26},
+    {SPECIES_FEEBAS, 16},
+    {SPECIES_QWILFISH, 16},
+    {SPECIES_ALOMOMOLA, 16},
+};
+
 // Fails unless the table gives exactly the expected Pokémon, with the expected odds, at one level.
 static void ExpectTable(const struct WildPokemonInfo *info, u32 slotCount, const struct ExpectedOdds *expected, u32 count, u32 level)
 {
@@ -461,4 +555,23 @@ TEST("Encounter odds: the Super Rod hooks only the Pokémon of a spot's list, at
     // 1,000 casts miss a 16% Pokémon about once in 10^75 tries.
     for (j = 0; j < count; j++)
         EXPECT_GT(seen[j], 0);
+}
+
+TEST("Encounter odds: the grass and cave tables to Brawly are locked (10% the two commons, 8% the rest)")
+{
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE110), MAP_NUM(MAP_ROUTE110)), sRoute110, ARRAY_COUNT(sRoute110), 11);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_DEWFORD_TOWN), MAP_NUM(MAP_DEWFORD_TOWN)), sDewfordGrass, ARRAY_COUNT(sDewfordGrass), 14);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_GRANITE_CAVE_1F), MAP_NUM(MAP_GRANITE_CAVE_1F)), sGraniteCave, ARRAY_COUNT(sGraniteCave), 15);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_GRANITE_CAVE_B1F), MAP_NUM(MAP_GRANITE_CAVE_B1F)), sGraniteCave, ARRAY_COUNT(sGraniteCave), 15);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_GRANITE_CAVE_B2F), MAP_NUM(MAP_GRANITE_CAVE_B2F)), sGraniteCave, ARRAY_COUNT(sGraniteCave), 15);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_GRANITE_CAVE_STEVENS_ROOM), MAP_NUM(MAP_GRANITE_CAVE_STEVENS_ROOM)), sGraniteCave, ARRAY_COUNT(sGraniteCave), 15);
+}
+
+TEST("Encounter odds: the sea fishing tables to Brawly are locked (26% the two commons, 16% the rest)")
+{
+    ExpectFishingTable(MAP_GROUP(MAP_ROUTE109), MAP_NUM(MAP_ROUTE109), sRoute109Fish, ARRAY_COUNT(sRoute109Fish), 11);
+    ExpectFishingTable(MAP_GROUP(MAP_SLATEPORT_CITY), MAP_NUM(MAP_SLATEPORT_CITY), sSlateportFish, ARRAY_COUNT(sSlateportFish), 11);
+    ExpectFishingTable(MAP_GROUP(MAP_DEWFORD_TOWN), MAP_NUM(MAP_DEWFORD_TOWN), sDewfordFish, ARRAY_COUNT(sDewfordFish), 14);
+    ExpectFishingTable(MAP_GROUP(MAP_ROUTE106), MAP_NUM(MAP_ROUTE106), sRoute106Fish, ARRAY_COUNT(sRoute106Fish), 14);
+    ExpectFishingTable(MAP_GROUP(MAP_ROUTE107), MAP_NUM(MAP_ROUTE107), sRoute107Fish, ARRAY_COUNT(sRoute107Fish), 14);
 }
