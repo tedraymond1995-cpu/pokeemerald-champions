@@ -575,3 +575,26 @@ TEST("Encounter odds: the sea fishing tables to Brawly are locked (26% the two c
     ExpectFishingTable(MAP_GROUP(MAP_ROUTE106), MAP_NUM(MAP_ROUTE106), sRoute106Fish, ARRAY_COUNT(sRoute106Fish), 14);
     ExpectFishingTable(MAP_GROUP(MAP_ROUTE107), MAP_NUM(MAP_ROUTE107), sRoute107Fish, ARRAY_COUNT(sRoute107Fish), 14);
 }
+
+// Pokémon Emerald Champions: the Petal Grotto (Roxanne split), list C the owner picked on 30 Nov 2026:
+// meadow grazers at level 22, 10% the two commons and 8% the rest.
+static const struct ExpectedOdds sPetalGrotto[] =
+{
+    {SPECIES_PHANPY, 10},
+    {SPECIES_SKIDDO, 10},
+    {SPECIES_DEERLING, 8},
+    {SPECIES_BOUFFALANT, 8},
+    {SPECIES_TAUROS, 8},
+    {SPECIES_MILTANK, 8},
+    {SPECIES_SMOLIV, 8},
+    {SPECIES_MUDBRAY, 8},
+    {SPECIES_BOUNSWEET, 8},
+    {SPECIES_SUNKERN, 8},
+    {SPECIES_GIRAFARIG, 8},
+    {SPECIES_LECHONK, 8},
+};
+
+TEST("Encounter odds: the Petal Grotto has its locked meadow table")
+{
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE104_PETAL_GROTTO), MAP_NUM(MAP_ROUTE104_PETAL_GROTTO)), sPetalGrotto, ARRAY_COUNT(sPetalGrotto), 22);
+}
