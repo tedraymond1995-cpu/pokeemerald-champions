@@ -5,6 +5,7 @@ Route116_MapScripts::
 	.byte 0
 
 Route116_OnTransition:
+	call Common_EventScript_SetupRivalGfxId @ Pokémon Emerald Champions: the rival waits at Rusturf Tunnel
 	call_if_set FLAG_RECOVERED_DEVON_GOODS, Route116_EventScript_SetWandasBoyfriendPos
 	call_if_eq VAR_SHOULD_END_ABNORMAL_WEATHER, 1, AbnormalWeather_EventScript_HideMapNamePopup
 	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_116_NORTH, AbnormalWeather_StartGroudonWeather
@@ -468,3 +469,93 @@ Route116_Text_TrainerTipsBagHasPockets:
 	.string "No TRAINER can afford to be without\n"
 	.string "a BAG of their own.$"
 
+
+@ Pokémon Emerald Champions: the rival battle between Roxanne and Wattson, at the mouth of
+@ Rusturf Tunnel (shown once Roxanne is beaten). Teams: TRAINER_MAY/BRENDAN_RUSTBORO_* (the
+@ vanilla Rustboro rival IDs; _TREECKO means the player picked Bulbasaur, as everywhere).
+Route116_EventScript_Rival::
+	lockall
+	call RustboroCity_EventScript_PlayRivalMusic
+	applymovement LOCALID_ROUTE116_RIVAL, Common_Movement_FacePlayer
+	waitmovement 0
+	checkplayergender
+	goto_if_eq VAR_RESULT, FEMALE, Route116_EventScript_RivalBrendan
+	msgbox Route116_Text_MayIntro, MSGBOX_DEFAULT
+	switch VAR_STARTER_MON
+	case 0, Route116_EventScript_BattleMayTreecko
+	case 1, Route116_EventScript_BattleMayTorchic
+	case 2, Route116_EventScript_BattleMayMudkip
+	end
+
+Route116_EventScript_BattleMayTreecko::
+	trainerbattle_no_intro TRAINER_MAY_RUSTBORO_TREECKO, Route116_Text_MayDefeat
+	goto Route116_EventScript_MayAfter
+Route116_EventScript_BattleMayTorchic::
+	trainerbattle_no_intro TRAINER_MAY_RUSTBORO_TORCHIC, Route116_Text_MayDefeat
+	goto Route116_EventScript_MayAfter
+Route116_EventScript_BattleMayMudkip::
+	trainerbattle_no_intro TRAINER_MAY_RUSTBORO_MUDKIP, Route116_Text_MayDefeat
+	goto Route116_EventScript_MayAfter
+
+Route116_EventScript_MayAfter::
+	msgbox Route116_Text_MayAfter, MSGBOX_DEFAULT
+	goto Route116_EventScript_RivalLeave
+
+Route116_EventScript_RivalBrendan::
+	msgbox Route116_Text_BrendanIntro, MSGBOX_DEFAULT
+	switch VAR_STARTER_MON
+	case 0, Route116_EventScript_BattleBrendanTreecko
+	case 1, Route116_EventScript_BattleBrendanTorchic
+	case 2, Route116_EventScript_BattleBrendanMudkip
+	end
+
+Route116_EventScript_BattleBrendanTreecko::
+	trainerbattle_no_intro TRAINER_BRENDAN_RUSTBORO_TREECKO, Route116_Text_BrendanDefeat
+	goto Route116_EventScript_BrendanAfter
+Route116_EventScript_BattleBrendanTorchic::
+	trainerbattle_no_intro TRAINER_BRENDAN_RUSTBORO_TORCHIC, Route116_Text_BrendanDefeat
+	goto Route116_EventScript_BrendanAfter
+Route116_EventScript_BattleBrendanMudkip::
+	trainerbattle_no_intro TRAINER_BRENDAN_RUSTBORO_MUDKIP, Route116_Text_BrendanDefeat
+	goto Route116_EventScript_BrendanAfter
+
+Route116_EventScript_BrendanAfter::
+	msgbox Route116_Text_BrendanAfter, MSGBOX_DEFAULT
+Route116_EventScript_RivalLeave::
+	closemessage
+	setflag FLAG_DEFEATED_RIVAL_RUSTBORO
+	setflag FLAG_HIDE_ROUTE_116_RIVAL
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_ROUTE116_RIVAL
+	fadescreen FADE_FROM_BLACK
+	savebgm MUS_DUMMY
+	fadedefaultbgm
+	releaseall
+	end
+
+Route116_Text_MayIntro:
+	.string "MAY: {PLAYER}{KUN}! You beat ROXANNE too?\p"
+	.string "The tunnel's open, so I'm heading for\n"
+	.string "MAUVILLE and WATTSON next.\p"
+	.string "But first, let's see whose team grew\n"
+	.string "up more!$"
+
+Route116_Text_MayDefeat:
+	.string "Hmm… You really are getting strong!$"
+
+Route116_Text_MayAfter:
+	.string "MAY: I'll train harder in the tunnel.\n"
+	.string "See you in MAUVILLE!$"
+
+Route116_Text_BrendanIntro:
+	.string "BRENDAN: {PLAYER}! So you got ROXANNE's\n"
+	.string "badge as well.\p"
+	.string "I'm going through this tunnel to\n"
+	.string "MAUVILLE. Before that, a battle!$"
+
+Route116_Text_BrendanDefeat:
+	.string "Not bad at all…$"
+
+Route116_Text_BrendanAfter:
+	.string "BRENDAN: I won't lose next time.\n"
+	.string "See you in MAUVILLE.$"
