@@ -419,31 +419,26 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer
 
-Murkrow @ Lum Berry
+Carvanha @ Oran Berry
 Level: 15
-Ability: Insomnia
-Nature: Jolly
-- Wing Attack
-- Payback
-- Night Shade
-
-Skrelp @ Black Sludge
-Level: 16
-Ability: Poison Point
-Nature: Timid
-- Water Pulse
-- Acid
-- Protect
-- Toxic
-
-Tirtouga @ Rindo Berry
-Level: 16
-Ability: Solid Rock
-Nature: Sassy
-- Ancient Power
-- Brine
+Ability: Speed Boost
 - Aqua Jet
-- Mud Shot
+- Bite
+- Poison Fang
+- Ice Fang
+
+Murkrow
+Level: 15
+Ability: Prankster
+- Taunt
+- Pursuit
+- Wing Attack
+
+Wingull @ Oran Berry
+Level: 16
+Ability: Keen Eye
+- Air Cutter
+- Water Pulse
 
 === TRAINER_GRUNT_MUSEUM_2 ===
 Name: GRUNT
@@ -454,32 +449,30 @@ Music: Aqua
 Double Battle: No
 AI: Basic Trainer
 
-Mareanie @ Black Sludge
+Wailmer @ Oran Berry
 Level: 16
-Ability: Merciless
-Nature: Calm
-- Venoshock
-- Baneful Bunker
-- Soak
-- Toxic
+Ability: Water Veil
+- Rollout
+- Defense Curl
+- Water Pulse
+- Astonish
 
-Frillish @ Lum Berry
+Mareanie @ Black Sludge
 Level: 15
-Ability: Cursed Body
+Ability: Merciless
 Nature: Bold
+- Toxic
+- Recover
+- Venoshock
+- Bite
+
+Frillish @ Oran Berry
+Level: 16
+Ability: Cursed Body
 - Hex
 - Water Pulse
-- Shock Wave
-- Recover
-
-Whirlipede @ Rocky Helmet
-Level: 16
-Ability: Speed Boost
-Nature: Sassy
-- Venoshock
-- Poison Tail
-- Pin Missile
-- Rollout
+- Will-O-Wisp
+- Absorb
 
 === TRAINER_GRUNT_SPACE_CENTER_1 ===
 Name: GRUNT
@@ -1111,13 +1104,19 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Azurill
+Spheal @ Oran Berry
 Level: 12
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Ability: Thick Fat
+- Defense Curl
+- Ice Ball
+- Rollout
 
-Azurill
-Level: 12
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Psyduck
+Level: 11
+Ability: Damp
+- Water Gun
+- Confusion
+- Disable
 
 === TRAINER_AUSTINA ===
 Name: AUSTINA
@@ -1222,13 +1221,14 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon
+Buizel @ Oran Berry
 Level: 13
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-- Sand Attack
-- Headbutt
-- Tail Whip
-- Surf
+Ability: Water Veil
+Nature: Jolly
+- Aqua Jet
+- Quick Attack
+- Bite
+- Pursuit
 
 === TRAINER_SIMON ===
 Name: SIMON
@@ -3261,9 +3261,13 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Machop
-Level: 13
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Scraggy @ Oran Berry
+Level: 18
+Ability: Intimidate
+- Low Kick
+- Payback
+- Headbutt
+- Bulk Up
 
 === TRAINER_HITOSHI ===
 Name: HITOSHI
@@ -4918,33 +4922,55 @@ Class: Leader
 Pic: Leader Brawly
 Gender: Male
 Music: Male
-Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Machop
-Level: 16
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Karate Chop
-- Low Kick
-- Seismic Toss
+Scraggy @ Oran Berry
+Level: 19
+Ability: Intimidate
+- Fake Out
+- Knock Off
+- Brick Break
 - Bulk Up
 
-Meditite
-Level: 16
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Focus Punch
-- Light Screen
-- Reflect
+Hawlucha @ Oran Berry
+Level: 19
+Ability: Unburden
+- Aerial Ace
+- Karate Chop
+- Detect
+- Hone Claws
+
+Croagunk @ Oran Berry
+Level: 19
+Ability: Dry Skin
+- Brick Break
+- Poison Jab
+- Sucker Punch
+- Fake Out
+
+Meditite @ Oran Berry
+Level: 19
+Ability: Pure Power
+- Force Palm
+- Zen Headbutt
+- Detect
+- Fake Out
+
+Machop @ Flame Orb
+Level: 19
+Ability: Guts
+- Karate Chop
+- Knock Off
 - Bulk Up
 
 Makuhita @ Sitrus Berry
-Level: 19
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Arm Thrust
-- Vital Throw
-- Reversal
+Level: 20
+Ability: Thick Fat
+- Fake Out
+- Force Palm
 - Bulk Up
+- Vital Throw
 
 === TRAINER_WATTSON_1 ===
 Name: WATTSON
@@ -6498,16 +6524,22 @@ Double Battle: No
 AI: Check Bad Move
 
 Magikarp
-Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Tentacool
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 14
+Ability: Swift Swim
+- Flail
+- Bounce
 
 Magikarp
-Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 14
+Ability: Swift Swim
+- Flail
+
+Tentacool @ Oran Berry
+Level: 14
+Ability: Clear Body
+- Acid Spray
+- Water Pulse
+- Wrap
 
 === TRAINER_NED ===
 Name: NED
@@ -6518,9 +6550,13 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Tentacool
-Level: 11
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Qwilfish @ Oran Berry
+Level: 16
+Ability: Intimidate
+- Aqua Jet
+- Pin Missile
+- Poison Jab
+- Spikes
 
 === TRAINER_DALE ===
 Name: DALE
@@ -7966,9 +8002,13 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 13
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Croagunk @ Oran Berry
+Level: 19
+Ability: Dry Skin
+- Fake Out
+- Brick Break
+- Poison Jab
+- Sucker Punch
 
 === TRAINER_LAURA ===
 Name: LAURA
@@ -7979,9 +8019,13 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 13
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Mankey @ Oran Berry
+Level: 18
+Ability: Defiant
+- Karate Chop
+- Low Kick
+- Pursuit
+- Seismic Toss
 
 === TRAINER_CYNDY_1 ===
 Name: CYNDY
@@ -9071,13 +9115,19 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
+Makuhita @ Oran Berry
+Level: 12
+Ability: Thick Fat
+- Fake Out
+- Arm Thrust
+- Bulk Up
+
 Wingull
 Level: 12
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-
-Machop
-Level: 12
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Ability: Keen Eye
+- Wing Attack
+- Water Gun
+- Supersonic
 
 === TRAINER_EDMOND ===
 Name: EDMOND
@@ -9088,9 +9138,12 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Wingull
+Wingull @ Oran Berry
 Level: 13
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: Keen Eye
+- Air Cutter
+- Water Gun
+- Supersonic
 
 === TRAINER_ERNEST_1 ===
 Name: ERNEST
@@ -10770,9 +10823,13 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Machop
-Level: 13
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Timburr @ Oran Berry
+Level: 17
+Ability: Iron Fist
+- Mach Punch
+- Low Kick
+- Rock Throw
+- Bulk Up
 
 === TRAINER_LILITH ===
 Name: LILITH
@@ -10783,9 +10840,13 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 13
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Riolu @ Oran Berry
+Level: 17
+Ability: Prankster
+- Feint
+- Force Palm
+- Quick Attack
+- Copycat
 
 === TRAINER_CRISTIAN ===
 Name: CRISTIAN
@@ -10796,9 +10857,13 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Makuhita
-Level: 13
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Makuhita @ Oran Berry
+Level: 18
+Ability: Thick Fat
+- Fake Out
+- Force Palm
+- Vital Throw
+- Bulk Up
 
 === TRAINER_SYLVIA ===
 Name: SYLVIA
@@ -13210,9 +13275,12 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Marill
+Psyduck @ Oran Berry
 Level: 13
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: Cloud Nine
+- Water Pulse
+- Confusion
+- Disable
 
 === TRAINER_CHANDLER ===
 Name: CHANDLER
@@ -13223,13 +13291,20 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Tentacool
-Level: 12
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Azurill @ Oran Berry
+Level: 11
+Ability: Huge Power
+Nature: Adamant
+- Slam
+- Bubble
+- Charm
 
-Tentacool
+Marill @ Oran Berry
 Level: 12
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: Huge Power
+- Aqua Tail
+- Rollout
+- Defense Curl
 
 === TRAINER_KALEB ===
 Name: KALEB
@@ -17109,8 +17184,24 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-Geodude
-Level: 16
+Hippopotas @ Smooth Rock
+Level: 17
+Ability: Sand Stream
+- Bite
+- Yawn
+- Rock Tomb
 
-Aron
+Sandshrew @ Oran Berry
 Level: 16
+Ability: Sand Rush
+- Rapid Spin
+- Rock Tomb
+- Bulldoze
+- Defense Curl
+
+Drilbur
+Level: 17
+Ability: Sand Rush
+- Metal Claw
+- Rock Slide
+- Rapid Spin
