@@ -675,14 +675,14 @@
 #define FLAG_ITEM_PETALBURG_CITY_MYSTIC_WATER  0x26A // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_ROUTE_110_MAGNET  0x26B // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_DEWFORD_TOWN_BLACK_BELT  0x26C // Pokémon Emerald Champions: item ball
-#define FLAG_ITEM_ROUTE_102_RARE_CANDY  0x26D // Pokémon Emerald Champions: item ball
-#define FLAG_ITEM_ROUTE_104_RARE_CANDY  0x26E // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_ROUTE_102_X_DEFENSE  0x26D // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_ROUTE_104_REVIVE  0x26E // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_ROUTE_103_SILK_SCARF  0x26F // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_PETALBURG_WOODS_HEART_SCALE  0x270 // Pokémon Emerald Champions: item ball
-#define FLAG_ITEM_ROUTE_109_RARE_CANDY_1  0x271 // Pokémon Emerald Champions: item ball
-#define FLAG_ITEM_ROUTE_109_RARE_CANDY_2  0x272 // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_ROUTE_109_RARE_CANDY  0x271 // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_ROUTE_109_X_SP_ATK  0x272 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_ROUTE_109_SOFT_SAND  0x273 // Pokémon Emerald Champions: item ball
-#define FLAG_ITEM_ROUTE_110_RARE_CANDY  0x274 // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_ROUTE_110_REVIVE  0x274 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_ROUTE_110_POISON_BARB  0x275 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_SLATEPORT_CITY_TWISTED_SPOON  0x276 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_SLATEPORT_CITY_HEART_SCALE  0x277 // Pokémon Emerald Champions: item ball
@@ -1058,7 +1058,7 @@
 #define FLAG_ITEM_ROUTE_105_IRON                                    0x3EB
 #define FLAG_ITEM_ROUTE_106_PROTEIN                                 0x3EC
 #define FLAG_ITEM_ROUTE_109_PP_UP                                   0x3ED
-#define FLAG_ITEM_ROUTE_110_RARE_CANDY                              0x3EE
+#define FLAG_ITEM_ROUTE_110_REVIVE                              0x3EE
 #define FLAG_ITEM_ROUTE_110_DIRE_HIT                                0x3EF
 #define FLAG_ITEM_ROUTE_111_TM_SANDSTORM                            0x3F0
 #define FLAG_ITEM_ROUTE_111_STARDUST                                0x3F1
