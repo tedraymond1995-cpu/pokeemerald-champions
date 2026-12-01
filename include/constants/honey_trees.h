@@ -10,7 +10,8 @@
 #define HONEY_TREE_TABLE_COUNT  1
 
 // The Pokémon from a honey tree is this many levels below the current level cap.
-#define HONEY_TREE_LEVELS_BELOW_CAP 2
+// Pokémon Emerald Champions: wild Pokémon are at most 60% of the level cap (the owner, 30 Nov 2026)
+#define HONEY_TREE_CAP_PERCENT 60
 
 // The prizes (Heracross, Pinsir, Zangoose, Scyther) only come from trees once this is set:
 // Brawly, the first gym in this hack.

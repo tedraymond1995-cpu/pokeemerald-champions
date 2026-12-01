@@ -559,21 +559,21 @@ TEST("Encounter odds: the Super Rod hooks only the Pokémon of a spot's list, at
 
 TEST("Encounter odds: the grass and cave tables to Brawly are locked (10% the two commons, 8% the rest)")
 {
-    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE110), MAP_NUM(MAP_ROUTE110)), sRoute110, ARRAY_COUNT(sRoute110), 11);
-    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_DEWFORD_TOWN), MAP_NUM(MAP_DEWFORD_TOWN)), sDewfordGrass, ARRAY_COUNT(sDewfordGrass), 14);
-    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_GRANITE_CAVE_1F), MAP_NUM(MAP_GRANITE_CAVE_1F)), sGraniteCave, ARRAY_COUNT(sGraniteCave), 15);
-    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_GRANITE_CAVE_B1F), MAP_NUM(MAP_GRANITE_CAVE_B1F)), sGraniteCave, ARRAY_COUNT(sGraniteCave), 15);
-    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_GRANITE_CAVE_B2F), MAP_NUM(MAP_GRANITE_CAVE_B2F)), sGraniteCave, ARRAY_COUNT(sGraniteCave), 15);
-    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_GRANITE_CAVE_STEVENS_ROOM), MAP_NUM(MAP_GRANITE_CAVE_STEVENS_ROOM)), sGraniteCave, ARRAY_COUNT(sGraniteCave), 15);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE110), MAP_NUM(MAP_ROUTE110)), sRoute110, ARRAY_COUNT(sRoute110), 9);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_DEWFORD_TOWN), MAP_NUM(MAP_DEWFORD_TOWN)), sDewfordGrass, ARRAY_COUNT(sDewfordGrass), 12);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_GRANITE_CAVE_1F), MAP_NUM(MAP_GRANITE_CAVE_1F)), sGraniteCave, ARRAY_COUNT(sGraniteCave), 12);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_GRANITE_CAVE_B1F), MAP_NUM(MAP_GRANITE_CAVE_B1F)), sGraniteCave, ARRAY_COUNT(sGraniteCave), 12);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_GRANITE_CAVE_B2F), MAP_NUM(MAP_GRANITE_CAVE_B2F)), sGraniteCave, ARRAY_COUNT(sGraniteCave), 12);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_GRANITE_CAVE_STEVENS_ROOM), MAP_NUM(MAP_GRANITE_CAVE_STEVENS_ROOM)), sGraniteCave, ARRAY_COUNT(sGraniteCave), 12);
 }
 
 TEST("Encounter odds: the sea fishing tables to Brawly are locked (26% the two commons, 16% the rest)")
 {
-    ExpectFishingTable(MAP_GROUP(MAP_ROUTE109), MAP_NUM(MAP_ROUTE109), sRoute109Fish, ARRAY_COUNT(sRoute109Fish), 11);
-    ExpectFishingTable(MAP_GROUP(MAP_SLATEPORT_CITY), MAP_NUM(MAP_SLATEPORT_CITY), sSlateportFish, ARRAY_COUNT(sSlateportFish), 11);
-    ExpectFishingTable(MAP_GROUP(MAP_DEWFORD_TOWN), MAP_NUM(MAP_DEWFORD_TOWN), sDewfordFish, ARRAY_COUNT(sDewfordFish), 14);
-    ExpectFishingTable(MAP_GROUP(MAP_ROUTE106), MAP_NUM(MAP_ROUTE106), sRoute106Fish, ARRAY_COUNT(sRoute106Fish), 14);
-    ExpectFishingTable(MAP_GROUP(MAP_ROUTE107), MAP_NUM(MAP_ROUTE107), sRoute107Fish, ARRAY_COUNT(sRoute107Fish), 14);
+    ExpectFishingTable(MAP_GROUP(MAP_ROUTE109), MAP_NUM(MAP_ROUTE109), sRoute109Fish, ARRAY_COUNT(sRoute109Fish), 9);
+    ExpectFishingTable(MAP_GROUP(MAP_SLATEPORT_CITY), MAP_NUM(MAP_SLATEPORT_CITY), sSlateportFish, ARRAY_COUNT(sSlateportFish), 9);
+    ExpectFishingTable(MAP_GROUP(MAP_DEWFORD_TOWN), MAP_NUM(MAP_DEWFORD_TOWN), sDewfordFish, ARRAY_COUNT(sDewfordFish), 12);
+    ExpectFishingTable(MAP_GROUP(MAP_ROUTE106), MAP_NUM(MAP_ROUTE106), sRoute106Fish, ARRAY_COUNT(sRoute106Fish), 12);
+    ExpectFishingTable(MAP_GROUP(MAP_ROUTE107), MAP_NUM(MAP_ROUTE107), sRoute107Fish, ARRAY_COUNT(sRoute107Fish), 12);
 }
 
 // Pokémon Emerald Champions: the Petal Grotto (Roxanne split), list C the owner picked on 30 Nov 2026:
@@ -596,7 +596,7 @@ static const struct ExpectedOdds sPetalGrotto[] =
 
 TEST("Encounter odds: the Petal Grotto has its locked meadow table")
 {
-    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE104_PETAL_GROTTO), MAP_NUM(MAP_ROUTE104_PETAL_GROTTO)), sPetalGrotto, ARRAY_COUNT(sPetalGrotto), 22);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE104_PETAL_GROTTO), MAP_NUM(MAP_ROUTE104_PETAL_GROTTO)), sPetalGrotto, ARRAY_COUNT(sPetalGrotto), 14);
 }
 
 // Pokémon Emerald Champions: the Wattson split's tables (the owner's tier list, 30 Nov 2026: every
@@ -641,10 +641,14 @@ TEST("Encounter odds: the Wattson split's tables are locked (10% the commons, 9%
 {
     const struct WildEncounterTypes *types = GetTables(MAP_GROUP(MAP_ROUTE109), MAP_NUM(MAP_ROUTE109));
 
-    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE116), MAP_NUM(MAP_ROUTE116)), sRoute116, ARRAY_COUNT(sRoute116), 25);
-    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_RUSTURF_TUNNEL), MAP_NUM(MAP_RUSTURF_TUNNEL)), sRusturfTunnel, ARRAY_COUNT(sRusturfTunnel), 26);
-    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE117), MAP_NUM(MAP_ROUTE117)), sRoute117, ARRAY_COUNT(sRoute117), 27);
-    ExpectFishingTable(MAP_GROUP(MAP_ROUTE117), MAP_NUM(MAP_ROUTE117), sRoute117Pond, ARRAY_COUNT(sRoute117Pond), 27);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE116), MAP_NUM(MAP_ROUTE116)), sRoute116, ARRAY_COUNT(sRoute116), 16);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_RUSTURF_TUNNEL), MAP_NUM(MAP_RUSTURF_TUNNEL)), sRusturfTunnel, ARRAY_COUNT(sRusturfTunnel), 17);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE117), MAP_NUM(MAP_ROUTE117)), sRoute117, ARRAY_COUNT(sRoute117), 18);
+    ExpectFishingTable(MAP_GROUP(MAP_ROUTE117), MAP_NUM(MAP_ROUTE117), sRoute117Pond, ARRAY_COUNT(sRoute117Pond), 18);
     EXPECT(types != NULL);
-    ExpectTable(types->rockSmashMonsInfo, NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS, sRoute109Rocks, ARRAY_COUNT(sRoute109Rocks), 22);
+    ExpectTable(types->rockSmashMonsInfo, NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS, sRoute109Rocks, ARRAY_COUNT(sRoute109Rocks), 14);
 }
+
+// Pokémon Emerald Champions: the owner's rule (30 Nov 2026) that wild Pokémon are at most 60% of the
+// level cap of their split, rounded down: 7 before the first boss (cap 12), 9 in the museum split (16),
+// 12 to Brawly (20), 14 to Roxanne (24), 18 to Wattson (30).
