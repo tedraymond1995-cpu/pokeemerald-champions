@@ -79,3 +79,17 @@ TEST("HM moves can be forgotten")
     EXPECT(!CannotForgetMove(MOVE_SURF));
     EXPECT(!CannotForgetMove(MOVE_CUT));
 }
+
+// Pokémon Emerald Champions: the owner's HM order (30 Nov 2026). Brawly gives Rock Smash, Roxanne Cut,
+// Norman Strength, Flannery Surf, Winona Fly, Steven Dive (Mind Badge) and Wallace Waterfall (Rain Badge).
+TEST("HM order: each field move needs the badge of the leader who gives it")
+{
+    EXPECT_EQ((u32)gFieldMoveInfo[FIELD_MOVE_ROCK_SMASH].arg, (u32)(FLAG_BADGE02_GET - FLAG_BADGE01_GET));
+    EXPECT_EQ((u32)gFieldMoveInfo[FIELD_MOVE_CUT].arg, (u32)(FLAG_BADGE01_GET - FLAG_BADGE01_GET));
+    EXPECT_EQ((u32)gFieldMoveInfo[FIELD_MOVE_FLASH].arg, (u32)(FLAG_BADGE03_GET - FLAG_BADGE01_GET));
+    EXPECT_EQ((u32)gFieldMoveInfo[FIELD_MOVE_STRENGTH].arg, (u32)(FLAG_BADGE05_GET - FLAG_BADGE01_GET));
+    EXPECT_EQ((u32)gFieldMoveInfo[FIELD_MOVE_SURF].arg, (u32)(FLAG_BADGE04_GET - FLAG_BADGE01_GET));
+    EXPECT_EQ((u32)gFieldMoveInfo[FIELD_MOVE_FLY].arg, (u32)(FLAG_BADGE06_GET - FLAG_BADGE01_GET));
+    EXPECT_EQ((u32)gFieldMoveInfo[FIELD_MOVE_DIVE].arg, (u32)(FLAG_BADGE07_GET - FLAG_BADGE01_GET));
+    EXPECT_EQ((u32)gFieldMoveInfo[FIELD_MOVE_WATERFALL].arg, (u32)(FLAG_BADGE08_GET - FLAG_BADGE01_GET));
+}
