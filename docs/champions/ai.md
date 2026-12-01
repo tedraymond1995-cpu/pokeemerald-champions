@@ -81,7 +81,9 @@ Every status move gets +6 unless a rule says otherwise.
 - **Helping Hand, Follow Me, Rage Powder**: never if the partner uses the same move or a status move; else +6.
 - **Role Play**: only on its partner, +9 to copy Huge Power, Pure Power, Protean or Tough Claws when it doesn't have one; else never.
 - **Coaching**: doubles only; +6, then +1 for every stage under +2 of the partner's Attack and Defense, +1 (80%); never on a Contrary partner.
-- **Counter, Mirror Coat**: +6; never when you can KO it; +2 (80%) when all your attacks are of the kind it reflects; -1 (25%) when faster; -1 (25%) when you have a status move.
+- **Counter, Mirror Coat**: +6; never when you can KO it (a full-HP Focus Sash or Sturdy stops your KO, so then it is allowed); +2 when all your attacks are of the kind it reflects and your hit would KO it through that Sash or Sturdy, otherwise +2 (80%) when all your attacks are of that kind and none can KO it; -1 (25%) when faster; -1 (25%) when you have a status move.
+- **Fling at its own partner** (doubles): only with a Salac Berry, which raises the partner's Speed: 9, or 12 when Fling is super effective on a partner holding a Weakness Policy.
+- **Contrary**: an attack that lowers its own Attack or Sp. Atk (Overheat, Leaf Storm, Superpower and so on) is setup for a Contrary Pokémon. When it is not the highest-damage move (a kill always is), it scores like Bulk Up (Attack) or Nasty Plot (Sp. Atk): +6, +3 when you can't act; for Sp. Atk +2 (faster) or +1 (slower) when you can't 3HKO it, and -1 at +2 Sp. Atk or more. Unlike real setup it is still used into Unaware and into a KO.
 
 ### When the AI should recover
 
