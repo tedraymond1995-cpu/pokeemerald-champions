@@ -75,7 +75,6 @@ SlateportCity_OceanicMuseum_2F_EventScript_CaptStern::
 	call Common_EventScript_PlayerHandedOverTheItem
 	msgbox SlateportCity_OceanicMuseum_2F_Text_SternLetterForSteven, MSGBOX_DEFAULT
 	giveitem ITEM_LETTER
-	call ItemExchange_EventScript_PickFirst @ Pokémon Emerald Champions: the first exchange item
 	msgbox SlateportCity_OceanicMuseum_2F_Text_SternIveGotToGo, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK

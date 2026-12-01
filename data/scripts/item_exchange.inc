@@ -1,7 +1,7 @@
 @ Pokémon Emerald Champions: the held item exchange (the owner, 1 Dec 2026).
-@ Capt. Stern lets the player pick one of five strong held items after the museum
-@ (ItemExchange_EventScript_PickFirst). The exchange clerk at Slateport's market swaps
-@ any of the five the player carries in the bag for another of the five, as often as
+@ Once the player has Norman's Balance Badge, the exchange clerk at Slateport's market
+@ gives one of five strong held items for free, one time (ItemExchange_EventScript_PickFirst).
+@ The clerk also swaps any of the five the player carries in the bag for another of the five, as often as
 @ they like. More of these items come later as rewards.
 @ Menu ids: 0 Leftovers, 1 Assault Vest, 2 Choice Band, 3 Choice Specs, 4 Choice Scarf, 5 cancel.
 
@@ -17,6 +17,8 @@ ItemExchange_EventScript_PickFirst::
 ItemExchange_EventScript_Clerk::
 	lock
 	faceplayer
+	goto_if_unset FLAG_BADGE05_GET, ItemExchange_EventScript_NotOpenYet
+	goto_if_unset FLAG_RECEIVED_FIRST_EXCHANGE_ITEM, ItemExchange_EventScript_FreePick
 	msgbox ItemExchange_Text_ClerkIntro, MSGBOX_DEFAULT
 	setvar VAR_0x8009, 0
 	checkitem ITEM_LEFTOVERS
@@ -50,6 +52,17 @@ ItemExchange_EventScript_Clerk::
 	call ItemExchange_EventScript_TakeGiven
 	call ItemExchange_EventScript_GiveChosen
 	msgbox ItemExchange_Text_Done, MSGBOX_DEFAULT
+	release
+	end
+
+ItemExchange_EventScript_NotOpenYet::
+	msgbox ItemExchange_Text_NotOpenYet, MSGBOX_DEFAULT
+	release
+	end
+
+ItemExchange_EventScript_FreePick::
+	call ItemExchange_EventScript_PickFirst
+	setflag FLAG_RECEIVED_FIRST_EXCHANGE_ITEM
 	release
 	end
 
@@ -153,15 +166,22 @@ ItemExchange_Text_ChoiceScarf:
 ItemExchange_Text_Cancel:
 	.string "CANCEL$"
 
+ItemExchange_Text_NotOpenYet:
+	.string "This will be the ITEM EXCHANGE, but\n"
+	.string "my stock hasn't arrived yet.\p"
+	.string "Come back once you've earned the\n"
+	.string "BALANCE BADGE from PETALBURG's GYM!$"
+
 ItemExchange_Text_PickFirst:
-	.string "I want to thank you properly.\n"
-	.string "Our sponsors gave me these.\p"
+	.string "That's the BALANCE BADGE! Welcome to\n"
+	.string "the ITEM EXCHANGE!\p"
+	.string "Your first item is on the house.\n"
 	.string "Choose whichever one suits you best.$"
 
 ItemExchange_Text_SwapAtMarket:
-	.string "If it doesn't suit you later, the\n"
-	.string "trader at SLATEPORT's market will\l"
-	.string "swap it for one of the others.$"
+	.string "If it doesn't suit you later, bring\n"
+	.string "it back and I'll swap it for\l"
+	.string "one of the others.$"
 
 ItemExchange_Text_ClerkIntro:
 	.string "Welcome to the ITEM EXCHANGE!\p"
