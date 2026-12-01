@@ -197,6 +197,19 @@ static bool32 RB_TargetCanKO(enum BattlerId battlerDef, enum BattlerId battlerAt
     return FALSE;
 }
 
+// Like RB_TargetCanKO(..., 1), but a full-HP Focus Sash or Sturdy does not stop the KO.
+static bool32 RB_TargetCanKOIgnoringEndure(enum BattlerId battlerDef, enum BattlerId battlerAtk)
+{
+    u32 i;
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        if (RB_IsDamagingMove(gBattleMons[battlerDef].moves[i]) && gBattleMons[battlerDef].pp[i] != 0
+         && gAiLogicData->simulatedDmg[battlerDef][battlerAtk][i].maximum >= gBattleMons[battlerAtk].hp)
+            return TRUE;
+    }
+    return FALSE;
+}
+
 static bool32 RB_HasStatusOrSeed(enum BattlerId battler)
 {
     return (gBattleMons[battler].status1 & (STATUS1_PSN_ANY | STATUS1_BURN))
@@ -318,6 +331,39 @@ static s32 RB_ScoreDamagingMove(enum BattlerId battlerAtk, enum BattlerId battle
         const struct AdditionalEffect *effect = GetMoveAdditionalEffectById(move, i);
         if (!effect->self && effect->chance == 100 && effect->moveEffect == MOVE_EFFECT_STAT_MINUS)
             guaranteedDrop = effect;
+    }
+
+    // Contrary: an attack that lowers the user's Attack or Sp. Atk is setup for it, scored like Bulk Up or
+    // Nasty Plot, when it is not the highest damage move (a kill always is). Unlike real setup it is used
+    // into Unaware and into a KO.
+    if (!highest && gAiLogicData->abilities[battlerAtk] == ABILITY_CONTRARY)
+    {
+        for (i = 0; i < GetMoveAdditionalEffectCount(move); i++)
+        {
+            const struct AdditionalEffect *effect = GetMoveAdditionalEffectById(move, i);
+            if (!effect->self || effect->moveEffect != MOVE_EFFECT_STAT_MINUS || !(effect->attack || effect->spAtk))
+                continue;
+            score = 6;
+            if (IsBattlerIncapacitated(battlerDef, gAiLogicData->abilities[battlerDef]))
+                score += 3;
+            else if (effect->spAtk && !RB_TargetCanKO(battlerDef, battlerAtk, 3))
+                score += faster ? 2 : 1;
+            if (effect->spAtk && gBattleMons[battlerAtk].statStages[STAT_SPATK] >= DEFAULT_STAT_STAGE + 2)
+                score -= 1;
+            return score;
+        }
+    }
+
+    // Fling at its own partner: a Salac Berry raises the partner's Speed, and a super effective Fling also
+    // sets off the partner's Weakness Policy.
+    if (move == MOVE_FLING && IsBattlerAlly(battlerAtk, battlerDef))
+    {
+        if (gAiLogicData->holdEffects[battlerAtk] != HOLD_EFFECT_SPEED_UP)
+            return RB_NEVER;
+        if (gAiLogicData->holdEffects[battlerDef] == HOLD_EFFECT_WEAKNESS_POLICY
+         && gAiLogicData->effectiveness[battlerAtk][battlerDef][moveIndex] > UQ_4_12(1.0))
+            return 12;
+        return 9;
     }
 
     if (highest)
@@ -744,8 +790,6 @@ static s32 RB_ScoreStatusMove(enum BattlerId battlerAtk, enum BattlerId battlerD
             }
         }
         return score;
-    case MOVE_FLING:
-        return 6; // the Fling rules in the document are about partners' Weakness Policy: see the damaging scorer
     default:
         break;
     }
@@ -842,13 +886,16 @@ static s32 RB_ScoreCounter(enum BattlerId battlerAtk, enum BattlerId battlerDef,
     enum DamageCategory split = GetMoveEffect(move) == EFFECT_REFLECT_DAMAGE ? GetMoveCategory(move) : DAMAGE_CATEGORY_PHYSICAL;
     bool32 onlySplit = RB_HasMoveOfSplit(battlerDef, split) && !RB_HasMoveOfSplit(battlerDef, split == DAMAGE_CATEGORY_PHYSICAL ? DAMAGE_CATEGORY_SPECIAL : DAMAGE_CATEGORY_PHYSICAL);
     bool32 canKO = RB_TargetCanKO(battlerDef, battlerAtk, 1);
+    bool32 canKOThroughEndure = RB_TargetCanKOIgnoringEndure(battlerDef, battlerAtk);
     s32 score = 6;
 
     if (canKO)
         score += RB_NEVER;
-    if (!canKO && onlySplit && RB_Chance(80))
+    // Sturdy or a Focus Sash at full HP survives a KO, so the AI is sure the reflected hit comes back.
+    if (!canKO && canKOThroughEndure && onlySplit)
         score += 2;
-    // Sturdy or Focus Sash at full HP survives the KO: RB_TargetCanKO already says no KO then.
+    else if (!canKOThroughEndure && onlySplit && RB_Chance(80))
+        score += 2;
     if (RB_IsFaster(battlerAtk, battlerDef) && RB_Chance(25))
         score -= 1;
     if (HasMoveWithCategory(battlerDef, DAMAGE_CATEGORY_STATUS) && RB_Chance(25))
@@ -856,13 +903,20 @@ static s32 RB_ScoreCounter(enum BattlerId battlerAtk, enum BattlerId battlerDef,
     return score;
 }
 
+// Moves the Run & Bun AI may use on its own partner on purpose; it scores them itself.
+bool32 AI_RunAndBunTargetsPartner(enum Move move)
+{
+    if (move == MOVE_ROLE_PLAY || move == MOVE_COACHING)
+        return TRUE;
+    return IsDoubleBattle() && (move == MOVE_SHADOW_SNEAK || move == MOVE_AQUA_JET || move == MOVE_ICE_SHARD || move == MOVE_FLING);
+}
+
 // AI_FLAG_RUN_AND_BUN: the score this move gets, on top of AI_SCORE_DEFAULT.
 s32 AI_RunAndBun(enum BattlerId battlerAtk, enum BattlerId battlerDef, enum Move move, s32 score)
 {
     u32 moveIndex = gAiThinkingStruct->movesetIndex;
 
-    if (IsBattlerAlly(battlerAtk, battlerDef) && move != MOVE_ROLE_PLAY && move != MOVE_COACHING
-     && !(IsDoubleBattle() && (move == MOVE_SHADOW_SNEAK || move == MOVE_AQUA_JET || move == MOVE_ICE_SHARD)))
+    if (IsBattlerAlly(battlerAtk, battlerDef) && !AI_RunAndBunTargetsPartner(move))
         return score;
 
     if (GetMoveEffect(move) == EFFECT_REFLECT_DAMAGE)

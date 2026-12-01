@@ -3428,6 +3428,10 @@ static s32 AI_DoubleBattle(enum BattlerId battlerAtk, enum BattlerId battlerDef,
     }
 
     // check specific target
+    // Pokémon Emerald Champions: the Run & Bun AI scores its own deliberate hits on its partner.
+    if (IsTargetingPartner(battlerAtk, battlerDef) && (gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_RUN_AND_BUN)
+     && AI_RunAndBunTargetsPartner(move))
+        return score;
     if (IsTargetingPartner(battlerAtk, battlerDef))
     {
         bool32 isMoveAffectedByPartnerAbility = TRUE;

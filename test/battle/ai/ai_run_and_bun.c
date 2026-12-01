@@ -191,3 +191,62 @@ AI_SINGLE_BATTLE_TEST("Run & Bun AI (smarter): a switch-in your priority move OH
         TURN { MOVE(player, MOVE_EXTREME_SPEED); EXPECT_SEND_OUT(opponent, 2); }
     }
 }
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI: with Contrary, Leaf Storm that is not the highest damage move is scored like Nasty Plot")
+{
+    enum Ability ability; u32 bonus;
+    PARAMETRIZE { ability = ABILITY_CONTRARY; bonus = 8; }
+    PARAMETRIZE { ability = ABILITY_OVERGROW; bonus = 0; }
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_CHARIZARD) { Speed(1); Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_SERPERIOR) { Ability(ability); Speed(100); Moves(MOVE_LEAF_STORM, MOVE_BODY_SLAM); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CELEBRATE); SCORE_EQ_VAL(opponent, MOVE_LEAF_STORM, AI_SCORE_DEFAULT + bonus); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Run & Bun AI: Counter gets +2 when Sturdy at full HP stops a physical KO")
+{
+    u32 hp; s32 expected;
+    PARAMETRIZE { hp = 100; expected = AI_SCORE_DEFAULT + 8; }
+    PARAMETRIZE { hp = 99;  expected = AI_SCORE_DEFAULT + 6 - 20; }
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_MACHAMP) { Level(100); Speed(100); Moves(MOVE_CLOSE_COMBAT); }
+        OPPONENT(SPECIES_GEODUDE) { Level(20); Ability(ABILITY_STURDY); HP(hp); MaxHP(100); Speed(1); Moves(MOVE_COUNTER, MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_CLOSE_COMBAT); SCORE_EQ_VAL(opponent, MOVE_COUNTER, expected); }
+    }
+}
+
+AI_DOUBLE_BATTLE_TEST("Run & Bun AI: Fling with a Salac Berry at its partner gets 12 into a Weakness Policy, else 9")
+{
+    enum Item partnerItem; u32 bonus;
+    PARAMETRIZE { partnerItem = ITEM_WEAKNESS_POLICY; bonus = 12; }
+    PARAMETRIZE { partnerItem = ITEM_NONE; bonus = 9; }
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_WOBBUFFET) { Item(ITEM_SALAC_BERRY); Moves(MOVE_FLING, MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_ESPEON) { Item(partnerItem); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(playerLeft, MOVE_CELEBRATE); MOVE(playerRight, MOVE_CELEBRATE);
+               SCORE_EQ_VAL(opponentLeft, MOVE_FLING, AI_SCORE_DEFAULT + bonus, target:opponentRight); }
+    }
+}
+
+AI_DOUBLE_BATTLE_TEST("Run & Bun AI: Shadow Sneak into its partner's Weakness Policy scores 12 when super effective")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_RUN_AND_BUN | AI_FLAG_OMNISCIENT);
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_WOBBUFFET) { Level(5); Moves(MOVE_SHADOW_SNEAK, MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_ESPEON) { Item(ITEM_WEAKNESS_POLICY); Moves(MOVE_CELEBRATE); }
+    } WHEN {
+        TURN { MOVE(playerLeft, MOVE_CELEBRATE); MOVE(playerRight, MOVE_CELEBRATE);
+               SCORE_EQ_VAL(opponentLeft, MOVE_SHADOW_SNEAK, AI_SCORE_DEFAULT + 12, target:opponentRight); }
+    }
+}
