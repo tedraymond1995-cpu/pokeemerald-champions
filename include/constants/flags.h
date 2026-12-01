@@ -682,7 +682,7 @@
 #define FLAG_ITEM_ROUTE_109_RARE_CANDY  0x271 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_ROUTE_109_X_SP_ATK  0x272 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_ROUTE_109_SOFT_SAND  0x273 // Pokémon Emerald Champions: item ball
-#define FLAG_ITEM_ROUTE_110_REVIVE  0x274 // Pokémon Emerald Champions: item ball
+#define FLAG_UNUSED_0x274  0x274 // Unused Flag (the Route 110 Revive ball keeps its vanilla flag 0x3EE)
 #define FLAG_ITEM_ROUTE_110_POISON_BARB  0x275 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_SLATEPORT_CITY_TWISTED_SPOON  0x276 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_SLATEPORT_CITY_HEART_SCALE  0x277 // Pokémon Emerald Champions: item ball
