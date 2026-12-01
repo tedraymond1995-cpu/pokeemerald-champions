@@ -598,3 +598,53 @@ TEST("Encounter odds: the Petal Grotto has its locked meadow table")
 {
     ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE104_PETAL_GROTTO), MAP_NUM(MAP_ROUTE104_PETAL_GROTTO)), sPetalGrotto, ARRAY_COUNT(sPetalGrotto), 22);
 }
+
+// Pokémon Emerald Champions: the Wattson split's tables (the owner's tier list, 30 Nov 2026: every
+// Pokémon of B tier or higher is catchable before Wattson; C tier only as 4% unlucky picks).
+static const struct ExpectedOdds sRoute116[] =
+{
+    {SPECIES_MACHOP, 10}, {SPECIES_TIMBURR, 10},
+    {SPECIES_HAWLUCHA, 9}, {SPECIES_TYROGUE, 9}, {SPECIES_RIOLU, 9}, {SPECIES_MIENFOO, 9},
+    {SPECIES_CRABRAWLER, 9}, {SPECIES_MANKEY, 9}, {SPECIES_SCRAGGY, 9}, {SPECIES_THROH, 9},
+    {SPECIES_PANCHAM, 4}, {SPECIES_FARFETCHD_GALAR, 4},
+};
+
+static const struct ExpectedOdds sRusturfTunnel[] =
+{
+    {SPECIES_SANDSHREW, 10}, {SPECIES_SANDILE, 10},
+    {SPECIES_GLIGAR, 9}, {SPECIES_TIRTOUGA, 9}, {SPECIES_AMAURA, 9}, {SPECIES_LARVITAR, 9},
+    {SPECIES_SWINUB, 9}, {SPECIES_DRILBUR, 9}, {SPECIES_DIGLETT, 9}, {SPECIES_TRAPINCH, 9},
+    {SPECIES_BALTOY, 4}, {SPECIES_EKANS, 4},
+};
+
+static const struct ExpectedOdds sRoute117[] =
+{
+    {SPECIES_YANMA, 10}, {SPECIES_POOCHYENA, 10},
+    {SPECIES_MAGNEMITE, 9}, {SPECIES_GOSSIFLEUR, 9}, {SPECIES_VOLBEAT, 9}, {SPECIES_ILLUMISE, 9},
+    {SPECIES_NICKIT, 9}, {SPECIES_SENTRET, 9}, {SPECIES_SEVIPER, 9}, {SPECIES_SKORUPI, 9},
+    {SPECIES_PIDGEY, 4}, {SPECIES_HOOTHOOT, 4},
+};
+
+static const struct ExpectedOdds sRoute117Pond[] =
+{
+    {SPECIES_TYMPOLE, 26}, {SPECIES_KRABBY, 26},
+    {SPECIES_POLIWAG, 16}, {SPECIES_GOLDEEN, 16}, {SPECIES_BARBOACH, 16},
+};
+
+// Route 109's Rock Smash rocks open with Brawly's badge, so these sea animals come before Surf.
+static const struct ExpectedOdds sRoute109Rocks[] =
+{
+    {SPECIES_STARYU, 20}, {SPECIES_SHELLDER, 20}, {SPECIES_SPHEAL, 20}, {SPECIES_BINACLE, 20}, {SPECIES_CORSOLA, 20},
+};
+
+TEST("Encounter odds: the Wattson split's tables are locked (10% the commons, 9% the rest, 4% the unlucky ones)")
+{
+    const struct WildEncounterTypes *types = GetTables(MAP_GROUP(MAP_ROUTE109), MAP_NUM(MAP_ROUTE109));
+
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE116), MAP_NUM(MAP_ROUTE116)), sRoute116, ARRAY_COUNT(sRoute116), 25);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_RUSTURF_TUNNEL), MAP_NUM(MAP_RUSTURF_TUNNEL)), sRusturfTunnel, ARRAY_COUNT(sRusturfTunnel), 26);
+    ExpectLandTable(GetLandTable(MAP_GROUP(MAP_ROUTE117), MAP_NUM(MAP_ROUTE117)), sRoute117, ARRAY_COUNT(sRoute117), 27);
+    ExpectFishingTable(MAP_GROUP(MAP_ROUTE117), MAP_NUM(MAP_ROUTE117), sRoute117Pond, ARRAY_COUNT(sRoute117Pond), 27);
+    EXPECT(types != NULL);
+    ExpectTable(types->rockSmashMonsInfo, NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS, sRoute109Rocks, ARRAY_COUNT(sRoute109Rocks), 22);
+}

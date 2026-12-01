@@ -30,8 +30,6 @@ RusturfTunnel_EventScript_Wanda::
 RusturfTunnel_EventScript_WandasBoyfriend::
 	lock
 	faceplayer
-	@ Pokémon Emerald Champions: the tunnel is open once Roxanne is beaten, so he hands over Strength here.
-	goto_if_unset FLAG_RECEIVED_HM_STRENGTH, RusturfTunnel_EventScript_BoyfriendGiveStrength
 	goto_if_set FLAG_TEMP_1, RusturfTunnel_EventScript_AlreadySpokenTo
 	setflag FLAG_TEMP_1
 	msgbox RusturfTunnel_Text_WhyCantTheyKeepDigging, MSGBOX_DEFAULT
@@ -528,18 +526,3 @@ RusturfTunnel_Text_MikePostBattle:
 	.string "There's a feel-good story!$"
 
 
-@ Pokémon Emerald Champions
-RusturfTunnel_EventScript_BoyfriendGiveStrength::
-	msgbox RusturfTunnel_Text_ChampionsTunnelOpen, MSGBOX_DEFAULT
-	giveitem ITEM_HM_STRENGTH
-	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_HM_STRENGTH
-	msgbox RusturfTunnel_Text_ExplainStrength, MSGBOX_DEFAULT
-	release
-	end
-
-RusturfTunnel_Text_ChampionsTunnelOpen:
-	.string "The tunnel's finally through, and WANDA\n"
-	.string "and I are together again!\p"
-	.string "Here, take this HM. I won't need it\n"
-	.string "for digging anymore.$"
