@@ -3,8 +3,8 @@
 // (data/scripts/honey_trees.inc and the tree's map) asks, puts the tree's table in VAR_0x8008,
 // calls PickHoneyTreeMon, and only then sets the tree's flag and calls StartHoneyTreeBattle.
 // The Pokémon is picked from the table by weight among the families the player has not caught;
-// the prizes only join once Brawly is beaten. Its level is the current level cap minus
-// HONEY_TREE_LEVELS_BELOW_CAP, so a tree shaken later in the game gives a stronger Pokémon.
+// the prizes only join once Brawly is beaten. Its level is HONEY_TREE_CAP_PERCENT (60%) of the current
+// level cap, rounded down, so a tree shaken later in the game gives a stronger Pokémon.
 #include "global.h"
 #include "battle_setup.h"
 #include "caps.h"
@@ -131,9 +131,11 @@ static u8 GetHoneyTreeLevel(void)
 {
     u32 levelCap = GetCurrentLevelCap();
 
-    if (levelCap > HONEY_TREE_LEVELS_BELOW_CAP + 1)
-        return levelCap - HONEY_TREE_LEVELS_BELOW_CAP;
-    return 2;
+    u32 level = levelCap * HONEY_TREE_CAP_PERCENT / 100;
+
+    if (level < 2)
+        return 2;
+    return level;
 }
 
 // Special: starts the battle with the Pokémon PickHoneyTreeMon put in VAR_0x8009.

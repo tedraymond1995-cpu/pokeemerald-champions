@@ -149,10 +149,6 @@ DewfordTown_Gym_EventScript_BrawlyDefeated::
 	msgbox DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_DEFEATED_DEWFORD_GYM
 	setflag FLAG_BADGE02_GET
-	@ Pokémon Emerald Champions: the leader hands over HM Rock Smash with the badge
-	giveitem ITEM_HM_ROCK_SMASH
-	setflag FLAG_RECEIVED_HM_ROCK_SMASH
-	setflag FLAG_HIDE_ROUTE_111_ROCK_SMASH_TIP_GUY
 	addvar VAR_PETALBURG_GYM_STATE, 1
 	call_if_eq VAR_PETALBURG_GYM_STATE, 6, Common_EventScript_ReadyPetalburgGymForBattle
 	setvar VAR_0x8008, 2
