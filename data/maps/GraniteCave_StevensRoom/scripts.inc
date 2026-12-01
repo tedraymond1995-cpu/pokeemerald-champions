@@ -15,6 +15,12 @@ GraniteCave_StevensRoom_EventScript_Steven::
 	msgbox GraniteCave_StevensRoom_Text_ThankYouTakeThis, MSGBOX_DEFAULT
 	giveitem ITEM_TM_STEEL_WING
 	call_if_eq VAR_RESULT, FALSE, GraniteCave_StevensRoom_EventScript_BagFull
+	@ Pokémon Emerald Champions: Rock Smash comes before Brawly (the owner, 1 Dec 2026), as a move to teach
+	@ for its Defense drop; breaking rocks on the map still needs Brawly's Knuckle Badge.
+	msgbox GraniteCave_StevensRoom_Text_ChampionsRockSmash, MSGBOX_DEFAULT
+	giveitem ITEM_HM_ROCK_SMASH
+	setflag FLAG_RECEIVED_HM_ROCK_SMASH
+	setflag FLAG_HIDE_ROUTE_111_ROCK_SMASH_TIP_GUY
 	@ Pokémon Emerald Champions: the player can meet STEVEN before getting a POKéNAV.
 	goto_if_unset FLAG_RECEIVED_POKENAV, GraniteCave_StevensRoom_EventScript_NoPokenav
 	msgbox GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister, MSGBOX_DEFAULT
@@ -153,3 +159,10 @@ GraniteCave_StevensRoom_Text_CouldBecomeChampion:
 	.string "If you keep training, you could even\n"
 	.string "become the CHAMPION of the POKéMON\l"
 	.string "LEAGUE one day. That's what I think.$"
+
+@ Pokémon Emerald Champions
+GraniteCave_StevensRoom_Text_ChampionsRockSmash:
+	.string "And take this too. It's what I use to\n"
+	.string "break open rocks when I hunt for stones.\p"
+	.string "Once you have BRAWLY's BADGE, you can\n"
+	.string "smash rocks with it out in the field.$"
