@@ -698,10 +698,10 @@
 #define FLAG_ITEM_RUSTBORO_CITY_HEART_SCALE_1  0x281 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_RUSTBORO_CITY_HEART_SCALE_2  0x282 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_RUSTBORO_CITY_X_SP_DEF  0x283 // Pokémon Emerald Champions: item ball
-#define FLAG_UNUSED_0x284  0x284 // Unused Flag
-#define FLAG_UNUSED_0x285  0x285 // Unused Flag
-#define FLAG_UNUSED_0x286  0x286 // Unused Flag
-#define FLAG_UNUSED_0x287  0x287 // Unused Flag
+#define FLAG_ITEM_ROUTE_116_HEART_SCALE  0x284 // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_ROUTE_117_RARE_CANDY  0x285 // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_ROUTE_117_HEART_SCALE  0x286 // Pokémon Emerald Champions: item ball
+#define FLAG_ITEM_VERDANTURF_TOWN_HEART_SCALE  0x287 // Pokémon Emerald Champions: item ball
 #define FLAG_UNUSED_0x288  0x288 // Unused Flag
 #define FLAG_UNUSED_0x289  0x289 // Unused Flag
 #define FLAG_UNUSED_0x28A  0x28A // Unused Flag
