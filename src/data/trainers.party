@@ -4918,54 +4918,55 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Nosepass @ Oran Berry
+Probopass @ Shuca Berry
+Level: 23
+Ability: Magnet Pull
+- Stealth Rock
+- Volt Switch
+- Earth Power
+- Power Gem
+
+Lileep @ Eviolite
+Level: 23
+Ability: Storm Drain
+- Giga Drain
+- Ancient Power
+- Recover
+- Toxic
+
+Carbink @ Light Clay
 Level: 23
 Ability: Sturdy
-- Stealth Rock
-- Thunder Wave
-- Rock Tomb
-- Volt Switch
+- Reflect
+- Light Screen
+- Moonblast
+- Power Gem
 
-Tyrunt @ Oran Berry
-Level: 23
-Ability: Strong Jaw
-- Bite
-- Rock Tomb
-- Dragon Tail
-- Stomp
-
-Amaura @ Oran Berry
-Level: 23
-Ability: Refrigerate
-- Echoed Voice
-- Aurora Beam
-- Thunder Wave
-- Freeze-Dry
-
-Omanyte @ Oran Berry
-Level: 23
-Ability: Shell Armor
-- Water Pulse
+Omanyte @ White Herb
+Level: 24
+Ability: Swift Swim
+Nature: Modest
+- Shell Smash
+- Surf
+- Ice Beam
 - Ancient Power
-- Rock Blast
-- Mud Shot
 
-Larvitar @ Oran Berry
-Level: 23
-Ability: Guts
-- Rock Slide
-- Bite
-- Dig
-- Payback
+Tyrunt @ Eviolite
+Level: 24
+Ability: Strong Jaw
+- Crunch
+- Fire Fang
+- Ice Fang
+- Psychic Fangs
 
-Aerodactyl @ Sitrus Berry
+Aerodactyl @ Life Orb
 Level: 24
 Ability: Rock Head
 Nature: Jolly
 - Rock Slide
-- Crunch
-- Aerial Ace
+- Earthquake
 - Ice Fang
+- Fire Fang
 
 === TRAINER_BRAWLY_1 ===
 Name: BRAWLY
@@ -4976,52 +4977,56 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Scraggy @ Oran Berry
+Scraggy @ Eviolite
 Level: 19
 Ability: Intimidate
+Nature: Impish
 - Fake Out
+- Drain Punch
 - Knock Off
-- Brick Break
-- Bulk Up
+- Rock Tomb
 
-Hawlucha @ Oran Berry
+Hawlucha @ Sitrus Berry
 Level: 19
 Ability: Unburden
-- Aerial Ace
-- Karate Chop
-- Detect
-- Hone Claws
-
-Croagunk @ Oran Berry
-Level: 19
-Ability: Dry Skin
+Nature: Adamant
+- Acrobatics
 - Brick Break
 - Poison Jab
+- Swords Dance
+
+Croagunk @ Payapa Berry
+Level: 19
+Ability: Dry Skin
+- Poison Jab
+- Drain Punch
 - Sucker Punch
-- Fake Out
+- Ice Punch
 
-Meditite @ Oran Berry
+Mienfoo @ Eject Button
 Level: 19
-Ability: Pure Power
-- Force Palm
-- Zen Headbutt
-- Detect
+Ability: Regenerator
+Nature: Jolly
 - Fake Out
-
-Machop @ Flame Orb
-Level: 19
-Ability: Guts
-- Karate Chop
+- Drain Punch
+- U-turn
 - Knock Off
-- Bulk Up
 
-Makuhita @ Sitrus Berry
+Lucario @ Focus Sash
+Level: 20
+Ability: Inner Focus
+- Bullet Punch
+- Force Palm
+- Crunch
+- Ice Punch
+
+Hariyama @ Assault Vest
 Level: 20
 Ability: Thick Fat
 - Fake Out
-- Force Palm
-- Bulk Up
-- Vital Throw
+- Drain Punch
+- Heavy Slam
+- Knock Off
 
 === TRAINER_WATTSON_1 ===
 Name: WATTSON
@@ -5037,9 +5042,9 @@ Level: 29
 Ability: Compound Eyes
 Nature: Timid
 - Sticky Web
-- Electroweb
+- Thunder
 - Bug Buzz
-- Thunder Wave
+- Energy Ball
 
 Magneton @ Air Balloon
 Level: 29
@@ -5049,38 +5054,38 @@ Ability: Magnet Pull
 - Volt Switch
 - Thunder Wave
 
-Lanturn @ Sitrus Berry
+Rotom-Wash @ Leftovers
+Level: 29
+Ability: Levitate
+- Hydro Pump
+- Thunderbolt
+- Will-O-Wisp
+- Volt Switch
+
+Kilowattrel @ Sitrus Berry
 Level: 29
 Ability: Volt Absorb
-- Scald
-- Discharge
-- Ice Beam
-- Confuse Ray
-
-Ampharos @ Oran Berry
-Level: 29
-Ability: Static
-- Thunder Punch
-- Ice Punch
-- Dragon Pulse
-- Power Gem
-
-Toxtricity @ Oran Berry
-Level: 29
-Ability: Punk Rock
-- Overdrive
-- Sludge Bomb
-- Boomburst
-- Volt Switch
-
-Manectric @ Sitrus Berry
-Level: 30
-Ability: Intimidate
 Nature: Timid
 - Thunderbolt
-- Flamethrower
+- Air Slash
+- Tailwind
+- Roost
+
+Vikavolt @ Choice Specs
+Level: 30
+Ability: Levitate
+- Thunderbolt
+- Bug Buzz
+- Energy Ball
 - Volt Switch
-- Snarl
+
+Toxtricity @ Throat Spray
+Level: 30
+Ability: Punk Rock
+- Overdrive
+- Boomburst
+- Sludge Bomb
+- Volt Switch
 
 === TRAINER_FLANNERY_1 ===
 Name: FLANNERY
