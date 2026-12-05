@@ -2699,6 +2699,24 @@
 	msgbox \tradeCompleteMsg, MSGBOX_DEFAULT
 	.endm
 
+	@ Pokémon Emerald Champions: like ingame_trade, but the trader takes any Pokémon (not an Egg).
+	@ The Pokémon received has the level of the one given.
+	.macro ingame_trade_any tradeId:req wantTradeMsg:req, declineTradeJump:req, wrongMonJump:req, tradeCompleteMsg:req
+	setvar VAR_0x8005, \tradeId
+	specialvar VAR_0x8009, GetInGameTradeSpeciesInfo
+	msgbox \wantTradeMsg, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, \declineTradeJump
+	chooseboxmon SELECT_PC_MON_TRADE
+	waitstate
+	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, \declineTradeJump
+	specialvar VAR_0x800B, GetTradeSpecies
+	goto_if_eq VAR_0x800B, SPECIES_NONE, \wrongMonJump
+	special CreateInGameTradePokemon
+	special DoInGameTradeScene
+	bufferspeciesname STR_VAR_1, VAR_0x800B
+	msgbox \tradeCompleteMsg, MSGBOX_DEFAULT
+	.endm
+
 	.macro move_tutor moveId:req, wantTeachingMsg:req, monSelectMsg:req, declinedJmp:req, taughtJmp:req, flagId=0
 	.if \flagId
 		goto_if_set \flagId, \taughtJmp

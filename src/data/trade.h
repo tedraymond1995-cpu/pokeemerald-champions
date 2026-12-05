@@ -968,53 +968,53 @@ static const union AffineAnimCmd *const sAffineAnims_CrossingMonPics[] =
 
 static const struct InGameTrade sIngameTrades[] =
 {
-    [INGAME_TRADE_SEEDOT] =
+    [INGAME_TRADE_SEEDOT] = // Pokémon Emerald Champions: takes any Pokémon (ingame_trade_any)
     {
-        .nickname = _("DOTS"),
-        .species = SPECIES_SEEDOT,
-        .ivs = {5, 4, 5, 4, 4, 4},
-        .abilityNum = 1,
+        .nickname = _("TAPPY"),
+        .species = SPECIES_MR_MIME_GALAR,
+        .ivs = {31, 15, 15, 31, 31, 15},
+        .abilityNum = 0,
         .otId = 38726,
-        .conditions = {30, 5, 5, 5, 5},
+        .conditions = {5, 5, 5, 5, 5},
         .personality = 0x84,
-        .heldItem = ITEM_CHESTO_BERRY,
-        .mailNum = -1,
+        .heldItem = ITEM_NONE,
+        .mailNum = MAIL_NONE,
         .otName = _("KOBE"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_RALTS
+        .requestedSpecies = SPECIES_NONE
     },
-    [INGAME_TRADE_PLUSLE] =
+    [INGAME_TRADE_PLUSLE] = // Pokémon Emerald Champions: takes any Pokémon (ingame_trade_any)
     {
-        .nickname = _("PLUSES"),
-        .species = SPECIES_PLUSLE,
-        .ivs = {4, 4, 4, 5, 5, 4},
-        .abilityNum = 0,
+        .nickname = _("CHIEF"),
+        .species = SPECIES_BRAVIARY_HISUI,
+        .ivs = {31, 15, 15, 31, 31, 15},
+        .abilityNum = 1,
         .otId = 73996,
-        .conditions = {5, 5, 30, 5, 5},
-        .personality = 0x6F,
-        .heldItem = ITEM_WOOD_MAIL,
-        .mailNum = 0,
+        .conditions = {5, 5, 5, 5, 5},
+        .personality = 0x6E,
+        .heldItem = ITEM_NONE,
+        .mailNum = MAIL_NONE,
         .otName = _("ROMAN"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_VOLBEAT
+        .requestedSpecies = SPECIES_NONE
     },
-    [INGAME_TRADE_HORSEA] =
+    [INGAME_TRADE_HORSEA] = // Pokémon Emerald Champions: takes any Pokémon (ingame_trade_any)
     {
-        .nickname = _("SEASOR"),
-        .species = SPECIES_HORSEA,
-        .ivs = {5, 4, 4, 4, 5, 4},
-        .abilityNum = 0,
+        .nickname = _("WICK"),
+        .species = SPECIES_MAROWAK_ALOLA,
+        .ivs = {31, 31, 31, 15, 15, 15},
+        .abilityNum = 1,
         .otId = 46285,
-        .conditions = {5, 5, 5, 5, 30},
+        .conditions = {5, 5, 5, 5, 5},
         .personality = 0x7F,
-        .heldItem = ITEM_WAVE_MAIL,
-        .mailNum = 1,
+        .heldItem = ITEM_NONE,
+        .mailNum = MAIL_NONE,
         .otName = _("SKYLAR"),
         .otGender = MALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_BAGON
+        .requestedSpecies = SPECIES_NONE
     },
     [INGAME_TRADE_MEOWTH] =
     {
@@ -1031,6 +1031,22 @@ static const struct InGameTrade sIngameTrades[] =
         .otGender = FEMALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_SKITTY
+    },
+    [INGAME_TRADE_WEEZING_GALAR] = // Pokémon Emerald Champions: takes any Pokémon (ingame_trade_any)
+    {
+        .nickname = _("TOPHAT"),
+        .species = SPECIES_WEEZING_GALAR,
+        .ivs = {31, 15, 31, 15, 31, 15},
+        .abilityNum = 1,
+        .otId = 52817,
+        .conditions = {5, 5, 5, 5, 5},
+        .personality = 0x3A,
+        .heldItem = ITEM_NONE,
+        .mailNum = MAIL_NONE,
+        .otName = _("MARIAN"),
+        .otGender = FEMALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_NONE
     },
     [INGAME_TRADE_MR_MIME] = 
     {
