@@ -19,6 +19,14 @@ TEST("Setup moves that raise a stat by 2 or more have 1 PP")
     EXPECT_EQ(GetMovePPWithSetupRule(MOVE_AGILITY, TRUE), 1);
 }
 
+TEST("Tailwind and Trick Room count as setup moves with 1 PP")
+{
+    EXPECT_EQ(GetMovePPWithSetupRule(MOVE_TAILWIND, TRUE), 1);
+    EXPECT_EQ(GetMovePPWithSetupRule(MOVE_TRICK_ROOM, TRUE), 1);
+    EXPECT(IsChampionsSetupMove(MOVE_TAILWIND));
+    EXPECT(IsChampionsSetupMove(MOVE_TRICK_ROOM));
+}
+
 TEST("Setup moves that raise stats by 1 have 2 PP")
 {
     EXPECT_EQ(GetMovePPWithSetupRule(MOVE_DRAGON_DANCE, TRUE), 2);

@@ -10068,6 +10068,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .type = TYPE_FLYING,
         .accuracy = 0,
         .pp = B_UPDATED_MOVE_DATA >= GEN_6 ? 15 : 30,
+        .championsSetupPP = 1, // Pokémon Emerald Champions: setup move (the owner, 5 Dec 2026), 1 PP in the game
         .target = TARGET_USER,
         .priority = 0,
         .category = DAMAGE_CATEGORY_STATUS,
@@ -11760,6 +11761,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .type = TYPE_PSYCHIC,
         .accuracy = 0,
         .pp = 5,
+        .championsSetupPP = 1, // Pokémon Emerald Champions: setup move (the owner, 5 Dec 2026), 1 PP in the game
         .target = TARGET_FIELD,
         .priority = -7,
         .category = DAMAGE_CATEGORY_STATUS,
