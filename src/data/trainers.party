@@ -1536,21 +1536,24 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Electrike
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Lucario @ Oran Berry
+Level: 37
+Ability: Inner Focus
+- Close Combat
+- Bullet Punch
+- Crunch
+- Swords Dance
 
-Wailmer
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Makuhita
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Gallade @ Oran Berry
+Level: 38
+Ability: Sharpness
+- Psycho Cut
+- Sacred Sword
+- Night Slash
+- Leaf Blade
 
 === TRAINER_EDGAR ===
 Name: EDGAR
@@ -1898,21 +1901,24 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Wingull
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Togekiss @ Oran Berry
+Level: 37
+Ability: Serene Grace
+- Air Slash
+- Dazzling Gleam
+- Thunder Wave
+- Roost
 
-Numel
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Roselia
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Gardevoir @ Oran Berry
+Level: 38
+Ability: Trace
+- Psychic
+- Moonblast
+- Shadow Ball
+- Calm Mind
 
 === TRAINER_JENNIFER ===
 Name: JENNIFER
@@ -3514,9 +3520,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Machop
-Level: 19
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Hitmonchan @ Oran Berry
+Level: 37
+Ability: Iron Fist
+- Drain Punch
+- Ice Punch
+- Thunder Punch
+- Mach Punch
+
+Gurdurr @ Flame Orb
+Level: 38
+Ability: Guts
+- Drain Punch
+- Mach Punch
+- Knock Off
+- Bulk Up
 
 === TRAINER_ATSUSHI ===
 Name: ATSUSHI
@@ -3815,13 +3833,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Slugma
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Salazzle @ Oran Berry
+Level: 39
+Ability: Corrosion
+- Toxic
+- Flamethrower
+- Sludge Bomb
+- Protect
 
-Wingull
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Darmanitan @ Oran Berry
+Level: 40
+Ability: Sheer Force
+- Flare Blitz
+- Rock Slide
+- U-turn
+- Superpower
 
 === TRAINER_BERNIE_2 ===
 Name: BERNIE
@@ -3950,9 +3976,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Nuzleaf
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lycanroc @ Oran Berry
+Level: 37
+Ability: Sand Rush
+- Accelerock
+- Rock Slide
+- Crunch
+- Close Combat
+
+Arcanine @ Oran Berry
+Level: 38
+Ability: Intimidate
+- Flare Blitz
+- Extreme Speed
+- Wild Charge
+- Morning Sun
 
 === TRAINER_SHANE ===
 Name: SHANE
@@ -5831,13 +5869,21 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Taillow @ Oran Berry
-Level: 16
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
-
 Zigzagoon @ Oran Berry
-Level: 16
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Level: 37
+Ability: Gluttony
+- Belly Drum
+- Extreme Speed
+- Seed Bomb
+- Rest
+
+Swellow @ Oran Berry
+Level: 37
+Ability: Scrappy
+- Brave Bird
+- Facade
+- U-turn
+- Quick Attack
 
 === TRAINER_MIGUEL_1 ===
 Name: MIGUEL
@@ -5982,9 +6028,21 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move / Try To Faint
 
-Roselia @ Oran Berry
-Level: 17
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Roserade @ Oran Berry
+Level: 37
+Ability: Natural Cure
+- Sludge Bomb
+- Giga Drain
+- Toxic Spikes
+- Sleep Powder
+
+Blissey @ Oran Berry
+Level: 37
+Ability: Natural Cure
+- Seismic Toss
+- Soft-Boiled
+- Thunder Wave
+- Toxic
 
 === TRAINER_VANESSA ===
 Name: VANESSA
@@ -6203,13 +6261,21 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Meditite
-Level: 18
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- High Jump Kick
-- Meditate
-- Confusion
-- Detect
+Lapras @ Oran Berry
+Level: 39
+Ability: Water Absorb
+- Freeze-Dry
+- Surf
+- Thunderbolt
+- Ice Shard
+
+Dragonair @ Eviolite
+Level: 39
+Ability: Marvel Scale
+- Dragon Dance
+- Waterfall
+- Outrage
+- Extreme Speed
 
 === TRAINER_SHELBY_1 ===
 Name: SHELBY
@@ -6507,9 +6573,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Trapinch
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Volcarona @ Oran Berry
+Level: 39
+Ability: Flame Body
+- Quiver Dance
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
+
+Ninjask @ Oran Berry
+Level: 38
+Ability: Speed Boost
+- Swords Dance
+- X-Scissor
+- Aerial Ace
+- Baton Pass
 
 === TRAINER_DILLON ===
 Name: DILLON
@@ -6520,9 +6598,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Aron
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Klefki @ Oran Berry
+Level: 38
+Ability: Prankster
+- Thunder Wave
+- Spikes
+- Foul Play
+- Dazzling Gleam
+
+Durant @ Oran Berry
+Level: 39
+Ability: Hustle
+- Iron Head
+- X-Scissor
+- Superpower
+- Rock Slide
 
 === TRAINER_CALVIN_2 ===
 Name: CALVIN
@@ -6796,17 +6886,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Magikarp
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Whiscash @ Oran Berry
+Level: 39
+Ability: Oblivious
+- Earthquake
+- Waterfall
+- Dragon Dance
+- Stone Edge
 
-Goldeen
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Barboach
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Barraskewda @ Oran Berry
+Level: 40
+Ability: Swift Swim
+- Liquidation
+- Close Combat
+- Psychic Fangs
+- Aqua Jet
 
 === TRAINER_ELLIOT_1 ===
 Name: ELLIOT
@@ -7729,13 +7823,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Altaria
-Level: 37
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Shelgon @ Eviolite
+Level: 40
+Ability: Rock Head
+- Double-Edge
+- Dragon Claw
+- Zen Headbutt
+- Fire Fang
 
-Altaria
-Level: 37
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Fraxure @ Eviolite
+Level: 40
+Ability: Mold Breaker
+- Dragon Dance
+- Outrage
+- Poison Jab
+- Rock Slide
 
 === TRAINER_NICOLAS_2 ===
 Name: NICOLAS
@@ -8518,13 +8620,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Ember
-- Tackle
-- Magnitude
-- Sunny Day
+Altaria @ Oran Berry
+Level: 38
+Ability: Natural Cure
+- Dragon Dance
+- Dragon Claw
+- Earthquake
+- Roost
+
+Lilligant @ Oran Berry
+Level: 39
+Ability: Own Tempo
+- Quiver Dance
+- Petal Dance
+- Sleep Powder
+- Hurricane
 
 === TRAINER_CLARISSA ===
 Name: CLARISSA
@@ -9123,13 +9233,21 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Taillow
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ninetales @ Oran Berry
+Level: 37
+Ability: Flash Fire
+- Flamethrower
+- Will-O-Wisp
+- Hex
+- Nasty Plot
 
-Lombre
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Snorlax @ Leftovers
+Level: 38
+Ability: Thick Fat
+- Curse
+- Body Slam
+- Rest
+- Crunch
 
 === TRAINER_NANCY ===
 Name: NANCY
@@ -9140,13 +9258,21 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Marill
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Quagsire @ Oran Berry
+Level: 39
+Ability: Unaware
+- Earthquake
+- Scald
+- Recover
+- Toxic
 
-Lombre
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Azumarill @ Oran Berry
+Level: 40
+Ability: Huge Power
+- Aqua Jet
+- Play Rough
+- Liquidation
+- Knock Off
 
 === TRAINER_MARTHA ===
 Name: MARTHA
@@ -12056,17 +12182,21 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Marill
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Marill @ Choice Band
+Level: 38
+Ability: Huge Power
+- Aqua Jet
+- Play Rough
+- Liquidation
+- Knock Off
 
-Shroomish
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Numel
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Medicham @ Oran Berry
+Level: 38
+Ability: Pure Power
+- High Jump Kick
+- Zen Headbutt
+- Bullet Punch
+- Ice Punch
 
 === TRAINER_HALEY_2 ===
 Name: HALEY
@@ -12436,13 +12566,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Probopass @ Oran Berry
+Level: 37
+Ability: Sturdy
+- Stealth Rock
+- Thunder Wave
+- Power Gem
+- Earth Power
 
-Machop
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Bastiodon @ Oran Berry
+Level: 38
+Ability: Sturdy
+- Metal Burst
+- Iron Head
+- Rock Slide
+- Protect
 
 === TRAINER_TRENT_1 ===
 Name: TRENT
@@ -12453,17 +12591,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rhydon @ Eviolite
+Level: 37
+Ability: Lightning Rod
+- Rock Slide
+- Earthquake
+- Megahorn
+- Stealth Rock
 
-Geodude
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Geodude
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golem
+Level: 38
+Ability: Sturdy
+- Stealth Rock
+- Rock Slide
+- Earthquake
+- Explosion
 
 === TRAINER_LENNY ===
 Name: LENNY
@@ -12474,13 +12616,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gigalith @ Oran Berry
+Level: 39
+Ability: Sturdy
+- Stone Edge
+- Earthquake
+- Stealth Rock
+- Explosion
 
-Machop
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Steelix @ Oran Berry
+Level: 40
+Ability: Sturdy
+- Iron Head
+- Earthquake
+- Rock Slide
+- Curse
 
 === TRAINER_LUCAS_1 ===
 Name: LUCAS
@@ -12491,13 +12641,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Claydol @ Oran Berry
+Level: 39
+Ability: Levitate
+- Earth Power
+- Psychic
+- Rapid Spin
+- Stealth Rock
 
-Numel
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Excadrill @ Oran Berry
+Level: 40
+Ability: Mold Breaker
+- Earthquake
+- Iron Head
+- Rock Slide
+- Swords Dance
 
 === TRAINER_ALAN ===
 Name: ALAN
@@ -13598,13 +13756,21 @@ Music: Twins
 Double Battle: Yes
 AI: Check Bad Move
 
-Spinda
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pachirisu @ Oran Berry
+Level: 38
+Ability: Volt Absorb
+- Follow Me
+- Nuzzle
+- Super Fang
+- Protect
 
-Spinda
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Spinda @ Oran Berry
+Level: 38
+Ability: Contrary
+- Superpower
+- Sucker Punch
+- Double-Edge
+- Protect
 
 === TRAINER_KIM_AND_IRIS ===
 Name: KIM & IRIS
@@ -13640,21 +13806,23 @@ Music: Twins
 Double Battle: Yes
 AI: Check Bad Move
 
-Roselia
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Growth
-- Stun Spore
-- Mega Drain
-- Leech Seed
+Hatterene @ Mental Herb
+Level: 39
+Ability: Magic Bounce
+Nature: Quiet
+- Trick Room
+- Psychic
+- Dazzling Gleam
+- Mystical Fire
 
-Graveler
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Defense Curl
-- Rollout
-- Mud Sport
-- Rock Throw
+Ursaring @ Flame Orb
+Level: 40
+Ability: Guts
+Nature: Brave
+- Facade
+- Close Combat
+- Crunch
+- Protect
 
 === TRAINER_MEL_AND_PAUL ===
 Name: MEL & PAUL
@@ -13690,21 +13858,21 @@ Music: Intense
 Double Battle: Yes
 AI: Basic Trainer
 
-Medicham
-Level: 39
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Psychic
-- Fire Punch
-- Psych Up
+Whimsicott @ Oran Berry
+Level: 40
+Ability: Prankster
+- Tailwind
+- Moonblast
+- Encore
 - Protect
 
-Hariyama
-Level: 39
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Focus Punch
-- Rock Tomb
-- Rest
-- Belly Drum
+Medicham @ Oran Berry
+Level: 40
+Ability: Pure Power
+- High Jump Kick
+- Zen Headbutt
+- Bullet Punch
+- Fake Out
 
 === TRAINER_JOHN_AND_JAY_2 ===
 Name: JOHN & JAY
@@ -14199,9 +14367,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Sandshrew
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sandaconda @ Oran Berry
+Level: 36
+Ability: Shed Skin
+- Coil
+- High Horsepower
+- Rock Slide
+- Glare
+
+Krokorok @ Eviolite
+Level: 37
+Ability: Intimidate
+- Crunch
+- Earthquake
+- Stone Edge
+- Taunt
 
 === TRAINER_CELINA ===
 Name: CELINA
@@ -14212,9 +14392,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Roselia
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Maractus @ Oran Berry
+Level: 36
+Ability: Water Absorb
+- Giga Drain
+- Spiky Shield
+- Sucker Punch
+- Leech Seed
+
+Cacturne @ Oran Berry
+Level: 37
+Ability: Sand Veil
+- Seed Bomb
+- Sucker Punch
+- Spikes
+- Drain Punch
 
 === TRAINER_BIANCA ===
 Name: BIANCA
@@ -14225,9 +14417,21 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lopunny @ Oran Berry
+Level: 36
+Ability: Limber
+- Fake Out
+- High Jump Kick
+- Ice Punch
+- Return
+
+Gogoat @ Oran Berry
+Level: 37
+Ability: Sap Sipper
+- Horn Leech
+- Bulk Up
+- Earthquake
+- Milk Drink
 
 === TRAINER_HAYDEN ===
 Name: HAYDEN
@@ -14238,9 +14442,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Magcargo @ White Herb
+Level: 36
+Ability: Flame Body
+- Shell Smash
+- Lava Plume
+- Earth Power
+- Ancient Power
+
+Houndoom @ Oran Berry
+Level: 37
+Ability: Flash Fire
+- Flamethrower
+- Dark Pulse
+- Sludge Bomb
+- Nasty Plot
 
 === TRAINER_SOPHIE ===
 Name: SOPHIE
@@ -14251,13 +14467,21 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Marill
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Skarmory @ Oran Berry
+Level: 38
+Ability: Sturdy
+- Spikes
+- Brave Bird
+- Iron Head
+- Roost
 
-Lombre
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mawile @ Oran Berry
+Level: 39
+Ability: Intimidate
+- Iron Head
+- Play Rough
+- Sucker Punch
+- Swords Dance
 
 === TRAINER_COBY ===
 Name: COBY
@@ -14268,13 +14492,21 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Skarmory
-Level: 17
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Corviknight @ Oran Berry
+Level: 38
+Ability: Mirror Armor
+- Brave Bird
+- Body Press
+- Iron Defense
+- Roost
 
-Swellow
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Talonflame @ Oran Berry
+Level: 39
+Ability: Gale Wings
+- Brave Bird
+- Flare Blitz
+- U-turn
+- Swords Dance
 
 === TRAINER_LAWRENCE ===
 Name: LAWRENCE
@@ -14319,13 +14551,21 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Lombre
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gastrodon @ Oran Berry
+Level: 39
+Ability: Storm Drain
+- Earth Power
+- Scald
+- Recover
+- Ice Beam
 
-Marill
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ludicolo @ Oran Berry
+Level: 40
+Ability: Own Tempo
+- Giga Drain
+- Surf
+- Ice Beam
+- Fake Out
 
 === TRAINER_KAI ===
 Name: KAI
@@ -14349,9 +14589,21 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Nuzleaf
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lanturn @ Oran Berry
+Level: 39
+Ability: Volt Absorb
+- Scald
+- Discharge
+- Ice Beam
+- Thunder Wave
+
+Toxapex @ Oran Berry
+Level: 40
+Ability: Regenerator
+- Toxic
+- Scald
+- Recover
+- Haze
 
 === TRAINER_DEANDRE ===
 Name: DEANDRE
@@ -14876,13 +15128,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Weezing @ Oran Berry
+Level: 37
+Ability: Levitate
+- Sludge Bomb
+- Will-O-Wisp
+- Flamethrower
+- Pain Split
 
-Slugma
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Torkoal @ Oran Berry
+Level: 38
+Ability: White Smoke
+- Lava Plume
+- Yawn
+- Stealth Rock
+- Rapid Spin
 
 === TRAINER_SHAYLA ===
 Name: SHAYLA
@@ -14893,13 +15153,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Jumpluff @ Oran Berry
+Level: 37
+Ability: Infiltrator
+- Leech Seed
+- Sleep Powder
+- Acrobatics
+- U-turn
 
-Roselia
-Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Bellossom @ Oran Berry
+Level: 38
+Ability: Chlorophyll
+- Quiver Dance
+- Giga Drain
+- Moonblast
+- Sludge Bomb
 
 === TRAINER_KYRA ===
 Name: KYRA
@@ -18146,3 +18414,71 @@ Ability: Sand Rush
 - Metal Claw
 - Rock Slide
 - Rapid Spin
+
+=== TRAINER_GRUNT_METEOR_FALLS ===
+Name: GRUNT
+Class: Team Magma
+Pic: Magma Grunt M
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+Camerupt @ Oran Berry
+Level: 40
+Ability: Solid Rock
+- Earth Power
+- Lava Plume
+- Stealth Rock
+- Yawn
+
+Weezing @ Oran Berry
+Level: 40
+Ability: Levitate
+- Sludge Bomb
+- Will-O-Wisp
+- Fire Blast
+- Toxic Spikes
+
+Houndoom @ Focus Sash
+Level: 41
+Ability: Flash Fire
+Nature: Timid
+- Nasty Plot
+- Dark Pulse
+- Fire Blast
+- Sucker Punch
+
+=== TRAINER_COURTNEY_METEOR_FALLS ===
+Name: COURTNEY
+Class: Magma Admin
+Pic: Magma Grunt F
+Gender: Female
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+Torkoal @ Heat Rock
+Level: 41
+Ability: Drought
+- Lava Plume
+- Stealth Rock
+- Yawn
+- Rapid Spin
+
+Magmortar @ Oran Berry
+Level: 41
+Ability: Flame Body
+- Fire Blast
+- Thunderbolt
+- Focus Blast
+- Will-O-Wisp
+
+Krookodile @ Oran Berry
+Level: 42
+Ability: Moxie
+- Earthquake
+- Crunch
+- Stone Edge
+- Close Combat
+

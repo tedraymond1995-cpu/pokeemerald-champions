@@ -35,6 +35,11 @@ MeteorFalls_1F_1R_EventScript_MagmaStealsMeteoriteScene::
 	closemessage
 	applymovement LOCALID_METEOR_FALLS_MAGMA_GRUNT_1, MeteorFalls_1F_1R_Movement_MagmaGruntApproachPlayer
 	waitmovement 0
+	@ Pokémon Emerald Champions: the Fallarbor split's boss, two battles back to back with no healing.
+	trainerbattle_no_intro TRAINER_GRUNT_METEOR_FALLS, MeteorFalls_1F_1R_Text_GruntDefeat
+	msgbox MeteorFalls_1F_1R_Text_CourtneySteps, MSGBOX_DEFAULT
+	closemessage
+	trainerbattle_no_intro TRAINER_COURTNEY_METEOR_FALLS, MeteorFalls_1F_1R_Text_CourtneyDefeat
 	msgbox MeteorFalls_1F_1R_Text_HoldItRightThereMagma, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
@@ -307,3 +312,16 @@ MeteorFalls_1F_1R_Text_WhatsTeamMagmaDoingAtMtChimney:
 	.string "PROF. COZMO: But that TEAM MAGMA…\p"
 	.string "What are they going to do with that\n"
 	.string "METEORITE at MT. CHIMNEY?$"
+
+MeteorFalls_1F_1R_Text_GruntDefeat:
+	.string "Wha…? A kid beat me?$"
+
+MeteorFalls_1F_1R_Text_CourtneySteps:
+	.string "COURTNEY: …Pathetic. Step aside.\n"
+	.string "I'll finish this one myself.\p"
+	.string "The meteorite belongs to MAGMA.\n"
+	.string "Burn.$"
+
+MeteorFalls_1F_1R_Text_CourtneyDefeat:
+	.string "COURTNEY: …Interesting.\n"
+	.string "Leader MAXIE should hear about you.$"
