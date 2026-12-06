@@ -4931,7 +4931,7 @@ Level: 23
 Ability: Storm Drain
 - Giga Drain
 - Ancient Power
-- Recover
+- Leech Seed
 - Toxic
 
 Carbink @ Light Clay
@@ -4942,7 +4942,7 @@ Ability: Sturdy
 - Moonblast
 - Power Gem
 
-Omanyte @ White Herb
+Omanyte @ Sitrus Berry
 Level: 24
 Ability: Swift Swim
 Nature: Modest
@@ -4959,8 +4959,8 @@ Ability: Strong Jaw
 - Ice Fang
 - Psychic Fangs
 
-Aerodactyl @ Life Orb
-Level: 24
+Aerodactyl @ Sitrus Berry
+Level: 22
 Ability: Rock Head
 Nature: Jolly
 - Rock Slide
@@ -5038,7 +5038,7 @@ Double Battle: No
 AI: Basic Trainer
 
 Galvantula @ Focus Sash
-Level: 29
+Level: 26
 Ability: Compound Eyes
 Nature: Timid
 - Sticky Web
@@ -5047,7 +5047,7 @@ Nature: Timid
 - Energy Ball
 
 Magneton @ Air Balloon
-Level: 29
+Level: 26
 Ability: Magnet Pull
 - Thunderbolt
 - Flash Cannon
@@ -5055,7 +5055,7 @@ Ability: Magnet Pull
 - Thunder Wave
 
 Rotom-Wash @ Leftovers
-Level: 29
+Level: 26
 Ability: Levitate
 - Hydro Pump
 - Thunderbolt
@@ -5063,7 +5063,7 @@ Ability: Levitate
 - Volt Switch
 
 Kilowattrel @ Sitrus Berry
-Level: 29
+Level: 26
 Ability: Volt Absorb
 Nature: Timid
 - Thunderbolt
@@ -5072,15 +5072,15 @@ Nature: Timid
 - Roost
 
 Vikavolt @ Choice Specs
-Level: 30
+Level: 27
 Ability: Levitate
 - Thunderbolt
 - Bug Buzz
 - Energy Ball
 - Volt Switch
 
-Toxtricity @ Throat Spray
-Level: 30
+Toxtricity @ Sitrus Berry
+Level: 27
 Ability: Punk Rock
 - Overdrive
 - Boomburst
