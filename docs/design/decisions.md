@@ -30,3 +30,4 @@ On 5 Dec 2026 the owner asked Claude to build the rest of the game from his idea
 | 6 Dec 2026 | Winona split | Winona at 54-56 (one over the cap for Noivern and Mega Altaria): with a Rocky Helmet Skarmory and Talonflame, average teams won 66%. Now average 20%, best team 90-92%. | Sim targets; best team a little under 95%, like Wattson. |
 | 6 Dec 2026 | Winona split | Themes: Route 119 rainforest, New Mauville machines; Ghost waits for Mt. Pyre. | Types and places not used yet. |
 | 6 Dec 2026 | Winona split | Sea routes opened by Surf (105, 108 and the rest) and Surf tables wait for a sea pass. | Keeps this round focused on the main path. |
+| 6 Dec 2026 | Winona split | The Route 119 rival's Mega is Lucario (Lucarionite); later rival battles keep a Mega. | The owner asked for a Mega on the rival; Lucario was already on the team. |
