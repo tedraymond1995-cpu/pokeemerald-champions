@@ -31,7 +31,7 @@ PacifidlogTown_House3_EventScript_Girl::
 	end
 
 PacifidlogTown_House3_Text_WillingToTradeIt:
-	.string "Check out this {STR_VAR_2}!\pIt's from ALOLA. Its bone burns with\na ghostly flame!\pI'll trade it for any POKéMON you\nhave. Any at all!\pIt'll be as strong as the one you\ngive me. Want to trade?$"
+	.string "Check out this {STR_VAR_2}!\pIt looks just like a POKé BALL.\nIt fools everyone at sea!\pI'll trade it for any POKéMON you\nhave. Any at all!\pIt'll be as strong as the one you\ngive me. Want to trade?$"
 
 PacifidlogTown_House3_Text_ItsSubtlyDifferentThankYou:
 	.string "Oh, so this is a {STR_VAR_1}!\pThank you! Take good care of\nmy {STR_VAR_2}.$"

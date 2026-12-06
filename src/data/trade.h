@@ -970,10 +970,10 @@ static const struct InGameTrade sIngameTrades[] =
 {
     [INGAME_TRADE_SEEDOT] = // Pokémon Emerald Champions: takes any Pokémon (ingame_trade_any)
     {
-        .nickname = _("TAPPY"),
-        .species = SPECIES_MR_MIME_GALAR,
-        .ivs = {31, 15, 15, 31, 31, 15},
-        .abilityNum = 0,
+        .nickname = _("DIGGER"),
+        .species = SPECIES_GIBLE,
+        .ivs = {31, 31, 15, 15, 15, 31},
+        .abilityNum = 2, // Rough Skin
         .otId = 38726,
         .conditions = {5, 5, 5, 5, 5},
         .personality = 0x84,
@@ -986,10 +986,10 @@ static const struct InGameTrade sIngameTrades[] =
     },
     [INGAME_TRADE_PLUSLE] = // Pokémon Emerald Champions: takes any Pokémon (ingame_trade_any)
     {
-        .nickname = _("CHIEF"),
-        .species = SPECIES_BRAVIARY_HISUI,
+        .nickname = _("WISP"),
+        .species = SPECIES_SPIRITOMB,
         .ivs = {31, 15, 15, 31, 31, 15},
-        .abilityNum = 1,
+        .abilityNum = 0, // Pressure
         .otId = 73996,
         .conditions = {5, 5, 5, 5, 5},
         .personality = 0x6E,
@@ -1002,10 +1002,10 @@ static const struct InGameTrade sIngameTrades[] =
     },
     [INGAME_TRADE_HORSEA] = // Pokémon Emerald Champions: takes any Pokémon (ingame_trade_any)
     {
-        .nickname = _("WICK"),
-        .species = SPECIES_MAROWAK_ALOLA,
+        .nickname = _("SPORES"),
+        .species = SPECIES_FOONGUS,
         .ivs = {31, 31, 31, 15, 15, 15},
-        .abilityNum = 1,
+        .abilityNum = 2, // Regenerator
         .otId = 46285,
         .conditions = {5, 5, 5, 5, 5},
         .personality = 0x7F,
@@ -1034,10 +1034,10 @@ static const struct InGameTrade sIngameTrades[] =
     },
     [INGAME_TRADE_WEEZING_GALAR] = // Pokémon Emerald Champions: takes any Pokémon (ingame_trade_any)
     {
-        .nickname = _("TOPHAT"),
-        .species = SPECIES_WEEZING_GALAR,
+        .nickname = _("NESSIE"),
+        .species = SPECIES_LAPRAS,
         .ivs = {31, 15, 31, 15, 31, 15},
-        .abilityNum = 1,
+        .abilityNum = 0, // Water Absorb
         .otId = 52817,
         .conditions = {5, 5, 5, 5, 5},
         .personality = 0x3A,

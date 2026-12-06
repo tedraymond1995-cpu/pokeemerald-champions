@@ -51,9 +51,9 @@ LavaridgeTown_House_EventScript_TradeCompleted::
 	end
 
 LavaridgeTown_House_Text_WillTrade:
-	.string "My {STR_VAR_2} comes from GALAR.\n"
-	.string "It cleans the smoke out of the air!\p"
-	.string "The volcano air suits it, but I'd\n"
+	.string "My {STR_VAR_2} swam all the way here\n"
+	.string "from the sea to soak in the springs!\p"
+	.string "The hot water suits it, but I'd\n"
 	.string "love a POKéMON from around here.\p"
 	.string "I'll trade it for any POKéMON.\n"
 	.string "It'll be as strong as the one you\l"
