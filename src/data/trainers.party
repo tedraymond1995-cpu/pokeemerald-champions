@@ -4987,13 +4987,13 @@ Nature: Impish
 - Rock Tomb
 
 Hawlucha @ Sitrus Berry
-Level: 17
+Level: 19
 Ability: Unburden
 Nature: Adamant
 - Acrobatics
 - Brick Break
 - Poison Jab
-- Detect
+- Swords Dance
 
 Croagunk @ Payapa Berry
 Level: 19
@@ -5020,7 +5020,7 @@ Ability: Inner Focus
 - Crunch
 - Ice Punch
 
-Makuhita @ Eviolite
+Hariyama @ Assault Vest
 Level: 20
 Ability: Thick Fat
 - Fake Out
@@ -12649,9 +12649,31 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Ralts
-Level: 16
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Kirlia @ Eviolite
+Level: 26
+Ability: Trace
+Nature: Modest
+- Psychic
+- Dazzling Gleam
+- Shadow Ball
+- Thunder Wave
+
+Roselia @ Eviolite
+Level: 25
+Ability: Natural Cure
+- Giga Drain
+- Sludge Bomb
+- Extrasensory
+- Stun Spore
+
+Swablu @ Eviolite
+Level: 25
+Ability: Natural Cure
+Nature: Bold
+- Dragon Pulse
+- Dazzling Gleam
+- Roost
+- Cotton Guard
 
 === TRAINER_WALLY_VR_2 ===
 Name: WALLY

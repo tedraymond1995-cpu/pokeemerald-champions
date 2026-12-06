@@ -703,7 +703,7 @@
 #define FLAG_ITEM_ROUTE_117_HEART_SCALE  0x286 // Pokémon Emerald Champions: item ball
 #define FLAG_ITEM_VERDANTURF_TOWN_HEART_SCALE  0x287 // Pokémon Emerald Champions: item ball
 #define FLAG_LAVARIDGE_NPC_TRADE_COMPLETED  0x288 // Pokémon Emerald Champions
-#define FLAG_UNUSED_0x289  0x289 // Unused Flag
+#define FLAG_RECEIVED_MAUVILLE_GIFT  0x289 // Pokémon Emerald Champions
 #define FLAG_UNUSED_0x28A  0x28A // Unused Flag
 #define FLAG_UNUSED_0x28B  0x28B // Unused Flag
 #define FLAG_UNUSED_0x28C  0x28C // Unused Flag
