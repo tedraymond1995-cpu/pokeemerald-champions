@@ -3592,64 +3592,76 @@
             "encounter_rate": 20,
             "mons": [
               {
-                "min_level": 21,
-                "max_level": 21,
-                "species": "SPECIES_NUMEL"
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_NIDORAN_F",
+                "chance": 10
               },
               {
-                "min_level": 21,
-                "max_level": 21,
-                "species": "SPECIES_NUMEL"
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_NIDORAN_M",
+                "chance": 10
               },
               {
-                "min_level": 21,
-                "max_level": 21,
-                "species": "SPECIES_MACHOP"
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_GULPIN",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_NUMEL"
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_VENONAT",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_SPOINK"
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_SHROODLE",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MACHOP"
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_EKANS",
+                "chance": 8
               },
               {
-                "min_level": 21,
-                "max_level": 21,
-                "species": "SPECIES_SPOINK"
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_FOONGUS",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_MACHOP"
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_BUDEW",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_NUMEL"
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_SKRELP",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_SPOINK"
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_VENIPEDE",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_NUMEL"
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_ZUBAT",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_SPOINK"
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_CROAGUNK",
+                "chance": 8
               }
             ]
           }

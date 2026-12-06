@@ -82,6 +82,7 @@ LavaridgeTown_Gym_1F_EventScript_GiveOverheat2::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	msgbox LavaridgeTown_Gym_1F_Text_ExplainOverheat, MSGBOX_DEFAULT
 	setflag FLAG_RECEIVED_TM_OVERHEAT
+	call LavaridgeTown_Gym_1F_EventScript_GiveMegaRing @ Pokémon Emerald Champions
 	release
 	end
 
@@ -90,6 +91,7 @@ LavaridgeTown_Gym_1F_EventScript_GiveOverheat::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
 	msgbox LavaridgeTown_Gym_1F_Text_ExplainOverheat, MSGBOX_DEFAULT
 	setflag FLAG_RECEIVED_TM_OVERHEAT
+	call LavaridgeTown_Gym_1F_EventScript_GiveMegaRing @ Pokémon Emerald Champions
 	return
 
 LavaridgeTown_Gym_1F_EventScript_FlanneryRematch::
@@ -395,3 +397,23 @@ LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons:
 	.string "that can battle?\p"
 	.string "I hate to say this, but when you come\n"
 	.string "see me, bring at least two POKéMON.$"
+
+@ Pokémon Emerald Champions: Flannery hands over the Mega Ring (build mode, 6 Dec 2026).
+LavaridgeTown_Gym_1F_EventScript_GiveMegaRing::
+	goto_if_set FLAG_RECEIVED_MEGA_RING_FLANNERY, LavaridgeTown_Gym_1F_EventScript_GiveMegaRingDone
+	msgbox LavaridgeTown_Gym_1F_Text_TakeMegaRing, MSGBOX_DEFAULT
+	giveitem ITEM_MEGA_RING
+	setflag FLAG_RECEIVED_MEGA_RING_FLANNERY
+	msgbox LavaridgeTown_Gym_1F_Text_ExplainMegaRing, MSGBOX_DEFAULT
+LavaridgeTown_Gym_1F_EventScript_GiveMegaRingDone::
+	return
+
+LavaridgeTown_Gym_1F_Text_TakeMegaRing:
+	.string "And take this too! My grandpa wore it\n"
+	.string "when he led this GYM.$"
+
+LavaridgeTown_Gym_1F_Text_ExplainMegaRing:
+	.string "With the MEGA RING, a POKéMON holding\n"
+	.string "its MEGA STONE can Mega Evolve once\l"
+	.string "in each battle. Find the stones\l"
+	.string "around HOENN!$"

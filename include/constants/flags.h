@@ -705,9 +705,9 @@
 #define FLAG_LAVARIDGE_NPC_TRADE_COMPLETED  0x288 // Pokémon Emerald Champions
 #define FLAG_RECEIVED_MAUVILLE_GIFT  0x289 // Pokémon Emerald Champions
 #define FLAG_ITEM_ROUTE_110_HEART_SCALE_2  0x28A // Pokémon Emerald Champions
-#define FLAG_UNUSED_0x28B  0x28B // Unused Flag
-#define FLAG_UNUSED_0x28C  0x28C // Unused Flag
-#define FLAG_UNUSED_0x28D  0x28D // Unused Flag
+#define FLAG_RECEIVED_MEGA_RING_FLANNERY  0x28B // Pokémon Emerald Champions
+#define FLAG_ITEM_MT_CHIMNEY_RARE_CANDY  0x28C // Pokémon Emerald Champions
+#define FLAG_ITEM_MT_CHIMNEY_HEART_SCALE  0x28D // Pokémon Emerald Champions
 #define FLAG_UNUSED_0x28E  0x28E // Unused Flag
 #define FLAG_UNUSED_0x28F  0x28F // Unused Flag
 #define FLAG_UNUSED_0x290  0x290 // Unused Flag
