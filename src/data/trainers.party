@@ -6942,22 +6942,53 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Ariados @ Oran Berry
-Level: 31
-Ability: Swarm
+Smeargle @ Focus Sash
+Level: 37
+Ability: Own Tempo
+Nature: Jolly
+- Spore
 - Sticky Web
-- Poison Jab
-- Sucker Punch
-- Toxic Spikes
+- Stealth Rock
+- Fake Out
 
-Galvantula @ Focus Sash
-Level: 32
-Ability: Compound Eyes
-Nature: Timid
-- Thunder
-- Bug Buzz
-- Energy Ball
-- Volt Switch
+Ditto @ Choice Scarf
+Level: 37
+Ability: Imposter
+- Transform
+
+Wobbuffet @ Sitrus Berry
+Level: 37
+Ability: Shadow Tag
+- Encore
+- Counter
+- Mirror Coat
+- Destiny Bond
+
+Pikachu @ Light Ball
+Level: 37
+Ability: Lightning Rod
+Nature: Hasty
+- Volt Tackle
+- Surf
+- Fake Out
+- Knock Off
+
+Linoone @ Sitrus Berry
+Level: 38
+Ability: Gluttony
+Nature: Jolly
+- Belly Drum
+- Extreme Speed
+- Seed Bomb
+- Shadow Claw
+
+Marill @ Eviolite
+Level: 38
+Ability: Huge Power
+- Belly Drum
+- Aqua Jet
+- Play Rough
+- Knock Off
 
 === TRAINER_WALLACE ===
 Name: WALLACE
@@ -13001,21 +13032,57 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Vikavolt @ Oran Berry
-Level: 48
-Ability: Levitate
-- Thunderbolt
+Illumise @ Mental Herb
+Level: 52
+Ability: Prankster
+- Tailwind
+- Encore
+- Thunder Wave
+- Bug Buzz
+
+Araquanid @ Focus Sash
+Level: 52
+Ability: Water Bubble
+- Sticky Web
+- Liquidation
+- Leech Life
+- Mirror Coat
+
+Galvantula @ Focus Sash
+Level: 52
+Ability: Compound Eyes
+Nature: Timid
+- Thunder
 - Bug Buzz
 - Energy Ball
-- Sticky Web
+- Volt Switch
 
-Heracross @ Flame Orb
-Level: 48
-Ability: Guts
-- Megahorn
-- Close Combat
-- Knock Off
-- Stone Edge
+Vivillon @ Sitrus Berry
+Level: 52
+Ability: Compound Eyes
+Nature: Timid
+- Sleep Powder
+- Quiver Dance
+- Hurricane
+- Bug Buzz
+
+Butterfree @ Life Orb
+Level: 53
+Ability: Tinted Lens
+Nature: Timid
+- Quiver Dance
+- Bug Buzz
+- Air Slash
+- Energy Ball
+
+Beedrill @ Beedrillite
+Level: 53
+Ability: Swarm
+Nature: Jolly
+- Poison Jab
+- U-turn
+- Drill Run
+- Swords Dance
 
 === TRAINER_KENT ===
 Name: KENT

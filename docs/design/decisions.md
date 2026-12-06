@@ -31,3 +31,4 @@ On 5 Dec 2026 the owner asked Claude to build the rest of the game from his idea
 | 6 Dec 2026 | Winona split | Themes: Route 119 rainforest, New Mauville machines; Ghost waits for Mt. Pyre. | Types and places not used yet. |
 | 6 Dec 2026 | Winona split | Sea routes opened by Surf (105, 108 and the rest) and Surf tables wait for a sea pass. | Keeps this round focused on the main path. |
 | 6 Dec 2026 | Winona split | The Route 119 rival's Mega is Lucario (Lucarionite); later rival battles keep a Mega. | The owner asked for a Mega on the rival; Lucario was already on the team. |
+| 6 Dec 2026 | Spook trainers | First two spook trainers: Youngster Timmy (Route 110) and Bug Catcher Greg (Route 119), both mandatory, tuned to about 50% for average teams in the sim; levels at or a little over the split's other trainers (Greg 52-53, over Shelly's cap of 50). | The owner asked for occasional boss-hard trainers with innocent Pokémon. |
