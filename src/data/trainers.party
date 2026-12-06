@@ -18414,3 +18414,71 @@ Ability: Sand Rush
 - Metal Claw
 - Rock Slide
 - Rapid Spin
+
+=== TRAINER_GRUNT_METEOR_FALLS ===
+Name: GRUNT
+Class: Team Magma
+Pic: Magma Grunt M
+Gender: Male
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+Camerupt @ Oran Berry
+Level: 40
+Ability: Solid Rock
+- Earth Power
+- Lava Plume
+- Stealth Rock
+- Yawn
+
+Weezing @ Oran Berry
+Level: 40
+Ability: Levitate
+- Sludge Bomb
+- Will-O-Wisp
+- Fire Blast
+- Toxic Spikes
+
+Houndoom @ Focus Sash
+Level: 41
+Ability: Flash Fire
+Nature: Timid
+- Nasty Plot
+- Dark Pulse
+- Fire Blast
+- Sucker Punch
+
+=== TRAINER_COURTNEY_METEOR_FALLS ===
+Name: COURTNEY
+Class: Magma Admin
+Pic: Magma Grunt F
+Gender: Female
+Music: Magma
+Double Battle: No
+AI: Basic Trainer
+
+Torkoal @ Heat Rock
+Level: 41
+Ability: Drought
+- Lava Plume
+- Stealth Rock
+- Yawn
+- Rapid Spin
+
+Magmortar @ Oran Berry
+Level: 41
+Ability: Flame Body
+- Fire Blast
+- Thunderbolt
+- Focus Blast
+- Will-O-Wisp
+
+Krookodile @ Oran Berry
+Level: 42
+Ability: Moxie
+- Earthquake
+- Crunch
+- Stone Edge
+- Close Combat
+

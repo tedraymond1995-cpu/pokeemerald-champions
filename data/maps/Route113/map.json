@@ -105,7 +105,7 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_MAX_ETHER",
+      "trainer_sight_or_berry_tree_id": "ITEM_HEART_SCALE",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_ROUTE_113_MAX_ETHER"
     },
@@ -385,30 +385,6 @@
       "y": 8,
       "elevation": 3,
       "secret_base_id": "SECRET_BASE_RED_CAVE1_3"
-    },
-    {
-      "type": "hidden_item",
-      "x": 66,
-      "y": 3,
-      "elevation": 3,
-      "item": "ITEM_ETHER",
-      "flag": "FLAG_HIDDEN_ITEM_ROUTE_113_ETHER"
-    },
-    {
-      "type": "hidden_item",
-      "x": 22,
-      "y": 5,
-      "elevation": 3,
-      "item": "ITEM_TM_DOUBLE_TEAM",
-      "flag": "FLAG_HIDDEN_ITEM_ROUTE_113_TM_DOUBLE_TEAM"
-    },
-    {
-      "type": "hidden_item",
-      "x": 73,
-      "y": 3,
-      "elevation": 3,
-      "item": "ITEM_NUGGET",
-      "flag": "FLAG_HIDDEN_ITEM_ROUTE_113_NUGGET"
     }
   ]
 }

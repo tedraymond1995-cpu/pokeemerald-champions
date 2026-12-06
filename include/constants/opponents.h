@@ -860,12 +860,14 @@
 #define TRAINER_BRENDAN_PLACEHOLDER         853
 #define TRAINER_MAY_PLACEHOLDER             854
 #define TRAINER_SILAS                       855 // Pokémon Emerald Champions: Hiker in Granite Cave 1F
+#define TRAINER_GRUNT_METEOR_FALLS          856 // Pokémon Emerald Champions: Meteor Falls boss, battle 1
+#define TRAINER_COURTNEY_METEOR_FALLS       857 // Pokémon Emerald Champions: Meteor Falls boss, battle 2
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 9 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     856 // Pokémon Emerald Champions: +1 (TRAINER_SILAS)
+#define TRAINERS_COUNT_EMERALD     858 // Pokémon Emerald Champions: +3 (TRAINER_SILAS, the Meteor Falls boss)
 #define MAX_TRAINERS_COUNT_EMERALD 864
 
 #if IS_FRLG
