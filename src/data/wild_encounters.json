@@ -2884,64 +2884,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SHUPPET",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DUSKULL",
+                "chance": 10
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MISDREAVUS",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SINISTEA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GREAVARD",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_HONEDGE",
+                "chance": 8
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GOLETT",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SANDYGAST",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_PUMPKABOO",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MIMIKYU",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DREEPY",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GASTLY",
+                "chance": 8
               }
             ]
           }
@@ -4573,64 +4585,76 @@
             "encounter_rate": 20,
             "mons": [
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_POOCHYENA"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_ABSOL",
+                "chance": 10
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_MIGHTYENA"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_STANTLER",
+                "chance": 10
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_MIGHTYENA"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_ZANGOOSE",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_ODDISH"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SEVIPER",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_MARILL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_BOUFFALANT",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_ODDISH"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_FURFROU",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_ODDISH"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_LITLEO",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_MARILL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SNUBBULL",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_ABSOL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_TEDDIURSA",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_ABSOL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_POOCHYENA",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_KECLEON"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_LILLIPUP",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_SEEDOT"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_HOUNDOUR",
+                "chance": 8
               }
             ]
           },
@@ -4737,64 +4761,76 @@
             "encounter_rate": 20,
             "mons": [
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_POOCHYENA"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SNORUNT",
+                "chance": 10
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SWINUB",
+                "chance": 10
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_MIGHTYENA"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SNOVER",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_CUBCHOO",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_MIGHTYENA"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_BERGMITE",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_ODDISH"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_VANILLITE",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ODDISH"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SMOOCHUM",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GLOOM"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SNEASEL",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_WINGULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SPHEAL",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_WINGULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SNOM",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_WINGULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_CETODDLE",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_KECLEON"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_FRIGIBAX",
+                "chance": 8
               }
             ]
           },
@@ -5164,64 +5200,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SHUPPET",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DUSKULL",
+                "chance": 10
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MISDREAVUS",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SINISTEA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GREAVARD",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_HONEDGE",
+                "chance": 8
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GOLETT",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SANDYGAST",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_PUMPKABOO",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MIMIKYU",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DREEPY",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GASTLY",
+                "chance": 8
               }
             ]
           }
@@ -5233,64 +5281,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SHUPPET",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DUSKULL",
+                "chance": 10
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MISDREAVUS",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SINISTEA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GREAVARD",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_HONEDGE",
+                "chance": 8
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GOLETT",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SANDYGAST",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_PUMPKABOO",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MIMIKYU",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DREEPY",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GASTLY",
+                "chance": 8
               }
             ]
           }
@@ -5302,64 +5362,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SHUPPET",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DUSKULL",
+                "chance": 10
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MISDREAVUS",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SINISTEA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GREAVARD",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_HONEDGE",
+                "chance": 8
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GOLETT",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SANDYGAST",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_PUMPKABOO",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MIMIKYU",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DREEPY",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GASTLY",
+                "chance": 8
               }
             ]
           }
@@ -5371,64 +5443,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SHUPPET",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DUSKULL",
+                "chance": 10
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MISDREAVUS",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SINISTEA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GREAVARD",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_HONEDGE",
+                "chance": 8
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GOLETT",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SANDYGAST",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_PUMPKABOO",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MIMIKYU",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DREEPY",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GASTLY",
+                "chance": 8
               }
             ]
           }
@@ -5440,64 +5524,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SHUPPET",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DUSKULL",
+                "chance": 10
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MISDREAVUS",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SINISTEA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GREAVARD",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_HONEDGE",
+                "chance": 8
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GOLETT",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SANDYGAST",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_PUMPKABOO",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MIMIKYU",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DREEPY",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GASTLY",
+                "chance": 8
               }
             ]
           }
@@ -5509,64 +5605,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SHUPPET",
+                "chance": 10
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DUSKULL",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MISDREAVUS",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SINISTEA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_VULPIX"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GREAVARD",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_VULPIX"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_HONEDGE",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_VULPIX"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GOLETT",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_VULPIX"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SANDYGAST",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_WINGULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_PUMPKABOO",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_WINGULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MIMIKYU",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_WINGULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DREEPY",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_WINGULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GASTLY",
+                "chance": 8
               }
             ]
           }
@@ -5578,64 +5686,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SHUPPET",
+                "chance": 10
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DUSKULL",
+                "chance": 10
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MISDREAVUS",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SINISTEA",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GREAVARD",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_HONEDGE",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GOLETT",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_SANDYGAST",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_PUMPKABOO",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_DUSKULL"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_MIMIKYU",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_CHIMECHO"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_DREEPY",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_CHIMECHO"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_GASTLY",
+                "chance": 8
               }
             ]
           }
@@ -9863,64 +9983,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_RELICANTH",
+                "chance": 9
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_RELICANTH",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_LUVDISC",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_LUVDISC",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_LUVDISC",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_STARYU"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_BRUXISH",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_STARYU"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_BRUXISH",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_STARYU"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_WISHIWASHI",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_WAILMER"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_WISHIWASHI",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_STARYU"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_QWILFISH",
+                "chance": 8
               },
               {
-                "min_level": 40,
-                "max_level": 45,
-                "species": "SPECIES_WAILMER"
+                "min_level": 34,
+                "max_level": 34,
+                "species": "SPECIES_QWILFISH",
+                "chance": 8
               }
             ]
           }

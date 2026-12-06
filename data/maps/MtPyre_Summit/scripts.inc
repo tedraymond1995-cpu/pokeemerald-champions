@@ -412,7 +412,7 @@ MtPyre_Summit_EventScript_Grunt2::
 	end
 
 MtPyre_Summit_EventScript_Grunt3::
-	trainerbattle_single TRAINER_GRUNT_MT_PYRE_3, MtPyre_Summit_Text_Grunt3Intro, MtPyre_Summit_Text_Grunt3Defeat
+	@ Pokémon Emerald Champions: this grunt only talks (fewer trainers)
 	msgbox MtPyre_Summit_Text_Grunt3PostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -467,15 +467,15 @@ MtPyre_Summit_Text_Grunt3PostBattle:
 	.string "he was after!$"
 
 MtPyre_Summit_Text_Grunt4Intro:
-	.string "Oh, I know!\n"
-	.string "You tried to join TEAM MAGMA,\l"
-	.string "but they wouldn't have you!\p"
-	.string "Well, don't think that we'll let you\n"
-	.string "join our TEAM AQUA!$"
+	.string "MATT: Heh! You came all this way\n"
+	.string "just to watch us take the ORB?\p"
+	.string "TEAM AQUA's ADMIN MATT isn't\n"
+	.string "going to let a kid ruin the BOSS's\l"
+	.string "big day! Let's go!$"
 
 MtPyre_Summit_Text_Grunt4Defeat:
-	.string "If you want to join TEAM AQUA that\n"
-	.string "badly, we can consider it…$"
+	.string "MATT: Hahaha! You're a tough one!\n"
+	.string "But the BOSS already has the ORB!$"
 
 MtPyre_Summit_Text_Grunt4PostBattle:
 	.string "We have a great combination going\n"

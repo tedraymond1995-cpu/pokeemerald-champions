@@ -32,3 +32,7 @@ On 5 Dec 2026 the owner asked Claude to build the rest of the game from his idea
 | 6 Dec 2026 | Winona split | Sea routes opened by Surf (105, 108 and the rest) and Surf tables wait for a sea pass. | Keeps this round focused on the main path. |
 | 6 Dec 2026 | Winona split | The Route 119 rival's Mega is Lucario (Lucarionite); later rival battles keep a Mega. | The owner asked for a Mega on the rival; Lucario was already on the team. |
 | 6 Dec 2026 | Spook trainers | First two spook trainers: Youngster Timmy (Route 110) and Bug Catcher Greg (Route 119), both mandatory, tuned to about 50% for average teams in the sim; levels at or a little over the split's other trainers (Greg 52-53, over Shelly's cap of 50). | The owner asked for occasional boss-hard trainers with innocent Pokémon. |
+| 6 Dec 2026 | Mt. Pyre split | New cap of 58 at the Mt. Pyre summit, where the last grunt became Aqua Admin Matt (Mega Sharpedo). | Run & Bun's Mt. Pyre split needs a boss; Emerald's summit has only grunts. |
+| 6 Dec 2026 | Mt. Pyre split | Routes 120 and 121 cut to 5 and 4 mandatory trainers; the Mt. Pyre tower is an optional climb with 4 trainers and a Rare Candy. | The owner's trainer ratio and "optionals have a purpose". |
+| 6 Dec 2026 | Mt. Pyre split | Themes: Route 120 beasts (Absol), Route 121 Ice, Mt. Pyre Ghost, Lilycove sea fish. | Types not used yet; Mt. Pyre is Hoenn's ghost place. |
+| 6 Dec 2026 | Spook trainers | Pkmn Ranger Lorenzo (Route 120) is the third spook trainer. | About one per split or two. |
