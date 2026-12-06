@@ -279,17 +279,24 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Manectric
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Gyarados @ Sitrus Berry
+Level: 56
+Ability: Intimidate
+- Dragon Dance
+- Waterfall
+- Earthquake
+- Bounce
 
-Shiftry
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Excadrill @ Life Orb
+Level: 57
+Ability: Mold Breaker
+- Earthquake
+- Iron Head
+- Rock Slide
+- Rapid Spin
 
 === TRAINER_ALBERTO ===
 Name: ALBERTO
@@ -523,9 +530,21 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Zubat
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mightyena @ Oran Berry
+Level: 57
+Ability: Intimidate
+- Crunch
+- Sucker Punch
+- Play Rough
+- Ice Fang
+
+Crawdaunt @ Life Orb
+Level: 57
+Ability: Adaptability
+- Crabhammer
+- Knock Off
+- Aqua Jet
+- Swords Dance
 
 === TRAINER_GRUNT_MT_PYRE_2 ===
 Name: GRUNT
@@ -536,9 +555,21 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Carvanha
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Toxapex @ Black Sludge
+Level: 57
+Ability: Regenerator
+- Scald
+- Toxic
+- Recover
+- Haze
+
+Sharpedo @ Life Orb
+Level: 57
+Ability: Speed Boost
+- Crunch
+- Waterfall
+- Ice Fang
+- Protect
 
 === TRAINER_GRUNT_MT_PYRE_3 ===
 Name: GRUNT
@@ -741,9 +772,22 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Spoink
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Banette @ Oran Berry
+Level: 56
+Ability: Prankster
+- Will-O-Wisp
+- Shadow Sneak
+- Knock Off
+- Destiny Bond
+
+Gengar @ Focus Sash
+Level: 57
+Ability: Cursed Body
+Nature: Timid
+- Shadow Ball
+- Sludge Bomb
+- Focus Blast
+- Destiny Bond
 
 === TRAINER_DAISY ===
 Name: DAISY
@@ -939,29 +983,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Baltoy
-Level: 27
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-- Psybeam
-- Self Destruct
-- Sandstorm
-- Ancient Power
+Archeops @ Focus Sash
+Level: 56
+Ability: Defeatist
+- Acrobatics
+- Stone Edge
+- Earthquake
+- U-turn
 
-Sandshrew
-Level: 27
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-- Dig
-- Slash
-- Sand Attack
-- Poison Sting
-
-Sandslash
-Level: 27
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-- Dig
-- Slash
-- Sand Attack
-- Poison Sting
+Rampardos @ Choice Scarf
+Level: 57
+Ability: Mold Breaker
+- Head Smash
+- Earthquake
+- Zen Headbutt
+- Fire Punch
 
 === TRAINER_FOSTER ===
 Name: FOSTER
@@ -2232,9 +2268,21 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Sableye
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mimikyu @ Life Orb
+Level: 56
+Ability: Disguise
+- Play Rough
+- Shadow Claw
+- Shadow Sneak
+- Swords Dance
+
+Dusknoir @ Leftovers
+Level: 57
+Ability: Frisk
+- Trick Room
+- Poltergeist
+- Earthquake
+- Will-O-Wisp
 
 === TRAINER_TASHA ===
 Name: TASHA
@@ -2566,21 +2614,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Kecleon
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Bind
-- Lick
-- Fury Swipes
-- Feint Attack
+Milotic @ Leftovers
+Level: 56
+Ability: Competitive
+- Scald
+- Ice Beam
+- Recover
+- Dragon Tail
 
-Seviper
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Poison Tail
-- Screech
-- Glare
-- Crunch
+Sylveon @ Choice Specs
+Level: 57
+Ability: Pixilate
+- Hyper Voice
+- Psyshock
+- Shadow Ball
+- Calm Mind
 
 === TRAINER_CONNIE ===
 Name: CONNIE
@@ -3629,9 +3677,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Hariyama
-Level: 32
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Hitmontop @ Sitrus Berry
+Level: 56
+Ability: Intimidate
+- Fake Out
+- Close Combat
+- Sucker Punch
+- Rapid Spin
+
+Annihilape @ Leftovers
+Level: 57
+Ability: Defiant
+- Rage Fist
+- Drain Punch
+- Bulk Up
+- Taunt
 
 === TRAINER_KIRK ===
 Name: KIRK
@@ -4370,17 +4430,21 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Surskit
-Level: 27
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Scizor @ Choice Band
+Level: 56
+Ability: Technician
+- Bullet Punch
+- U-turn
+- Knock Off
+- Superpower
 
-Surskit
-Level: 27
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Surskit
-Level: 27
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Volcarona @ Heavy-Duty Boots
+Level: 57
+Ability: Flame Body
+- Quiver Dance
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
 
 === TRAINER_DEREK ===
 Name: DEREK
@@ -4578,17 +4642,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Ralts
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Bronzong @ Leftovers
+Level: 56
+Ability: Levitate
+- Stealth Rock
+- Gyro Ball
+- Psychic
+- Trick Room
 
-Ralts
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Kirlia
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Reuniclus @ Life Orb
+Level: 57
+Ability: Magic Guard
+- Psyshock
+- Focus Blast
+- Shadow Ball
+- Calm Mind
 
 === TRAINER_JOSHUA ===
 Name: JOSHUA
@@ -8320,13 +8388,21 @@ Music: Cool
 Double Battle: No
 AI: Check Bad Move
 
-Wingull
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Talonflame @ Sitrus Berry
+Level: 55
+Ability: Gale Wings
+- Brave Bird
+- Flare Blitz
+- U-turn
+- Swords Dance
 
-Natu
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Staraptor @ Choice Band
+Level: 56
+Ability: Reckless
+- Brave Bird
+- Close Combat
+- Double-Edge
+- U-turn
 
 === TRAINER_ROBERT_1 ===
 Name: ROBERT
@@ -8933,13 +9009,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Roselia
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pelipper @ Damp Rock
+Level: 55
+Ability: Drizzle
+- Hurricane
+- Scald
+- U-turn
+- Roost
 
-Wailmer
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ludicolo @ Life Orb
+Level: 56
+Ability: Swift Swim
+- Hydro Pump
+- Giga Drain
+- Ice Beam
+- Focus Blast
 
 === TRAINER_ANGELICA ===
 Name: ANGELICA
@@ -11718,21 +11802,58 @@ Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Seedot
-Level: 28
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Pachirisu @ Sitrus Berry
+Level: 58
+Ability: Volt Absorb
+Nature: Jolly
+- Nuzzle
+- Super Fang
+- Encore
+- U-turn
 
-Nuzleaf
-Level: 28
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Komala @ Choice Band
+Level: 58
+Ability: Comatose
+- Wood Hammer
+- Earthquake
+- Sucker Punch
+- U-turn
 
-Lombre
-Level: 28
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Dubwool @ Leftovers
+Level: 58
+Ability: Fluffy
+- Cotton Guard
+- Body Press
+- Rest
+- Sleep Talk
+
+Miltank @ Leftovers
+Level: 59
+Ability: Scrappy
+- Body Slam
+- Milk Drink
+- Earthquake
+- Curse
+
+Clefable @ Life Orb
+Level: 59
+Ability: Magic Guard
+- Moonblast
+- Flamethrower
+- Calm Mind
+- Moonlight
+
+Lopunny @ Lopunnite
+Level: 59
+Ability: Limber
+Nature: Jolly
+- Fake Out
+- High Jump Kick
+- Return
+- Ice Punch
 
 === TRAINER_SEBASTIAN ===
 Name: SEBASTIAN
@@ -12005,21 +12126,61 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_PYRE_4 ===
-Name: GRUNT
-Class: Team Aqua
-Pic: Aqua Grunt F
-Gender: Female
+Name: MATT
+Class: Aqua Admin
+Pic: Aqua Admin M
+Gender: Male
 Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Wailmer
-Level: 30
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Swampert @ Leftovers
+Level: 57
+Ability: Torrent
+- Earthquake
+- Waterfall
+- Ice Punch
+- Stealth Rock
 
-Zubat
-Level: 30
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Huntail @ White Herb
+Level: 57
+Ability: Swift Swim
+- Shell Smash
+- Waterfall
+- Sucker Punch
+- Ice Fang
+
+Kingdra @ Scope Lens
+Level: 58
+Ability: Sniper
+- Hydro Pump
+- Draco Meteor
+- Ice Beam
+- Focus Energy
+
+Tentacruel @ Black Sludge
+Level: 58
+Ability: Clear Body
+- Toxic Spikes
+- Scald
+- Sludge Bomb
+- Rapid Spin
+
+Crawdaunt @ Sitrus Berry
+Level: 58
+Ability: Adaptability
+- Crabhammer
+- Knock Off
+- Aqua Jet
+- Swords Dance
+
+Sharpedo @ Sharpedonite
+Level: 59
+Ability: Speed Boost
+- Crunch
+- Waterfall
+- Psychic Fangs
+- Protect
 
 === TRAINER_GRUNT_JAGGED_PASS ===
 Name: GRUNT
@@ -16199,13 +16360,21 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Dustox
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Forretress @ Leftovers
+Level: 56
+Ability: Sturdy
+- Spikes
+- Gyro Ball
+- Rapid Spin
+- Volt Switch
 
-Beautifly
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golisopod @ Sitrus Berry
+Level: 57
+Ability: Emergency Exit
+- First Impression
+- Liquidation
+- Knock Off
+- Leech Life
 
 === TRAINER_MYLES ===
 Name: MYLES
@@ -16279,17 +16448,24 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Loudred
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Togekiss @ Sitrus Berry
+Level: 56
+Ability: Serene Grace
+- Air Slash
+- Dazzling Gleam
+- Nasty Plot
+- Roost
 
-Vigoroth
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Hydreigon @ Choice Specs
+Level: 57
+Ability: Levitate
+- Draco Meteor
+- Dark Pulse
+- Flamethrower
+- Flash Cannon
 
 === TRAINER_MAY_RUSTBORO_TREECKO ===
 Name: MAY
