@@ -36,3 +36,7 @@ On 5 Dec 2026 the owner asked Claude to build the rest of the game from his idea
 | 6 Dec 2026 | Mt. Pyre split | Routes 120 and 121 cut to 5 and 4 mandatory trainers; the Mt. Pyre tower is an optional climb with 4 trainers and a Rare Candy. | The owner's trainer ratio and "optionals have a purpose". |
 | 6 Dec 2026 | Mt. Pyre split | Themes: Route 120 beasts (Absol), Route 121 Ice, Mt. Pyre Ghost, Lilycove sea fish. | Types not used yet; Mt. Pyre is Hoenn's ghost place. |
 | 6 Dec 2026 | Spook trainers | Pkmn Ranger Lorenzo (Route 120) is the third spook trainer. | About one per split or two. |
+| 6 Dec 2026 | Hideouts split | Caps 60 at Maxie (Magma Hideout) and 62 at Matt (Aqua Hideout). | Run & Bun's Hideouts split; two bosses. |
+| 6 Dec 2026 | Hideouts split | Each hideout keeps 6-7 grunts plus its boss(es); the rest only talk. Each hideout's one trick is a two-trainer double in a hall. | The owner's trainer ratio and "one trick per late hideout". |
+| 6 Dec 2026 | Hideouts split | Maxie at 55-57, under the cap of 60: at 58-60 even the best team lost most fights. | Sim targets. |
+| 6 Dec 2026 | Hideouts split | Route 123 gets a berry-garden table (Fairy and Grass) at 30. | Encounter zone the owner welcomed; it's reachable since the Winona split. |

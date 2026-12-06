@@ -116,9 +116,21 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Poochyena
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Toxapex @ Black Sludge
+Level: 59
+Ability: Regenerator
+- Scald
+- Toxic
+- Recover
+- Haze
+
+Sharpedo @ Life Orb
+Level: 59
+Ability: Speed Boost
+- Crunch
+- Waterfall
+- Close Combat
+- Protect
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_2 ===
 Name: GRUNT
@@ -146,9 +158,22 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Zubat
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lanturn @ Leftovers
+Level: 60
+Ability: Volt Absorb
+- Scald
+- Thunderbolt
+- Ice Beam
+- Volt Switch
+
+Starmie @ Life Orb
+Level: 60
+Ability: Analytic
+Nature: Timid
+- Hydro Pump
+- Psychic
+- Thunderbolt
+- Ice Beam
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_4 ===
 Name: GRUNT
@@ -159,9 +184,21 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Carvanha
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gastrodon @ Leftovers
+Level: 60
+Ability: Storm Drain
+- Scald
+- Earth Power
+- Recover
+- Ice Beam
+
+Kingdra @ Scope Lens
+Level: 61
+Ability: Sniper
+- Hydro Pump
+- Draco Meteor
+- Ice Beam
+- Focus Energy
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_1 ===
 Name: GRUNT
@@ -623,9 +660,29 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Zubat
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pelipper @ Damp Rock
+Level: 60
+Ability: Drizzle
+- Hurricane
+- Scald
+- Tailwind
+- Protect
+
+Ludicolo @ Life Orb
+Level: 60
+Ability: Swift Swim
+- Hydro Pump
+- Giga Drain
+- Ice Beam
+- Fake Out
+
+Mantine @ Oran Berry
+Level: 60
+Ability: Water Absorb
+- Scald
+- Hurricane
+- Haze
+- Wide Guard
 
 === TRAINER_FREDRICK ===
 Name: FREDRICK
@@ -650,17 +707,56 @@ Class: Aqua Admin
 Pic: Aqua Admin M
 Gender: Male
 Music: Aqua
-Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Mightyena
-Level: 34
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Pelipper @ Focus Sash
+Level: 60
+Ability: Drizzle
+- Hurricane
+- Scald
+- Tailwind
+- U-turn
 
-Golbat
-Level: 34
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Swampert @ Leftovers
+Level: 60
+Ability: Torrent
+- Earthquake
+- Waterfall
+- Ice Punch
+- Stealth Rock
+
+Dragalge @ Black Sludge
+Level: 60
+Ability: Adaptability
+- Draco Meteor
+- Sludge Wave
+- Focus Blast
+- Hydro Pump
+
+Primarina @ Sitrus Berry
+Level: 61
+Ability: Liquid Voice
+- Hyper Voice
+- Moonblast
+- Psychic
+- Calm Mind
+
+Tentacruel @ Black Sludge
+Level: 62
+Ability: Clear Body
+- Toxic Spikes
+- Scald
+- Sludge Bomb
+- Rapid Spin
+
+Gyarados @ Gyaradosite
+Level: 62
+Ability: Intimidate
+- Dragon Dance
+- Waterfall
+- Crunch
+- Earthquake
 
 === TRAINER_ZANDER ===
 Name: ZANDER
@@ -3727,13 +3823,21 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Poochyena
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Barraskewda @ Choice Band
+Level: 60
+Ability: Propeller Tail
+- Liquidation
+- Close Combat
+- Psychic Fangs
+- Aqua Jet
 
-Zubat
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Crawdaunt @ Sitrus Berry
+Level: 60
+Ability: Adaptability
+- Crabhammer
+- Knock Off
+- Aqua Jet
+- Swords Dance
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_8 ===
 Name: GRUNT
@@ -3744,9 +3848,29 @@ Music: Aqua
 Double Battle: No
 AI: Check Bad Move
 
-Carvanha
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Kingdra @ Life Orb
+Level: 60
+Ability: Swift Swim
+- Muddy Water
+- Draco Meteor
+- Ice Beam
+- Protect
+
+Golisopod @ Sitrus Berry
+Level: 60
+Ability: Emergency Exit
+- First Impression
+- Liquidation
+- Knock Off
+- Protect
+
+Seismitoad @ Oran Berry
+Level: 60
+Ability: Swift Swim
+- Muddy Water
+- Earth Power
+- Sludge Wave
+- Protect
 
 === TRAINER_SHAWN ===
 Name: SHAWN
@@ -12790,21 +12914,58 @@ Class: Magma Leader
 Pic: Magma Leader Maxie
 Gender: Male
 Music: Magma
-Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Mightyena
-Level: 37
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Torkoal @ Heat Rock
+Level: 55
+Ability: Drought
+- Lava Plume
+- Stealth Rock
+- Yawn
+- Solar Beam
 
-Crobat
-Level: 38
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Jumpluff @ Focus Sash
+Level: 55
+Ability: Chlorophyll
+- Sleep Powder
+- Leech Seed
+- Acrobatics
+- U-turn
 
-Camerupt
-Level: 39
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Heliolisk @ Sitrus Berry
+Level: 56
+Ability: Solar Power
+Nature: Timid
+- Thunderbolt
+- Hyper Voice
+- Grass Knot
+- Volt Switch
+
+Crobat @ Sitrus Berry
+Level: 56
+Ability: Infiltrator
+- Brave Bird
+- Cross Poison
+- U-turn
+- Taunt
+
+Donphan @ Sitrus Berry
+Level: 56
+Ability: Sturdy
+- Earthquake
+- Knock Off
+- Ice Shard
+- Rapid Spin
+
+Houndoom @ Houndoominite
+Level: 57
+Ability: Flash Fire
+Nature: Timid
+- Fire Blast
+- Dark Pulse
+- Solar Beam
+- Nasty Plot
 
 === TRAINER_MAXIE_MT_CHIMNEY ===
 Name: MAXIE
@@ -15509,9 +15670,21 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Poochyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Magcargo @ White Herb
+Level: 57
+Ability: Flame Body
+- Shell Smash
+- Lava Plume
+- Earth Power
+- Ancient Power
+
+Mightyena @ Oran Berry
+Level: 57
+Ability: Intimidate
+- Crunch
+- Sucker Punch
+- Fire Fang
+- Play Rough
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_3 ===
 Name: GRUNT
@@ -15522,9 +15695,21 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rhyperior @ Weakness Policy
+Level: 58
+Ability: Solid Rock
+- Rock Slide
+- Earthquake
+- Megahorn
+- Ice Punch
+
+Krookodile @ Oran Berry
+Level: 58
+Ability: Moxie
+- Earthquake
+- Knock Off
+- Stone Edge
+- Close Combat
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_4 ===
 Name: GRUNT
@@ -15595,9 +15780,21 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Poochyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Houndoom @ Focus Sash
+Level: 58
+Ability: Flash Fire
+- Dark Pulse
+- Fire Blast
+- Sludge Bomb
+- Nasty Plot
+
+Arcanine @ Sitrus Berry
+Level: 58
+Ability: Intimidate
+- Flare Blitz
+- Extreme Speed
+- Wild Charge
+- Close Combat
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_9 ===
 Name: GRUNT
@@ -15608,9 +15805,21 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Zubat
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Weezing @ Black Sludge
+Level: 58
+Ability: Levitate
+- Sludge Bomb
+- Fire Blast
+- Will-O-Wisp
+- Pain Split
+
+Camerupt @ Oran Berry
+Level: 59
+Ability: Solid Rock
+- Earth Power
+- Fire Blast
+- Stealth Rock
+- Yawn
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_10 ===
 Name: GRUNT
@@ -15634,9 +15843,21 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Baltoy
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Hippowdon @ Smooth Rock
+Level: 59
+Ability: Sand Stream
+- Earthquake
+- Slack Off
+- Stealth Rock
+- Whirlwind
+
+Excadrill @ Life Orb
+Level: 59
+Ability: Sand Rush
+- Earthquake
+- Iron Head
+- Rock Slide
+- Swords Dance
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_12 ===
 Name: GRUNT
@@ -15647,9 +15868,29 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Torkoal @ Heat Rock
+Level: 59
+Ability: Drought
+- Heat Wave
+- Earth Power
+- Protect
+- Stealth Rock
+
+Weezing @ Black Sludge
+Level: 59
+Ability: Levitate
+- Sludge Bomb
+- Fire Blast
+- Will-O-Wisp
+- Protect
+
+Salazzle @ Focus Sash
+Level: 59
+Ability: Corrosion
+- Fake Out
+- Fire Blast
+- Sludge Bomb
+- Protect
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_13 ===
 Name: GRUNT
@@ -15660,9 +15901,30 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Zubat
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Camerupt @ Oran Berry
+Level: 59
+Ability: Solid Rock
+- Earthquake
+- Heat Wave
+- Protect
+- Yawn
+
+Ninetales @ Life Orb
+Level: 59
+Ability: Flash Fire
+Nature: Timid
+- Heat Wave
+- Solar Beam
+- Nasty Plot
+- Protect
+
+Crobat @ Oran Berry
+Level: 59
+Ability: Infiltrator
+- Brave Bird
+- Cross Poison
+- Tailwind
+- Taunt
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_14 ===
 Name: GRUNT
@@ -15673,9 +15935,21 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Mightyena
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Torkoal @ Heat Rock
+Level: 57
+Ability: Drought
+- Lava Plume
+- Stealth Rock
+- Yawn
+- Rapid Spin
+
+Magmortar @ Life Orb
+Level: 58
+Ability: Flame Body
+- Fire Blast
+- Thunderbolt
+- Focus Blast
+- Solar Beam
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_15 ===
 Name: GRUNT
@@ -15712,21 +15986,37 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 26
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Swalot @ Black Sludge
+Level: 59
+Ability: Liquid Ooze
+- Sludge Bomb
+- Ice Beam
+- Yawn
+- Encore
 
-Mightyena
-Level: 28
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Houndoom @ Oran Berry
+Level: 59
+Ability: Flash Fire
+- Dark Pulse
+- Flamethrower
+- Sludge Bomb
+- Nasty Plot
 
-Zubat
-Level: 30
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Golem @ Focus Sash
+Level: 59
+Ability: Sturdy
+- Stealth Rock
+- Earthquake
+- Stone Edge
+- Explosion
 
-Camerupt
-Level: 33
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Coalossal @ Sitrus Berry
+Level: 60
+Ability: Steam Engine
+- Rock Slide
+- Flare Blitz
+- Stealth Rock
+- Rapid Spin
 
 === TRAINER_DARCY ===
 Name: DARCY
