@@ -91,9 +91,21 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-Geodude
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Coalossal @ Oran Berry
+Level: 42
+Ability: Steam Engine
+- Rock Slide
+- Flamethrower
+- Stealth Rock
+- Will-O-Wisp
+
+Rhyperior @ Oran Berry
+Level: 43
+Ability: Solid Rock
+- Rock Slide
+- Earthquake
+- Megahorn
+- Ice Punch
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_1 ===
 Name: GRUNT
@@ -2455,9 +2467,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Marill
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ninetales @ Oran Berry
+Level: 41
+Ability: Flash Fire
+- Flamethrower
+- Extrasensory
+- Will-O-Wisp
+- Nasty Plot
+
+Milotic @ Oran Berry
+Level: 42
+Ability: Competitive
+- Scald
+- Ice Beam
+- Recover
+- Dragon Tail
 
 === TRAINER_SHEILA ===
 Name: SHEILA
@@ -2853,9 +2877,21 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Crobat @ Oran Berry
+Level: 42
+Ability: Inner Focus
+- Cross Poison
+- Brave Bird
+- U-turn
+- Taunt
+
+Magmar @ Eviolite
+Level: 42
+Ability: Flame Body
+- Flamethrower
+- Thunderbolt
+- Focus Blast
+- Will-O-Wisp
 
 === TRAINER_STEVE_2 ===
 Name: STEVE
@@ -3764,9 +3800,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Lampent @ Eviolite
+Level: 43
+Ability: Flash Fire
+- Will-O-Wisp
+- Hex
+- Flamethrower
+- Energy Ball
+
+Simisear @ Oran Berry
+Level: 43
+Ability: Blaze
+- Flamethrower
+- Nasty Plot
+- Grass Knot
+- Focus Blast
 
 === TRAINER_JEFF ===
 Name: JEFF
@@ -3777,13 +3825,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Slugma
-Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Salazzle @ Oran Berry
+Level: 43
+Ability: Corrosion
+- Toxic
+- Flamethrower
+- Sludge Bomb
+- Nasty Plot
 
-Slugma
-Level: 22
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Turtonator @ Oran Berry
+Level: 44
+Ability: Shell Armor
+- Shell Trap
+- Dragon Pulse
+- Flamethrower
+- Shell Smash
 
 === TRAINER_AXLE ===
 Name: AXLE
@@ -3794,9 +3850,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Magcargo @ White Herb
+Level: 43
+Ability: Flame Body
+- Shell Smash
+- Lava Plume
+- Earth Power
+- Ancient Power
+
+Flareon @ Oran Berry
+Level: 43
+Ability: Flash Fire
+- Flare Blitz
+- Superpower
+- Quick Attack
+- Will-O-Wisp
 
 === TRAINER_JACE ===
 Name: JACE
@@ -3807,9 +3875,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Slugma
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Centiskorch @ Oran Berry
+Level: 43
+Ability: Flash Fire
+- Fire Lash
+- Leech Life
+- Coil
+- Knock Off
+
+Volcarona @ Oran Berry
+Level: 44
+Ability: Flame Body
+- Quiver Dance
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
 
 === TRAINER_KEEGAN ===
 Name: KEEGAN
@@ -3820,9 +3900,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Slugma
-Level: 23
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Torkoal @ Oran Berry
+Level: 43
+Ability: White Smoke
+- Lava Plume
+- Yawn
+- Stealth Rock
+- Rapid Spin
+
+Armarouge @ Oran Berry
+Level: 44
+Ability: Flash Fire
+- Armor Cannon
+- Psyshock
+- Energy Ball
+- Calm Mind
 
 === TRAINER_BERNIE_1 ===
 Name: BERNIE
@@ -4031,13 +4123,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Zebstrika @ Oran Berry
+Level: 42
+Ability: Lightning Rod
+- Wild Charge
+- Flare Blitz
+- Volt Switch
+- High Horsepower
 
-Taillow
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rapidash @ Oran Berry
+Level: 43
+Ability: Flash Fire
+- Flare Blitz
+- High Horsepower
+- Wild Charge
+- Morning Sun
 
 === TRAINER_AUTUMN ===
 Name: AUTUMN
@@ -4048,9 +4148,21 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Leavanny @ Oran Berry
+Level: 42
+Ability: Chlorophyll
+- Leaf Blade
+- X-Scissor
+- Sticky Web
+- Swords Dance
+
+Breloom @ Oran Berry
+Level: 43
+Ability: Technician
+- Spore
+- Mach Punch
+- Bullet Seed
+- Rock Tomb
 
 === TRAINER_TRAVIS ===
 Name: TRAVIS
@@ -5236,41 +5348,57 @@ Class: Leader
 Pic: Leader Flannery
 Gender: Female
 Music: Female
-Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Numel
-Level: 24
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Overheat
-- Take Down
-- Magnitude
-- Sunny Day
+Torkoal @ Leftovers
+Level: 42
+Ability: Drought
+- Lava Plume
+- Solar Beam
+- Stealth Rock
+- Yawn
 
-Slugma
-Level: 24
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Rotom-Heat @ Leftovers
+Level: 42
+Ability: Levitate
 - Overheat
-- Smog
-- Light Screen
-- Sunny Day
+- Thunderbolt
+- Volt Switch
+- Will-O-Wisp
 
-Camerupt
-Level: 26
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Overheat
-- Tackle
-- Sunny Day
-- Attract
+Arcanine @ Sitrus Berry
+Level: 42
+Ability: Intimidate
+- Flare Blitz
+- Morning Sun
+- Wild Charge
+- Will-O-Wisp
 
-Torkoal @ White Herb
-Level: 29
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Overheat
-- Sunny Day
-- Body Slam
-- Attract
+Ninetales @ Charcoal
+Level: 42
+Ability: Flash Fire
+Nature: Timid
+- Flamethrower
+- Solar Beam
+- Extrasensory
+- Dark Pulse
+
+Volcarona @ Sitrus Berry
+Level: 43
+Ability: Flame Body
+- Quiver Dance
+- Fiery Dance
+- Giga Drain
+- Bug Buzz
+
+Camerupt @ Cameruptite
+Level: 43
+Ability: Solid Rock
+- Earth Power
+- Fire Blast
+- Ancient Power
+- Flash Cannon
 
 === TRAINER_NORMAN_1 ===
 Name: NORMAN
@@ -6286,13 +6414,21 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Meditite
-Level: 21
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Hariyama @ Oran Berry
+Level: 41
+Ability: Thick Fat
+- Fake Out
+- Close Combat
+- Heavy Slam
+- Knock Off
 
-Makuhita
-Level: 21
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Medicham @ Oran Berry
+Level: 42
+Ability: Pure Power
+- High Jump Kick
+- Zen Headbutt
+- Bullet Punch
+- Ice Punch
 
 === TRAINER_SHELBY_2 ===
 Name: SHELBY
@@ -9300,17 +9436,21 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Nidoqueen @ Oran Berry
+Level: 42
+Ability: Sheer Force
+- Earth Power
+- Sludge Wave
+- Ice Beam
+- Flamethrower
 
-Oddish
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Swablu
-Level: 19
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Toxicroak @ Oran Berry
+Level: 43
+Ability: Dry Skin
+- Drain Punch
+- Poison Jab
+- Sucker Punch
+- Swords Dance
 
 === TRAINER_CEDRIC ===
 Name: CEDRIC
@@ -9852,9 +9992,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Numel
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Camerupt @ Oran Berry
+Level: 43
+Ability: Solid Rock
+- Earth Power
+- Fire Blast
+- Stealth Rock
+- Yawn
+
+Golem
+Level: 44
+Ability: Sturdy
+- Stealth Rock
+- Earthquake
+- Stone Edge
+- Explosion
 
 === TRAINER_ANNIKA ===
 Name: ANNIKA
@@ -11416,9 +11568,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Magnemite
-Level: 21
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Cyclizar @ Oran Berry
+Level: 42
+Ability: Regenerator
+- Shed Tail
+- Dragon Pulse
+- Knock Off
+- U-turn
+
+Talonflame @ Oran Berry
+Level: 43
+Ability: Gale Wings
+- Brave Bird
+- Flare Blitz
+- Swords Dance
+- U-turn
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_5 ===
 Name: GRUNT
@@ -11635,9 +11799,21 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Zubat
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Weezing @ Oran Berry
+Level: 42
+Ability: Levitate
+- Sludge Bomb
+- Fire Blast
+- Will-O-Wisp
+- Pain Split
+
+Mightyena @ Oran Berry
+Level: 42
+Ability: Intimidate
+- Crunch
+- Sucker Punch
+- Play Rough
+- Fire Fang
 
 === TRAINER_CLARENCE ===
 Name: CLARENCE
@@ -11937,21 +12113,29 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer
 
-Numel
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Swalot @ Black Sludge
+Level: 43
+Ability: Liquid Ooze
+- Sludge Bomb
+- Ice Beam
+- Yawn
+- Encore
 
-Poochyena
-Level: 20
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Houndoom @ Oran Berry
+Level: 43
+Ability: Flash Fire
+- Dark Pulse
+- Flamethrower
+- Sludge Bomb
+- Nasty Plot
 
-Numel
-Level: 22
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-
-Zubat
-Level: 22
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Coalossal @ Sitrus Berry
+Level: 44
+Ability: Steam Engine
+- Rock Slide
+- Flare Blitz
+- Stealth Rock
+- Rapid Spin
 
 === TRAINER_JONATHAN ===
 Name: JONATHAN
@@ -12081,21 +12265,48 @@ Class: Magma Leader
 Pic: Magma Leader Maxie
 Gender: Male
 Music: Magma
-Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Mightyena
-Level: 24
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Hippowdon @ Smooth Rock
+Level: 44
+Ability: Sand Stream
+- Earthquake
+- Slack Off
+- Stealth Rock
+- Whirlwind
 
-Zubat
-Level: 24
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Crobat @ Oran Berry
+Level: 44
+Ability: Infiltrator
+- Brave Bird
+- Cross Poison
+- U-turn
+- Taunt
 
-Camerupt
-Level: 25
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Camerupt @ Oran Berry
+Level: 44
+Ability: Solid Rock
+- Earth Power
+- Fire Blast
+- Ancient Power
+- Yawn
+
+Excadrill @ Oran Berry
+Level: 45
+Ability: Sand Rush
+- Earthquake
+- Iron Head
+- Rock Slide
+- Swords Dance
+
+Garchomp @ Sitrus Berry
+Level: 45
+Ability: Rough Skin
+- Earthquake
+- Dragon Claw
+- Stone Edge
+- Swords Dance
 
 === TRAINER_TIANA ===
 Name: TIANA
@@ -12712,13 +12923,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Geodude
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sudowoodo @ Oran Berry
+Level: 42
+Ability: Rock Head
+- Head Smash
+- Sucker Punch
+- Wood Hammer
+- Stealth Rock
 
-Baltoy
-Level: 20
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tyrantrum @ Oran Berry
+Level: 43
+Ability: Strong Jaw
+- Crunch
+- Fire Fang
+- Ice Fang
+- Dragon Dance
 
 === TRAINER_LUCAS_2 ===
 Name: LUCAS
@@ -13019,17 +13238,24 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Kecleon
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Flamethrower
-- Fury Swipes
-- Feint Attack
-- Bind
+Arcanine @ Oran Berry
+Level: 43
+Ability: Intimidate
+- Flare Blitz
+- Extreme Speed
+- Wild Charge
+- Close Combat
+
+Houndoom @ Oran Berry
+Level: 44
+Ability: Flash Fire
+- Dark Pulse
+- Fire Blast
+- Sludge Bomb
+- Nasty Plot
 
 === TRAINER_VIVIAN ===
 Name: VIVIAN
@@ -13065,13 +13291,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 23
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Bide
-- Detect
-- Confusion
+Monferno @ Eviolite
+Level: 43
+Ability: Iron Fist
+- Mach Punch
 - Fire Punch
+- Thunder Punch
+- U-turn
+
+Pyroar @ Oran Berry
+Level: 44
+Ability: Unnerve
+- Fire Blast
+- Hyper Voice
+- Dark Pulse
+- Will-O-Wisp
 
 === TRAINER_HIDEO ===
 Name: HIDEO
