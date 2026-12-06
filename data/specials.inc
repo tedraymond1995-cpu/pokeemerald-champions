@@ -640,6 +640,7 @@ gSpecials::
 	def_special SetGiftMonPerfectIVs @ Pokémon Emerald Champions
 	def_special StartHoneyTreeBattle, waitstate=1 @ Pokémon Emerald Champions
 	def_special PickHoneyTreeMon @ Pokémon Emerald Champions
+	def_special MauvilleGift_Roll @ Pokémon Emerald Champions: the Mauville collector
 	def_special PcServices_GetIV @ Pokémon Emerald Champions: Pokémon Center services
 	def_special PcServices_MaxIV @ Pokémon Emerald Champions
 	def_special PcServices_GetNature @ Pokémon Emerald Champions
