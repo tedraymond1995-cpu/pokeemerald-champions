@@ -10,7 +10,26 @@ MauvilleCity_OnTransition:
 	clearflag FLAG_MAUVILLE_GYM_BARRIERS_STATE
 	setvar VAR_MAUVILLE_GYM_STATE, 0
 	call_if_set FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON, MauvilleCity_EventScript_MoveWattsonBackToGym
+	@ Pokémon Emerald Champions: the road north (Route 111) opens with Norman's Balance Badge.
+	setvar VAR_TEMP_1, 0
+	call_if_set FLAG_BADGE05_GET, MauvilleCity_EventScript_OpenNorthRoad
 	end
+
+MauvilleCity_EventScript_OpenNorthRoad::
+	setvar VAR_TEMP_1, 1
+	return
+
+MauvilleCity_EventScript_NorthRoadClosed::
+	lockall
+	msgbox MauvilleCity_Text_NorthRoadClosed, MSGBOX_DEFAULT
+	closemessage
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkDown
+	waitmovement 0
+	releaseall
+	end
+
+MauvilleCity_Text_NorthRoadClosed:
+	.string "A sign says: ROUTE 111 CLOSED.\nA rockslide blocks the road north.\pWork crews from PETALBURG will open\nit once the GYM there has a new\lchallenger worth the trip!$"
 
 MauvilleCity_EventScript_MoveWattsonBackToGym::
 	clearflag FLAG_HIDE_MAUVILLE_GYM_WATTSON

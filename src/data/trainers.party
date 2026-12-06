@@ -694,13 +694,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Shroomish
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Vileplume @ Oran Berry
+Level: 32
+Ability: Effect Spore
+- Sleep Powder
+- Giga Drain
+- Sludge Bomb
+- Moonblast
 
-Roselia
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lilligant @ Oran Berry
+Level: 33
+Ability: Own Tempo
+- Quiver Dance
+- Petal Blizzard
+- Hurricane
+- Sleep Powder
 
 === TRAINER_ROSE_1 ===
 Name: ROSE
@@ -711,17 +719,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Roselia
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Whimsicott @ Oran Berry
+Level: 33
+Ability: Prankster
+- Leech Seed
+- Encore
+- Moonblast
+- Tailwind
 
-Shroomish
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Roselia
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Roserade @ Oran Berry
+Level: 34
+Ability: Natural Cure
+- Giga Drain
+- Sludge Bomb
+- Toxic Spikes
+- Sleep Powder
 
 === TRAINER_FELIX ===
 Name: FELIX
@@ -1333,16 +1345,25 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Swellow
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Persian @ Oran Berry
+Level: 34
+Ability: Technician
+Nature: Jolly
+- Fake Out
+- Feint
+- U-turn
+- Knock Off
+
+Swellow @ Flame Orb
+Level: 35
+Ability: Guts
+- Facade
+- Brave Bird
+- U-turn
 - Quick Attack
-- Agility
-- Wing Attack
 
 === TRAINER_PARKER ===
 Name: PARKER
@@ -1350,16 +1371,24 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Spinda
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Girafarig @ Oran Berry
+Level: 34
+Ability: Sap Sipper
+- Psychic
+- Hyper Voice
+- Thunder Wave
+- Calm Mind
+
+Spinda @ Oran Berry
+Level: 35
+Ability: Contrary
+- Superpower
+- Double-Edge
+- Sucker Punch
 - Teeter Dance
-- Dizzy Punch
-- Focus Punch
 
 === TRAINER_GEORGE ===
 Name: GEORGE
@@ -1367,16 +1396,24 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Slakoth @ Sitrus Berry
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Slack Off
-- Counter
-- Shadow Ball
+Chansey @ Eviolite
+Level: 34
+Ability: Natural Cure
+- Seismic Toss
+- Soft-Boiled
+- Thunder Wave
+- Toxic
+
+Miltank @ Oran Berry
+Level: 35
+Ability: Scrappy
+- Body Slam
+- Milk Drink
+- Earthquake
+- Curse
 
 === TRAINER_BERKE ===
 Name: BERKE
@@ -1384,15 +1421,24 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Vigoroth
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Focus Energy
-- Slash
+Glalie @ Oran Berry
+Level: 34
+Ability: Inner Focus
+- Sheer Cold
+- Freeze-Dry
+- Crunch
+- Protect
+
+Kangaskhan @ Oran Berry
+Level: 35
+Ability: Scrappy
+- Fake Out
+- Double-Edge
+- Sucker Punch
+- Drain Punch
 
 === TRAINER_BRAXTON ===
 Name: BRAXTON
@@ -1724,15 +1770,24 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Delcatty
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Feint Attack
-- Shock Wave
+Noctowl @ Wide Lens
+Level: 34
+Ability: Tinted Lens
+- Hypnosis
+- Air Slash
+- Psychic
+- Hyper Voice
+
+Dodrio @ Oran Berry
+Level: 35
+Ability: Early Bird
+- Drill Peck
+- Tri Attack
+- Jump Kick
+- Swords Dance
 
 === TRAINER_ALEXIA ===
 Name: ALEXIA
@@ -1740,16 +1795,25 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Wigglytuff
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Defense Curl
-- Double Edge
-- Shadow Ball
+Lickilicky @ Leftovers
+Level: 34
+Ability: Own Tempo
+- Body Slam
+- Earthquake
+- Knock Off
+- Wish
+
+Dubwool @ Oran Berry
+Level: 35
+Ability: Fluffy
+Nature: Bold
+- Cotton Guard
+- Body Press
+- Double-Edge
+- Wild Charge
 
 === TRAINER_JODY ===
 Name: JODY
@@ -1757,15 +1821,24 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Hyper Potion
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Force Setup First Turn
 
-Zangoose
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ursaring @ Oran Berry
+Level: 34
+Ability: Quick Feet
+- Facade
+- Close Combat
+- Crunch
 - Swords Dance
-- Slash
+
+Snorlax @ Leftovers
+Level: 35
+Ability: Thick Fat
+- Curse
+- Body Slam
+- Rest
+- Heavy Slam
 
 === TRAINER_WENDY ===
 Name: WENDY
@@ -3564,13 +3637,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Magnemite
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ampharos @ Oran Berry
+Level: 33
+Ability: Static
+- Thunderbolt
+- Dragon Pulse
+- Thunder Wave
+- Focus Blast
 
-Whismur
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Electabuzz @ Eviolite
+Level: 34
+Ability: Motor Drive
+- Wild Charge
+- Cross Chop
+- Ice Punch
+- Fire Punch
 
 === TRAINER_DALTON_2 ===
 Name: DALTON
@@ -4228,10 +4309,23 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Abra
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Hidden Power
+Slowbro @ Mental Herb
+Level: 31
+Ability: Oblivious
+Nature: Relaxed
+- Trick Room
+- Scald
+- Psychic
+- Slack Off
+
+Duosion @ Eviolite
+Level: 32
+Ability: Magic Guard
+Nature: Quiet
+- Psychic
+- Shadow Ball
+- Focus Blast
+- Recover
 
 === TRAINER_PRESTON ===
 Name: PRESTON
@@ -4400,10 +4494,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Abra
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Hidden Power
+Meowstic @ Light Clay
+Level: 31
+Ability: Prankster
+- Reflect
+- Light Screen
+- Psychic
+- Thunder Wave
+
+Espeon @ Oran Berry
+Level: 32
+Ability: Magic Bounce
+- Psychic
+- Shadow Ball
+- Dazzling Gleam
+- Calm Mind
 
 === TRAINER_HANNAH ===
 Name: HANNAH
@@ -5135,41 +5240,57 @@ Class: Leader
 Pic: Leader Norman
 Gender: Male
 Music: Male
-Items: Hyper Potion / Hyper Potion
 Double Battle: No
 AI: Basic Trainer
 
-Spinda
-Level: 27
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Teeter Dance
-- Psybeam
-- Facade
-- Encore
+Ambipom @ Silk Scarf
+Level: 37
+Ability: Technician
+Nature: Jolly
+- Fake Out
+- Double Hit
+- U-turn
+- Knock Off
 
-Vigoroth
-Level: 27
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Slash
-- Facade
-- Encore
-- Feint Attack
+Porygon2 @ Eviolite
+Level: 37
+Ability: Trace
+- Tri Attack
+- Psychic
+- Ice Beam
+- Recover
 
-Linoone
-Level: 29
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Slash
-- Belly Drum
-- Facade
-- Headbutt
+Bewear @ Oran Berry
+Level: 37
+Ability: Fluffy
+- Drain Punch
+- Double-Edge
+- Shadow Claw
+- Swords Dance
 
-Slaking @ Sitrus Berry
-Level: 31
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Counter
-- Yawn
+Staraptor @ Sitrus Berry
+Level: 37
+Ability: Reckless
+- Brave Bird
+- Double-Edge
+- Close Combat
+- U-turn
+
+Ursaring @ Flame Orb
+Level: 38
+Ability: Guts
 - Facade
-- Feint Attack
+- Close Combat
+- Crunch
+- Swords Dance
+
+Slaking @ Life Orb
+Level: 38
+Ability: Truant
+- Double-Edge
+- Earthquake
+- Knock Off
+- Fire Punch
 
 === TRAINER_WINONA_1 ===
 Name: WINONA
@@ -5727,9 +5848,21 @@ Music: Twins
 Double Battle: No
 AI: Check Bad Move
 
-Skitty @ Oran Berry
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Audino @ Oran Berry
+Level: 32
+Ability: Regenerator
+- Body Slam
+- Wish
+- Thunder Wave
+- Knock Off
+
+Wigglytuff @ Oran Berry
+Level: 33
+Ability: Competitive
+- Hyper Voice
+- Dazzling Gleam
+- Fire Blast
+- Thunder Wave
 
 === TRAINER_COLTON ===
 Name: COLTON
@@ -5893,16 +6026,24 @@ Class: Pokefan
 Pic: Pokefan F
 Gender: Female
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
 Plusle @ Oran Berry
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 31
+Ability: Lightning Rod
+- Nasty Plot
+- Thunderbolt
+- Encore
+- Protect
 
 Minun @ Oran Berry
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Level: 31
+Ability: Volt Absorb
+- Helping Hand
+- Thunderbolt
+- Follow Me
+- Protect
 
 === TRAINER_ISABEL_2 ===
 Name: ISABEL
@@ -6514,13 +6655,22 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Aron
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ariados @ Oran Berry
+Level: 31
+Ability: Swarm
+- Sticky Web
+- Poison Jab
+- Sucker Punch
+- Toxic Spikes
 
-Electrike
-Level: 13
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Galvantula @ Focus Sash
+Level: 32
+Ability: Compound Eyes
+Nature: Timid
+- Thunder
+- Bug Buzz
+- Energy Ball
+- Volt Switch
 
 === TRAINER_WALLACE ===
 Name: WALLACE
@@ -6590,17 +6740,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Magikarp
-Level: 5
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Seaking @ Oran Berry
+Level: 32
+Ability: Lightning Rod
+- Waterfall
+- Megahorn
+- Drill Run
+- Knock Off
 
-Tentacool
-Level: 10
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Magikarp
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gyarados @ Oran Berry
+Level: 33
+Ability: Moxie
+- Dragon Dance
+- Waterfall
+- Ice Fang
+- Earthquake
 
 === TRAINER_IVAN ===
 Name: IVAN
@@ -6707,21 +6861,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Tentacool
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pelipper @ Damp Rock
+Level: 31
+Ability: Drizzle
+- Scald
+- Hurricane
+- U-turn
+- Roost
 
-Wailmer
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Tentacool
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Wailmer
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Kingdra @ Oran Berry
+Level: 32
+Ability: Swift Swim
+- Surf
+- Dragon Pulse
+- Ice Beam
+- Focus Energy
 
 === TRAINER_NOLAN ===
 Name: NOLAN
@@ -6762,9 +6916,21 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Tentacool
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Relicanth @ Oran Berry
+Level: 33
+Ability: Rock Head
+- Head Smash
+- Waterfall
+- Earthquake
+- Yawn
+
+Huntail @ White Herb
+Level: 34
+Ability: Swift Swim
+- Shell Smash
+- Waterfall
+- Crunch
+- Ice Fang
 
 === TRAINER_CARTER ===
 Name: CARTER
@@ -6921,17 +7087,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Voltorb
-Level: 6
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Ambipom @ Oran Berry
+Level: 31
+Ability: Technician
+- Fake Out
+- Double Hit
+- U-turn
+- Knock Off
 
-Voltorb
-Level: 6
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-
-Magnemite
-Level: 14
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Talonflame @ Choice Scarf
+Level: 32
+Ability: Flame Body
+- Brave Bird
+- Flare Blitz
+- U-turn
+- Steel Wing
 
 === TRAINER_ANTHONY ===
 Name: ANTHONY
@@ -6942,13 +7112,22 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Magnemite
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Rapidash @ Oran Berry
+Level: 31
+Ability: Flash Fire
+- Flare Blitz
+- Wild Charge
+- High Horsepower
+- Megahorn
 
-Magnemite
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Yanmega @ Oran Berry
+Level: 32
+Ability: Speed Boost
+Nature: Modest
+- Protect
+- Bug Buzz
+- Air Slash
+- Ancient Power
 
 === TRAINER_BENJAMIN_1 ===
 Name: BENJAMIN
@@ -6959,9 +7138,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Magnemite
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Linoone @ Quick Claw
+Level: 31
+Ability: Gluttony
+- Extreme Speed
+- Knock Off
+- Seed Bomb
+- Rest
+
+Scizor @ Oran Berry
+Level: 32
+Ability: Technician
+- Bullet Punch
+- Bug Bite
+- Aerial Ace
+- Swords Dance
 
 === TRAINER_BENJAMIN_2 ===
 Name: BENJAMIN
@@ -7024,9 +7215,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Magnemite
-Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lanturn @ Oran Berry
+Level: 31
+Ability: Water Absorb
+- Scald
+- Discharge
+- Ice Beam
+- Thunder Wave
+
+Jolteon @ Oran Berry
+Level: 32
+Ability: Volt Absorb
+- Volt Switch
+- Shadow Ball
+- Thunder Wave
+- Double Kick
 
 === TRAINER_JASMINE ===
 Name: JASMINE
@@ -7037,17 +7240,21 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Magnemite
-Level: 14
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Ninjask @ Oran Berry
+Level: 31
+Ability: Infiltrator
+- U-turn
+- Aerial Ace
+- Dig
+- X-Scissor
 
-Magnemite
-Level: 14
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
-
-Voltorb
-Level: 6
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sawk @ Life Orb
+Level: 32
+Ability: Sheer Force
+- Brick Break
+- Rock Slide
+- Ice Punch
+- Bulk Up
 
 === TRAINER_ABIGAIL_2 ===
 Name: ABIGAIL
@@ -9106,13 +9313,21 @@ Music: Twins
 Double Battle: Yes
 AI: Check Bad Move
 
-Plusle
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Volbeat @ Oran Berry
+Level: 32
+Ability: Prankster
+- Tailwind
+- Encore
+- Bug Buzz
+- Thunder Wave
 
-Minun
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Illumise @ Oran Berry
+Level: 32
+Ability: Prankster
+- Follow Me
+- Encore
+- Bug Buzz
+- Thunder Wave
 
 === TRAINER_AMY_AND_LIV_2 ===
 Name: AMY & LIV
@@ -9696,13 +9911,18 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Lombre
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Shuckle @ Leftovers
+Level: 31
+Ability: Sturdy
+- Sticky Web
+- Toxic
+- Rock Slide
+- Encore
 
-Nuzleaf
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ditto @ Choice Scarf
+Level: 32
+Ability: Imposter
+- Transform
 
 === TRAINER_HECTOR ===
 Name: HECTOR
@@ -9894,17 +10114,45 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Slugma
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Staraptor @ Oran Berry
+Level: 34
+Ability: Intimidate
+- Brave Bird
+- Close Combat
+- U-turn
+- Quick Attack
 
-Wingull
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Kirlia @ Eviolite
+Level: 34
+Ability: Trace
+- Psychic
+- Dazzling Gleam
+- Calm Mind
+- Thunder Wave
 
-Servine
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Luxio @ Eviolite
+Level: 34
+Ability: Intimidate
+- Wild Charge
+- Crunch
+- Ice Fang
+- Volt Switch
+
+Marshtomp @ Oran Berry
+Level: 34
+Ability: Torrent
+- Muddy Water
+- Rock Slide
+- Bulldoze
+- Protect
+
+Servine @ Sitrus Berry
+Level: 35
+Ability: Overgrow
+- Leaf Blade
+- Coil
+- Leech Seed
+- Aerial Ace
 
 === TRAINER_BRENDAN_ROUTE_119_MUDKIP ===
 Name: BRENDAN
@@ -9960,17 +10208,45 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Wingull
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Staraptor @ Oran Berry
+Level: 34
+Ability: Intimidate
+- Brave Bird
+- Close Combat
+- U-turn
+- Quick Attack
 
-Lombre
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Kirlia @ Eviolite
+Level: 34
+Ability: Trace
+- Psychic
+- Dazzling Gleam
+- Calm Mind
+- Thunder Wave
 
-Pignite
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Luxio @ Eviolite
+Level: 34
+Ability: Intimidate
+- Wild Charge
+- Crunch
+- Ice Fang
+- Volt Switch
+
+Grovyle @ Oran Berry
+Level: 34
+Ability: Overgrow
+- Leaf Blade
+- Dual Chop
+- X-Scissor
+- Quick Attack
+
+Pignite @ Sitrus Berry
+Level: 35
+Ability: Blaze
+- Flame Charge
+- Drain Punch
+- Heat Crash
+- Rock Slide
 
 === TRAINER_BRENDAN_ROUTE_119_TREECKO ===
 Name: BRENDAN
@@ -10026,17 +10302,45 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Lombre
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Staraptor @ Oran Berry
+Level: 34
+Ability: Intimidate
+- Brave Bird
+- Close Combat
+- U-turn
+- Quick Attack
 
-Slugma
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Kirlia @ Eviolite
+Level: 34
+Ability: Trace
+- Psychic
+- Dazzling Gleam
+- Calm Mind
+- Thunder Wave
 
-Dewott
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Luxio @ Eviolite
+Level: 34
+Ability: Intimidate
+- Wild Charge
+- Crunch
+- Ice Fang
+- Volt Switch
+
+Combusken @ Oran Berry
+Level: 34
+Ability: Blaze
+- Blaze Kick
+- Double Kick
+- Bulk Up
+- Quick Attack
+
+Dewott @ Sitrus Berry
+Level: 35
+Ability: Torrent
+- Razor Shell
+- Aqua Jet
+- Night Slash
+- Swords Dance
 
 === TRAINER_BRENDAN_ROUTE_119_TORCHIC ===
 Name: BRENDAN
@@ -10092,17 +10396,45 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Wingull
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Staraptor @ Oran Berry
+Level: 34
+Ability: Intimidate
+- Brave Bird
+- Close Combat
+- U-turn
+- Quick Attack
 
-Slugma
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Kirlia @ Eviolite
+Level: 34
+Ability: Trace
+- Psychic
+- Dazzling Gleam
+- Calm Mind
+- Thunder Wave
 
-Servine
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Luxio @ Eviolite
+Level: 34
+Ability: Intimidate
+- Wild Charge
+- Crunch
+- Ice Fang
+- Volt Switch
+
+Marshtomp @ Oran Berry
+Level: 34
+Ability: Torrent
+- Muddy Water
+- Rock Slide
+- Bulldoze
+- Protect
+
+Servine @ Sitrus Berry
+Level: 35
+Ability: Overgrow
+- Leaf Blade
+- Coil
+- Leech Seed
+- Aerial Ace
 
 === TRAINER_MAY_ROUTE_119_MUDKIP ===
 Name: MAY
@@ -10158,17 +10490,45 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Wingull
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Staraptor @ Oran Berry
+Level: 34
+Ability: Intimidate
+- Brave Bird
+- Close Combat
+- U-turn
+- Quick Attack
 
-Lombre
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Kirlia @ Eviolite
+Level: 34
+Ability: Trace
+- Psychic
+- Dazzling Gleam
+- Calm Mind
+- Thunder Wave
 
-Pignite
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Luxio @ Eviolite
+Level: 34
+Ability: Intimidate
+- Wild Charge
+- Crunch
+- Ice Fang
+- Volt Switch
+
+Grovyle @ Oran Berry
+Level: 34
+Ability: Overgrow
+- Leaf Blade
+- Dual Chop
+- X-Scissor
+- Quick Attack
+
+Pignite @ Sitrus Berry
+Level: 35
+Ability: Blaze
+- Flame Charge
+- Drain Punch
+- Heat Crash
+- Rock Slide
 
 === TRAINER_MAY_ROUTE_119_TREECKO ===
 Name: MAY
@@ -10224,17 +10584,45 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Lombre
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Staraptor @ Oran Berry
+Level: 34
+Ability: Intimidate
+- Brave Bird
+- Close Combat
+- U-turn
+- Quick Attack
 
-Slugma
-Level: 18
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Kirlia @ Eviolite
+Level: 34
+Ability: Trace
+- Psychic
+- Dazzling Gleam
+- Calm Mind
+- Thunder Wave
 
-Dewott
-Level: 20
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Luxio @ Eviolite
+Level: 34
+Ability: Intimidate
+- Wild Charge
+- Crunch
+- Ice Fang
+- Volt Switch
+
+Combusken @ Oran Berry
+Level: 34
+Ability: Blaze
+- Blaze Kick
+- Double Kick
+- Bulk Up
+- Quick Attack
+
+Dewott @ Sitrus Berry
+Level: 35
+Ability: Torrent
+- Razor Shell
+- Aqua Jet
+- Night Slash
+- Swords Dance
 
 === TRAINER_MAY_ROUTE_119_TORCHIC ===
 Name: MAY
@@ -13682,16 +14070,24 @@ Class: Pokefan
 Pic: Pokefan M
 Gender: Male
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move
 
-Minun @ Oran Berry
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Clefable @ Oran Berry
+Level: 32
+Ability: Magic Guard
+- Follow Me
+- Moonblast
+- Thunder Wave
+- Moonlight
 
-Plusle @ Oran Berry
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pachirisu @ Oran Berry
+Level: 31
+Ability: Volt Absorb
+- Super Fang
+- Nuzzle
+- U-turn
+- Protect
 
 === TRAINER_JOSEPH ===
 Name: JOSEPH
@@ -13702,13 +14098,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Electrike
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Exploud @ Throat Spray
+Level: 32
+Ability: Scrappy
+- Boomburst
+- Fire Blast
+- Ice Beam
+- Surf
 
-Voltorb
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Toxtricity @ Oran Berry
+Level: 33
+Ability: Punk Rock
+- Overdrive
+- Sludge Bomb
+- Volt Switch
+- Boomburst
 
 === TRAINER_ALYSSA ===
 Name: ALYSSA
@@ -13719,9 +14123,22 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Magnemite
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Cinccino @ King's Rock
+Level: 32
+Ability: Skill Link
+Nature: Jolly
+- Tail Slap
+- Bullet Seed
+- Rock Blast
+- U-turn
+
+Hitmonlee @ Oran Berry
+Level: 32
+Ability: Reckless
+- High Jump Kick
+- Knock Off
+- Blaze Kick
+- Fake Out
 
 === TRAINER_MARCOS ===
 Name: MARCOS
@@ -13732,9 +14149,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Voltorb
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Loudred @ Eviolite
+Level: 32
+Ability: Soundproof
+- Hyper Voice
+- Fire Punch
+- Ice Punch
+- Rock Slide
+
+Noivern @ Oran Berry
+Level: 33
+Ability: Infiltrator
+- Air Slash
+- Dragon Pulse
+- Flamethrower
+- U-turn
 
 === TRAINER_RHETT ===
 Name: RHETT
@@ -13745,9 +14174,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Makuhita
-Level: 15
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Hitmontop @ Oran Berry
+Level: 32
+Ability: Intimidate
+- Fake Out
+- Close Combat
+- Sucker Punch
+- Rapid Spin
+
+Hitmonchan @ Oran Berry
+Level: 33
+Ability: Iron Fist
+- Drain Punch
+- Ice Punch
+- Thunder Punch
+- Mach Punch
 
 === TRAINER_TYRON ===
 Name: TYRON
@@ -13921,17 +14362,21 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mightyena @ Oran Berry
+Level: 33
+Ability: Moxie
+- Crunch
+- Sucker Punch
+- Play Rough
+- Fire Fang
 
-Aron
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Electrike
-Level: 14
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Zoroark @ Oran Berry
+Level: 34
+Ability: Illusion
+- Night Daze
+- Flamethrower
+- Focus Blast
+- Sludge Bomb
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_1 ===
 Name: GRUNT
@@ -14223,9 +14668,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Tentacool
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tentacruel @ Oran Berry
+Level: 32
+Ability: Liquid Ooze
+- Toxic Spikes
+- Scald
+- Sludge Bomb
+- Rapid Spin
+
+Jellicent @ Oran Berry
+Level: 32
+Ability: Cursed Body
+- Hex
+- Scald
+- Will-O-Wisp
+- Recover
 
 === TRAINER_ISABELLE ===
 Name: ISABELLE
@@ -14236,9 +14693,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Marill
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Floatzel @ Oran Berry
+Level: 32
+Ability: Water Veil
+- Aqua Jet
+- Waterfall
+- Ice Spinner
+- Bulk Up
+
+Masquerain @ Oran Berry
+Level: 32
+Ability: Intimidate
+- Bug Buzz
+- Air Slash
+- Sticky Web
+- Quiver Dance
 
 === TRAINER_ANDRES_1 ===
 Name: ANDRES
