@@ -41,7 +41,7 @@ FortreeCity_House1_EventScript_Zigzagoon::
 	end
 
 FortreeCity_House1_Text_YouWillTradeWontYou:
-	.string "This {STR_VAR_2} was raised by an\nancient clan in a land called HISUI.\pI want a new partner to train with.\nAny POKéMON at all!\pIt'll be as strong as the one you\ngive me. Will you trade?$"
+	.string "This {STR_VAR_2} has been bound to\nan old keystone for 500 years.\pI want a new partner to train with.\nAny POKéMON at all!\pIt'll be as strong as the one you\ngive me. Will you trade?$"
 
 FortreeCity_House1_Text_MonYouTakeCare:
 	.string "Oh, yeah, right on!\p{STR_VAR_1}, welcome!\n{STR_VAR_2}, you take care!$"

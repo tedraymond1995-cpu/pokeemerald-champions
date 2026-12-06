@@ -31,7 +31,7 @@ RustboroCity_House1_EventScript_Hiker::
 	end
 
 RustboroCity_House1_Text_IllTradeIfYouWant:
-	.string "My {STR_VAR_2} is from a faraway\nregion called GALAR.\pIt tap-dances on ice. Cute, right?\pIf you really want it, I'll trade it\nfor any POKéMON you like.\pIt'll be as strong as the one you\ngive me. Want to trade?$"
+	.string "My {STR_VAR_2} dug its way into our\nbasement from who knows where!\pIt chews on the rocks ROXANNE's\nstudents bring back. Funny, right?\pIf you really want it, I'll trade it\nfor any POKéMON you like.\pIt'll be as strong as the one you\ngive me. Want to trade?$"
 
 RustboroCity_House1_Text_PleaseBeGoodToMyPokemon:
 	.string "A {STR_VAR_1}! Eheheh…\nPlease be good to my {STR_VAR_2}.$"
