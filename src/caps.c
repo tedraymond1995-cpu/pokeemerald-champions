@@ -30,6 +30,8 @@ u32 GetCurrentLevelCap(void)
         {TRAINER_FLAGS_START + TRAINER_SHELLY_WEATHER_INSTITUTE, 50}, // Aqua Admin Shelly, Weather Institute (Pokémon Emerald Champions)
         {FLAG_BADGE06_GET, 55}, // Winona (Feather Badge)
         {TRAINER_FLAGS_START + TRAINER_GRUNT_MT_PYRE_4, 58}, // Aqua Admin Matt, Mt. Pyre summit (Pokémon Emerald Champions)
+        {TRAINER_FLAGS_START + TRAINER_MAXIE_MAGMA_HIDEOUT, 60}, // Maxie, Magma Hideout (Pokémon Emerald Champions)
+        {TRAINER_FLAGS_START + TRAINER_MATT, 62}, // Aqua Admin Matt, Aqua Hideout (Pokémon Emerald Champions)
         {FLAG_BADGE07_GET, 65}, // Tate & Liza (Mind Badge)
         {FLAG_BADGE08_GET, 75}, // Juan (Rain Badge)
         {FLAG_IS_CHAMPION, 98}, // Elite Four and Champion

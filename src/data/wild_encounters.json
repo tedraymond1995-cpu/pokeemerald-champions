@@ -5036,64 +5036,76 @@
             "encounter_rate": 20,
             "mons": [
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_POOCHYENA"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_CUTIEFLY",
+                "chance": 10
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_COMFEY",
+                "chance": 10
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_MIGHTYENA"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_FLABEBE",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_SHUPPET"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_SEWADDLE",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_MIGHTYENA"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_PETILIL",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_ODDISH"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_DEERLING",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ODDISH"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_SMOLIV",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GLOOM"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_TOEDSCOOL",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_WINGULL"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_BRAMBLIN",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_WINGULL"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_FOMANTIS",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_WINGULL"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_MORELULL",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_KECLEON"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_GOSSIFLEUR",
+                "chance": 8
               }
             ]
           },
@@ -11443,64 +11455,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_LARVESTA",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_GROWLITHE_HISUI",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_HEATMOR",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TURTONATOR",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_ROLYCOLY",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_CHARCADET",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SIZZLIPEDE",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TORKOAL",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SLUGMA",
+                "chance": 8
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_NUMEL",
+                "chance": 8
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_MAGBY",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SALANDIT",
+                "chance": 8
               }
             ]
           }
@@ -11512,64 +11536,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_LARVESTA",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_GROWLITHE_HISUI",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_HEATMOR",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TURTONATOR",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_ROLYCOLY",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_CHARCADET",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SIZZLIPEDE",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TORKOAL",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SLUGMA",
+                "chance": 8
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_NUMEL",
+                "chance": 8
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_MAGBY",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SALANDIT",
+                "chance": 8
               }
             ]
           }
@@ -11581,64 +11617,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_LARVESTA",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_GROWLITHE_HISUI",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_HEATMOR",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TURTONATOR",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_ROLYCOLY",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_CHARCADET",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SIZZLIPEDE",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TORKOAL",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SLUGMA",
+                "chance": 8
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_NUMEL",
+                "chance": 8
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_MAGBY",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SALANDIT",
+                "chance": 8
               }
             ]
           }
@@ -11650,64 +11698,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_LARVESTA",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_GROWLITHE_HISUI",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_HEATMOR",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TURTONATOR",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_ROLYCOLY",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_CHARCADET",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SIZZLIPEDE",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TORKOAL",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SLUGMA",
+                "chance": 8
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_NUMEL",
+                "chance": 8
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_MAGBY",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SALANDIT",
+                "chance": 8
               }
             ]
           }
@@ -11719,64 +11779,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_LARVESTA",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_GROWLITHE_HISUI",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_HEATMOR",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TURTONATOR",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_ROLYCOLY",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_CHARCADET",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SIZZLIPEDE",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TORKOAL",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SLUGMA",
+                "chance": 8
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_NUMEL",
+                "chance": 8
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_MAGBY",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SALANDIT",
+                "chance": 8
               }
             ]
           }
@@ -11788,64 +11860,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_LARVESTA",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_GROWLITHE_HISUI",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_HEATMOR",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TURTONATOR",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_ROLYCOLY",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_CHARCADET",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SIZZLIPEDE",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TORKOAL",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SLUGMA",
+                "chance": 8
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_NUMEL",
+                "chance": 8
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_MAGBY",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SALANDIT",
+                "chance": 8
               }
             ]
           }
@@ -11857,64 +11941,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_LARVESTA",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_GROWLITHE_HISUI",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_HEATMOR",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TURTONATOR",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_ROLYCOLY",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_CHARCADET",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SIZZLIPEDE",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TORKOAL",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SLUGMA",
+                "chance": 8
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_NUMEL",
+                "chance": 8
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_MAGBY",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SALANDIT",
+                "chance": 8
               }
             ]
           }
@@ -11926,64 +12022,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_LARVESTA",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_GROWLITHE_HISUI",
+                "chance": 10
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_HEATMOR",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_TORKOAL"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TURTONATOR",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_ROLYCOLY",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_CHARCADET",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SIZZLIPEDE",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_TORKOAL",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SLUGMA",
+                "chance": 8
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_NUMEL",
+                "chance": 8
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_MAGBY",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_SALANDIT",
+                "chance": 8
               }
             ]
           }

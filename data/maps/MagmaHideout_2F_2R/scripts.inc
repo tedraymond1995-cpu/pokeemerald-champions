@@ -2,17 +2,17 @@ MagmaHideout_2F_2R_MapScripts::
 	.byte 0
 
 MagmaHideout_2F_2R_EventScript_Grunt15::
-	trainerbattle_single TRAINER_GRUNT_MAGMA_HIDEOUT_15, MagmaHideout_2F_2R_Text_Grunt15Intro, MagmaHideout_2F_2R_Text_Grunt15Defeat
+	@ Pokémon Emerald Champions: this grunt only talks (fewer trainers)
 	msgbox MagmaHideout_2F_2R_Text_Grunt15PostBattle, MSGBOX_AUTOCLOSE
 	end
 
 MagmaHideout_2F_2R_EventScript_Grunt6::
-	trainerbattle_single TRAINER_GRUNT_MAGMA_HIDEOUT_6, MagmaHideout_2F_2R_Text_Grunt6Intro, MagmaHideout_2F_2R_Text_Grunt6Defeat
+	@ Pokémon Emerald Champions: this grunt only talks (fewer trainers)
 	msgbox MagmaHideout_2F_2R_Text_Grunt6PostBattle, MSGBOX_AUTOCLOSE
 	end
 
 MagmaHideout_2F_2R_EventScript_Grunt7::
-	trainerbattle_single TRAINER_GRUNT_MAGMA_HIDEOUT_7, MagmaHideout_2F_2R_Text_Grunt7Intro, MagmaHideout_2F_2R_Text_Grunt7Defeat
+	@ Pokémon Emerald Champions: this grunt only talks (fewer trainers)
 	msgbox MagmaHideout_2F_2R_Text_Grunt7PostBattle, MSGBOX_AUTOCLOSE
 	end
 
