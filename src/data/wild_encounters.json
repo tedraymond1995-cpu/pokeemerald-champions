@@ -4304,64 +4304,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_VOLTORB"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_MAGNEMITE",
+                "chance": 10
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_MAGNEMITE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_VOLTORB",
+                "chance": 10
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_VOLTORB"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_VOLTORB_HISUI",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_MAGNEMITE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_ROTOM",
+                "chance": 8
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_VOLTORB"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_KLINK",
+                "chance": 8
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_MAGNEMITE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_PORYGON",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_VOLTORB"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_ELEKID",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_MAGNEMITE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_TADBULB",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_VOLTORB"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_TOXEL",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_MAGNEMITE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_DEDENNE",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_ELECTRODE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_HELIOPTILE",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_MAGNETON"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_PAWMI",
+                "chance": 8
               }
             ]
           }
@@ -4373,64 +4385,76 @@
             "encounter_rate": 15,
             "mons": [
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_ZIGZAGOON"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_TROPIUS",
+                "chance": 10
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_LINOONE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_KECLEON",
+                "chance": 10
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_ZIGZAGOON"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_ODDISH",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_ODDISH"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_PARAS",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_LINOONE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_BELLSPROUT",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_ODDISH"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_HOPPIP",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_ODDISH"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_FOMANTIS",
+                "chance": 8
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_ODDISH"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_MORELULL",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_TROPIUS"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_PASSIMIAN",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_TROPIUS"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_ORANGURU",
+                "chance": 8
               },
               {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_TROPIUS"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_GRUBBIN",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_KECLEON"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_CARNIVINE",
+                "chance": 8
               }
             ]
           },
@@ -4468,64 +4492,76 @@
             "encounter_rate": 30,
             "mons": [
               {
-                "min_level": 25,
+                "min_level": 30,
                 "max_level": 30,
-                "species": "SPECIES_CARVANHA"
+                "species": "SPECIES_FEEBAS",
+                "chance": 9
               },
               {
-                "min_level": 25,
+                "min_level": 30,
                 "max_level": 30,
-                "species": "SPECIES_CARVANHA"
+                "species": "SPECIES_FEEBAS",
+                "chance": 9
               },
               {
                 "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_CARVANHA"
+                "max_level": 30,
+                "species": "SPECIES_FEEBAS",
+                "chance": 8
               },
               {
                 "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_CARVANHA"
+                "max_level": 30,
+                "species": "SPECIES_BASCULIN",
+                "chance": 9
               },
               {
                 "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_CARVANHA"
+                "max_level": 30,
+                "species": "SPECIES_BASCULIN",
+                "chance": 9
               },
               {
                 "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_CARVANHA"
+                "max_level": 30,
+                "species": "SPECIES_BASCULIN",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_CARVANHA"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_POLIWAG",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_CARVANHA"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_POLIWAG",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_CARVANHA"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_GOLDEEN",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_CARVANHA"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_GOLDEEN",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_CARVANHA"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_CORPHISH",
+                "chance": 8
               },
               {
-                "min_level": 40,
-                "max_level": 45,
-                "species": "SPECIES_CARVANHA"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_CORPHISH",
+                "chance": 8
               }
             ]
           }
@@ -8032,64 +8068,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_VOLTORB"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_MAGNEMITE",
+                "chance": 10
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_MAGNEMITE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_VOLTORB",
+                "chance": 10
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_VOLTORB"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_VOLTORB_HISUI",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_MAGNEMITE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_ROTOM",
+                "chance": 8
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_VOLTORB"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_KLINK",
+                "chance": 8
               },
               {
-                "min_level": 23,
-                "max_level": 23,
-                "species": "SPECIES_MAGNEMITE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_PORYGON",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_VOLTORB"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_ELEKID",
+                "chance": 8
               },
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_MAGNEMITE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_TADBULB",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_VOLTORB"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_TOXEL",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_MAGNEMITE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_DEDENNE",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_VOLTORB"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_HELIOPTILE",
+                "chance": 8
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_MAGNEMITE"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_PAWMI",
+                "chance": 8
               }
             ]
           }

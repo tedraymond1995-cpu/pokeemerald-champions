@@ -25,3 +25,8 @@ On 5 Dec 2026 the owner asked Claude to build the rest of the game from his idea
 | 6 Dec 2026 | Flannery split | Maxie at Mt. Chimney is a sandstorm team (Hippowdon, Excadrill, Garchomp) and Tabitha comes first; both bosses are on the mandatory path. | Emerald's story; Run & Bun has a boss there. |
 | 6 Dec 2026 | Flannery split | Flannery gives the Mega Ring with her TM. No Mega Stones placed yet. | Megas are the only gimmick; the owner wants the player to have them. |
 | 6 Dec 2026 | Flannery split | Removed Sheila and Shirley from Mt. Chimney to keep the trainer ratio; Jagged Pass is the Poison area. | The owner's ratio; Poison not used as a theme yet. |
+| 6 Dec 2026 | Winona split | New cap of 50 at Aqua Admin Shelly (Weather Institute), so the split has a midpoint boss like Run & Bun's. | Run & Bun's splits; smoother 46-55 climb. |
+| 6 Dec 2026 | Winona split | Route 119 uses Run & Bun's layout; 7 trainers removed (the copy-in-grass ones and the disguised ninjas were trick setups), two kept as optional guards of a Rare Candy and a Heart Scale; three Weather Institute grunts only talk. | The owner's trainer rules (mandatory, few tricks, optionals with a purpose). |
+| 6 Dec 2026 | Winona split | Winona at 54-56 (one over the cap for Noivern and Mega Altaria): with a Rocky Helmet Skarmory and Talonflame, average teams won 66%. Now average 20%, best team 90-92%. | Sim targets; best team a little under 95%, like Wattson. |
+| 6 Dec 2026 | Winona split | Themes: Route 119 rainforest, New Mauville machines; Ghost waits for Mt. Pyre. | Types and places not used yet. |
+| 6 Dec 2026 | Winona split | Sea routes opened by Surf (105, 108 and the rest) and Surf tables wait for a sea pass. | Keeps this round focused on the main path. |
