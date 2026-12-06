@@ -254,7 +254,7 @@ Route110_EventScript_AbigailRematch::
 	end
 
 Route110_EventScript_Isabel::
-	trainerbattle_single TRAINER_ISABEL_1, Route110_Text_IsabelIntro, Route110_Text_IsabelDefeated, Route110_EventScript_IsabelRegisterMatchCallAfterBattle
+	trainerbattle_double TRAINER_ISABEL_1, Route110_Text_IsabelIntro, Route110_Text_IsabelDefeated, Route110_Text_PokefanNotEnoughPokemon, Route110_EventScript_IsabelRegisterMatchCallAfterBattle @ Pokémon Emerald Champions: double
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route110_EventScript_IsabelRematch
 	msgbox Route110_Text_IsabelPostBattle, MSGBOX_DEFAULT
@@ -283,7 +283,7 @@ Route110_EventScript_Unused::
 	end
 
 Route110_EventScript_Kaleb::
-	trainerbattle_single TRAINER_KALEB, Route110_Text_KalebIntro, Route110_Text_KalebDefeated
+	trainerbattle_double TRAINER_KALEB, Route110_Text_KalebIntro, Route110_Text_KalebDefeated, Route110_Text_PokefanNotEnoughPokemon @ Pokémon Emerald Champions: double
 	msgbox Route110_Text_KalebPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -1009,3 +1009,6 @@ Route110_EventScript_TrickHouseClosed::
 Route110_Text_TrickHouseClosed:
 	.string "The TRICK MASTER is away on a trip.\n"
 	.string "His house stays locked until he's back.$"
+
+Route110_Text_PokefanNotEnoughPokemon:
+	.string "Our POKéMON battle in pairs!\nCome back with at least two POKéMON.$"
