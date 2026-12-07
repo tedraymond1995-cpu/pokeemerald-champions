@@ -11,8 +11,17 @@ void Playtest_DefeatAllTrainers(void)
 {
     u32 trainerId;
 
+    // Pokémon Emerald Champions: the Champions' Hall leaders stay unbeaten so the post-game can be tested.
+    static const u16 sChampionsHall[] = {
+        TRAINER_AIDAN, TRAINER_DONNY, TRAINER_HENRY, TRAINER_JONAH, TRAINER_ROGER, TRAINER_ALEXA,
+        TRAINER_CARLEE, TRAINER_HARRISON, TRAINER_CLARENCE, TRAINER_REED, TRAINER_TISHA, TRAINER_SANTIAGO,
+        TRAINER_RICHARD, TRAINER_SUSIE, TRAINER_DARCY, TRAINER_JONATHAN,
+    };
+
     for (trainerId = TRAINER_NONE + 1; trainerId < TRAINERS_COUNT; trainerId++)
         SetTrainerFlag(trainerId);
+    for (trainerId = 0; trainerId < ARRAY_COUNT(sChampionsHall); trainerId++)
+        ClearTrainerFlag(sChampionsHall[trainerId]);
 }
 
 void Playtest_SetMaxMoney(void)

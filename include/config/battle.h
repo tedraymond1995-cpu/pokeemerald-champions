@@ -462,3 +462,6 @@
 #define B_CHAMPIONS_PERFECT_TRAINERS TRUE
 
 #endif // GUARD_CONFIG_BATTLE_H
+
+// Pokémon Emerald Champions: this trainer (Cynthia, Champions' Hall) may Mega Evolve more than once in a battle.
+#define CHAMPIONS_MULTI_MEGA_TRAINER TRAINER_JONATHAN

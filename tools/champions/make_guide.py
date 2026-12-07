@@ -71,7 +71,7 @@ def mapnice(name):
 SPLITS = [('1 - Aqua Grunt', 12), ('2 - Museum', 16), ('3 - Brawly', 20), ('4 - Roxanne', 24), ('5 - Wattson', 30),
           ('6 - Norman', 38), ('7 - Fallarbor', 42), ('8 - Flannery', 46), ('9 - Winona', 55), ('10 - Mt. Pyre', 58),
           ('11 - Hideouts', 62), ('12 - Tate & Liza', 65), ('13 - Space Center & Seafloor', 72), ('14 - Juan', 75),
-          ('15 - Southern Sea', 85), ('16 - Victory Road & League', 90), ('17 - Elite Four', 98)]
+          ('15 - Southern Sea', 85), ('16 - Victory Road & League', 90), ('17 - Elite Four', 98), ("18 - Champions' Hall", 100)]
 def split_for_level(lv):
     for name, cap in SPLITS:
         if math.floor(cap * 0.6) >= lv:
