@@ -52,3 +52,7 @@ On 5 Dec 2026 the owner asked Claude to build the rest of the game from his idea
 | 7 Dec 2026 | Space Center / Seafloor | Shelly is a 4-Pokémon mini-boss before Archie. | She was too easy with 3 (sim 100%). |
 | 7 Dec 2026 | Juan split | Juan at 74-77 with Greninja and Mega Blastoise; Sky Pillar gets a sky-dragon table. | Gym 8; a dragon table before the late game. |
 | 7 Dec 2026 | Sim | Sim player teams now hold the exchange item and a reachable Mega Stone; Flannery raised one level after re-sim. | The owner: relook at the bosses with the items the player will have. |
+| 7 Dec 2026 | Southern Sea | The new section between Juan and Victory Road is the southern sea (Routes 129-134, Pacifidlog, the Sealed Chamber). Later-generation characters: Elite Four Lucian, Grimsley and Caitlin as a back-to-back gauntlet in Pacifidlog, then Drayden in the Sealed Chamber; a guard blocks Victory Road until Drayden is beaten. Caps 80 and 85. | The owner wanted new content after gym 8 with later-generation characters as bosses; these routes are Emerald's own and were off the main path. |
+| 7 Dec 2026 | Southern Sea | Mirage Island's grass is a baby-Pokémon table. | A fun rare zone. |
+| 7 Dec 2026 | League | Caps 90 at Wally (Victory Road entrance) and 98 for the Elite Four; each Elite Four member has a Mega; healing with items between rooms stays allowed. | The bag is only locked during trainer battles. |
+| 7 Dec 2026 | League | Victory Road's TM Psychic ball is now a Rare Candy. | Item budget; TMs get their own pass. |
