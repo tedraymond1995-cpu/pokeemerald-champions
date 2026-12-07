@@ -33,6 +33,8 @@ u32 GetCurrentLevelCap(void)
         {TRAINER_FLAGS_START + TRAINER_MAXIE_MAGMA_HIDEOUT, 60}, // Maxie, Magma Hideout (Pokémon Emerald Champions)
         {TRAINER_FLAGS_START + TRAINER_MATT, 62}, // Aqua Admin Matt, Aqua Hideout (Pokémon Emerald Champions)
         {FLAG_BADGE07_GET, 65}, // Tate & Liza (Mind Badge)
+        {TRAINER_FLAGS_START + TRAINER_MAXIE_MOSSDEEP, 68}, // Maxie and Tabitha with Steven, Space Center (Pokémon Emerald Champions)
+        {TRAINER_FLAGS_START + TRAINER_ARCHIE, 72}, // Archie, Seafloor Cavern (Pokémon Emerald Champions)
         {FLAG_BADGE08_GET, 75}, // Juan (Rain Badge)
         {FLAG_IS_CHAMPION, 98}, // Elite Four and Champion
     };

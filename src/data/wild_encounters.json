@@ -2496,64 +2496,76 @@
             "encounter_rate": 30,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_SHARPEDO"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_SHARPEDO"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_FINNEON",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_FINNEON",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_FINNEON",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_QWILFISH",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_QWILFISH",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_WAILMER"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_BRUXISH",
+                "chance": 8
               },
               {
-                "min_level": 40,
-                "max_level": 45,
-                "species": "SPECIES_WAILMER"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_BRUXISH",
+                "chance": 8
               }
             ]
           }
@@ -3108,29 +3120,34 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 20,
-                "max_level": 30,
-                "species": "SPECIES_CLAMPERL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_CLAMPERL",
+                "chance": 30
               },
               {
-                "min_level": 20,
-                "max_level": 30,
-                "species": "SPECIES_CHINCHOU"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 25
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_CLAMPERL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_RELICANTH",
+                "chance": 20
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_RELICANTH"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DHELMISE",
+                "chance": 15
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_RELICANTH"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_ALOMOMOLA",
+                "chance": 10
               }
             ]
           }
@@ -5969,29 +5986,34 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_SEEL",
+                "chance": 30
               },
               {
-                "min_level": 10,
-                "max_level": 30,
-                "species": "SPECIES_WINGULL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_CLAUNCHER",
+                "chance": 25
               },
               {
-                "min_level": 15,
-                "max_level": 25,
-                "species": "SPECIES_WINGULL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_WIGLETT",
+                "chance": 20
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_PELIPPER"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_VELUZA",
+                "chance": 15
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_PELIPPER"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_CRAMORANT",
+                "chance": 10
               }
             ]
           },
@@ -5999,64 +6021,76 @@
             "encounter_rate": 30,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_SHARPEDO"
-              },
-              {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_SHARPEDO"
-              },
-              {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
-              },
-              {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
-              },
-              {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
-              },
-              {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
-              },
-              {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
-              },
-              {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
-              },
-              {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
-              },
-              {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_WAILMER"
-              },
-              {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
-              },
-              {
-                "min_level": 40,
+                "min_level": 45,
                 "max_level": 45,
-                "species": "SPECIES_WAILMER"
+                "species": "SPECIES_FEEBAS",
+                "chance": 9
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_FEEBAS",
+                "chance": 9
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_FEEBAS",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_ARROKUDA",
+                "chance": 9
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_ARROKUDA",
+                "chance": 9
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_ARROKUDA",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_QWILFISH",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_QWILFISH",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_BASCULIN",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_BASCULIN",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               }
             ]
           }
@@ -6068,29 +6102,34 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_FRILLISH",
+                "chance": 30
               },
               {
-                "min_level": 10,
-                "max_level": 30,
-                "species": "SPECIES_WINGULL"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CORSOLA",
+                "chance": 25
               },
               {
-                "min_level": 15,
-                "max_level": 25,
-                "species": "SPECIES_WINGULL"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_PYUKUMUKU",
+                "chance": 20
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_PELIPPER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TATSUGIRI",
+                "chance": 15
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_PELIPPER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_LUMINEON",
+                "chance": 10
               }
             ]
           },
@@ -6098,64 +6137,76 @@
             "encounter_rate": 30,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_SHARPEDO"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_SHARPEDO"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SKRELP",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SKRELP",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SKRELP",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_QWILFISH",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_QWILFISH",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_MANTYKE",
+                "chance": 8
               },
               {
-                "min_level": 40,
-                "max_level": 45,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_MANTYKE",
+                "chance": 8
               }
             ]
           }
@@ -6167,29 +6218,34 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_FRILLISH",
+                "chance": 30
               },
               {
-                "min_level": 10,
-                "max_level": 30,
-                "species": "SPECIES_WINGULL"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CORSOLA",
+                "chance": 25
               },
               {
-                "min_level": 15,
-                "max_level": 25,
-                "species": "SPECIES_WINGULL"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_PYUKUMUKU",
+                "chance": 20
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_PELIPPER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TATSUGIRI",
+                "chance": 15
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_PELIPPER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_LUMINEON",
+                "chance": 10
               }
             ]
           },
@@ -6197,64 +6253,76 @@
             "encounter_rate": 30,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_LUVDISC"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_LUVDISC"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SKRELP",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SKRELP",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SKRELP",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_CORSOLA"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_QWILFISH",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_CORSOLA"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_QWILFISH",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_CORSOLA"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_CORSOLA"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_MANTYKE",
+                "chance": 8
               },
               {
-                "min_level": 40,
-                "max_level": 45,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_MANTYKE",
+                "chance": 8
               }
             ]
           }
@@ -7024,64 +7092,76 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_OMANYTE",
+                "chance": 10
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_KABUTO",
+                "chance": 10
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ANORITH",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_LILEEP",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TIRTOUGA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ARCHEN",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TYRUNT",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AMAURA",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CRANIDOS",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SHIELDON",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AERODACTYL",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               }
             ]
           }
@@ -7093,64 +7173,76 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_OMANYTE",
+                "chance": 10
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_KABUTO",
+                "chance": 10
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ANORITH",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_LILEEP",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TIRTOUGA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ARCHEN",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TYRUNT",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AMAURA",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CRANIDOS",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SHIELDON",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AERODACTYL",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               }
             ]
           }
@@ -7162,64 +7254,76 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_OMANYTE",
+                "chance": 10
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_KABUTO",
+                "chance": 10
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ANORITH",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_LILEEP",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TIRTOUGA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ARCHEN",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TYRUNT",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AMAURA",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CRANIDOS",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SHIELDON",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AERODACTYL",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               }
             ]
           }
@@ -7231,64 +7335,76 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_OMANYTE",
+                "chance": 10
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_KABUTO",
+                "chance": 10
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ANORITH",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_LILEEP",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TIRTOUGA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ARCHEN",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TYRUNT",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AMAURA",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CRANIDOS",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SHIELDON",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AERODACTYL",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               }
             ]
           }
@@ -7300,64 +7416,76 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_OMANYTE",
+                "chance": 10
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_KABUTO",
+                "chance": 10
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ANORITH",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_LILEEP",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TIRTOUGA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ARCHEN",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TYRUNT",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AMAURA",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CRANIDOS",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SHIELDON",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AERODACTYL",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               }
             ]
           }
@@ -7369,64 +7497,76 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_OMANYTE",
+                "chance": 10
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_KABUTO",
+                "chance": 10
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ANORITH",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_LILEEP",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TIRTOUGA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ARCHEN",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TYRUNT",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AMAURA",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CRANIDOS",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SHIELDON",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AERODACTYL",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               }
             ]
           },
@@ -7434,29 +7574,34 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_OMANYTE",
+                "chance": 30
               },
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_KABUTO",
+                "chance": 25
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TIRTOUGA",
+                "chance": 20
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 15
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ARCTOVISH",
+                "chance": 10
               }
             ]
           },
@@ -7464,64 +7609,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 9
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_FINNEON",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_FINNEON",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_FINNEON",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_BASCULIN",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_BASCULIN",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_BRUXISH",
+                "chance": 8
               },
               {
-                "min_level": 40,
-                "max_level": 45,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_BRUXISH",
+                "chance": 8
               }
             ]
           }
@@ -7533,64 +7690,76 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_OMANYTE",
+                "chance": 10
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_KABUTO",
+                "chance": 10
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ANORITH",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_LILEEP",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TIRTOUGA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ARCHEN",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TYRUNT",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AMAURA",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CRANIDOS",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SHIELDON",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AERODACTYL",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               }
             ]
           },
@@ -7598,29 +7767,34 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_OMANYTE",
+                "chance": 30
               },
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_KABUTO",
+                "chance": 25
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TIRTOUGA",
+                "chance": 20
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 15
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ARCTOVISH",
+                "chance": 10
               }
             ]
           },
@@ -7628,64 +7802,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 9
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_FINNEON",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_FINNEON",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_FINNEON",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_BASCULIN",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_BASCULIN",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_BRUXISH",
+                "chance": 8
               },
               {
-                "min_level": 40,
-                "max_level": 45,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_BRUXISH",
+                "chance": 8
               }
             ]
           }
@@ -7697,64 +7883,76 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_OMANYTE",
+                "chance": 10
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_KABUTO",
+                "chance": 10
               },
               {
-                "min_level": 32,
-                "max_level": 32,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ANORITH",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_LILEEP",
+                "chance": 8
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TIRTOUGA",
+                "chance": 8
               },
               {
-                "min_level": 29,
-                "max_level": 29,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ARCHEN",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TYRUNT",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AMAURA",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CRANIDOS",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_SHIELDON",
+                "chance": 8
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_AERODACTYL",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               }
             ]
           }
@@ -7766,29 +7964,34 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_OMANYTE",
+                "chance": 30
               },
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_KABUTO",
+                "chance": 25
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_TIRTOUGA",
+                "chance": 20
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 15
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_ARCTOVISH",
+                "chance": 10
               }
             ]
           },
@@ -7796,64 +7999,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 9
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 8
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_FINNEON",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_FINNEON",
+                "chance": 9
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_FINNEON",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_RELICANTH",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_BASCULIN",
+                "chance": 8
               },
               {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_BASCULIN",
+                "chance": 8
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_BRUXISH",
+                "chance": 8
               },
               {
-                "min_level": 40,
-                "max_level": 45,
-                "species": "SPECIES_WAILMER"
+                "min_level": 43,
+                "max_level": 43,
+                "species": "SPECIES_BRUXISH",
+                "chance": 8
               }
             ]
           }
@@ -10841,29 +11056,34 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 20,
-                "max_level": 30,
-                "species": "SPECIES_CLAMPERL"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_CLAMPERL",
+                "chance": 30
               },
               {
-                "min_level": 20,
-                "max_level": 30,
-                "species": "SPECIES_CHINCHOU"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_CHINCHOU",
+                "chance": 25
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_CLAMPERL"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_RELICANTH",
+                "chance": 20
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_RELICANTH"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_DHELMISE",
+                "chance": 15
               },
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_RELICANTH"
+                "min_level": 39,
+                "max_level": 39,
+                "species": "SPECIES_ALOMOMOLA",
+                "chance": 10
               }
             ]
           }
@@ -10956,64 +11176,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_SABLEYE"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_SWABLU",
+                "chance": 10
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_NOIBAT",
+                "chance": 10
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DREEPY",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_SABLEYE"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_BAGON",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_GOOMY",
+                "chance": 8
               },
               {
-                "min_level": 37,
-                "max_level": 37,
-                "species": "SPECIES_BANETTE"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_JANGMO_O",
+                "chance": 8
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_BANETTE"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DEINO",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DRUDDIGON",
+                "chance": 8
               },
               {
-                "min_level": 37,
-                "max_level": 37,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DRAMPA",
+                "chance": 8
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_SIGILYPH",
+                "chance": 8
               },
               {
-                "min_level": 37,
-                "max_level": 37,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_BRONZOR",
+                "chance": 8
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_GOLETT",
+                "chance": 8
               }
             ]
           }
@@ -11025,29 +11257,34 @@
             "encounter_rate": 1,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_MAGIKARP",
+                "chance": 30
               },
               {
-                "min_level": 10,
-                "max_level": 30,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_FEEBAS",
+                "chance": 25
               },
               {
-                "min_level": 15,
-                "max_level": 25,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DRATINI",
+                "chance": 20
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_POLIWAG",
+                "chance": 15
               },
               {
-                "min_level": 25,
-                "max_level": 30,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_PSYDUCK",
+                "chance": 10
               }
             ]
           },
@@ -11055,64 +11292,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 30,
-                "max_level": 35,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_GYARADOS"
-              },
-              {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_GYARADOS"
-              },
-              {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_GYARADOS"
-              },
-              {
-                "min_level": 35,
+                "min_level": 45,
                 "max_level": 45,
-                "species": "SPECIES_GYARADOS"
+                "species": "SPECIES_MAGIKARP",
+                "chance": 9
               },
               {
-                "min_level": 35,
-                "max_level": 40,
-                "species": "SPECIES_GYARADOS"
-              },
-              {
-                "min_level": 5,
+                "min_level": 45,
                 "max_level": 45,
-                "species": "SPECIES_GYARADOS"
+                "species": "SPECIES_MAGIKARP",
+                "chance": 9
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_MAGIKARP",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_FEEBAS",
+                "chance": 9
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_FEEBAS",
+                "chance": 9
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_FEEBAS",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DRATINI",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DRATINI",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_ARROKUDA",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_ARROKUDA",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_GOLDEEN",
+                "chance": 8
+              },
+              {
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_GOLDEEN",
+                "chance": 8
               }
             ]
           }
@@ -11124,64 +11373,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_SABLEYE"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_SWABLU",
+                "chance": 10
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_NOIBAT",
+                "chance": 10
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DREEPY",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_SABLEYE"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_BAGON",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_GOOMY",
+                "chance": 8
               },
               {
-                "min_level": 37,
-                "max_level": 37,
-                "species": "SPECIES_BANETTE"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_JANGMO_O",
+                "chance": 8
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_BANETTE"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DEINO",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DRUDDIGON",
+                "chance": 8
               },
               {
-                "min_level": 37,
-                "max_level": 37,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DRAMPA",
+                "chance": 8
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_SIGILYPH",
+                "chance": 8
               },
               {
-                "min_level": 37,
-                "max_level": 37,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_BRONZOR",
+                "chance": 8
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_GOLETT",
+                "chance": 8
               }
             ]
           }
@@ -11193,64 +11454,76 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_SABLEYE"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_SWABLU",
+                "chance": 10
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_NOIBAT",
+                "chance": 10
               },
               {
-                "min_level": 35,
-                "max_level": 35,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DREEPY",
+                "chance": 8
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_SABLEYE"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_BAGON",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_GOOMY",
+                "chance": 8
               },
               {
-                "min_level": 37,
-                "max_level": 37,
-                "species": "SPECIES_BANETTE"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_JANGMO_O",
+                "chance": 8
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_BANETTE"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DEINO",
+                "chance": 8
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DRUDDIGON",
+                "chance": 8
               },
               {
-                "min_level": 37,
-                "max_level": 37,
-                "species": "SPECIES_CLAYDOL"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_DRAMPA",
+                "chance": 8
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_ALTARIA"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_SIGILYPH",
+                "chance": 8
               },
               {
-                "min_level": 39,
-                "max_level": 39,
-                "species": "SPECIES_ALTARIA"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_BRONZOR",
+                "chance": 8
               },
               {
-                "min_level": 39,
-                "max_level": 39,
-                "species": "SPECIES_ALTARIA"
+                "min_level": 45,
+                "max_level": 45,
+                "species": "SPECIES_GOLETT",
+                "chance": 8
               }
             ]
           }
