@@ -40,3 +40,7 @@ On 5 Dec 2026 the owner asked Claude to build the rest of the game from his idea
 | 6 Dec 2026 | Hideouts split | Each hideout keeps 6-7 grunts plus its boss(es); the rest only talk. Each hideout's one trick is a two-trainer double in a hall. | The owner's trainer ratio and "one trick per late hideout". |
 | 6 Dec 2026 | Hideouts split | Maxie at 55-57, under the cap of 60: at 58-60 even the best team lost most fights. | Sim targets. |
 | 6 Dec 2026 | Hideouts split | Route 123 gets a berry-garden table (Fairy and Grass) at 30. | Encounter zone the owner welcomed; it's reachable since the Winona split. |
+| 6 Dec 2026 | Tate & Liza split | Tate & Liza are a Trick Room double (Indeedee-F, Hatterene, Solrock, Lunatone, Reuniclus, Mega Metagross) at 64-65; not sim-tuned, since the sim plays singles only. | Run & Bun's twins are a hard double; Psychic Trick Room fits them. |
+| 6 Dec 2026 | Tate & Liza split | Steven's Beldum appears after Tate & Liza (level 39, 3 perfect IVs) instead of after the Hall of Fame. | A fun reward the owner invited; Metagross fits the late game. |
+| 6 Dec 2026 | Tate & Liza split | Route 124 keeps 2 trainers, Route 125 two optional ones; the gym keeps 6 of 12. | The owner's trainer ratio. |
+| 6 Dec 2026 | Tate & Liza split | First Surf table (Routes 124 and 125, open sea) and Shoal Cave tide pools. | Sea routes open with Surf. |

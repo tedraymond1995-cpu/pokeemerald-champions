@@ -391,9 +391,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Gyarados
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dhelmise @ Sitrus Berry
+Level: 61
+Ability: Steelworker
+- Anchor Shot
+- Power Whip
+- Earthquake
+- Rapid Spin
+
+Barraskewda @ Choice Band
+Level: 62
+Ability: Propeller Tail
+- Liquidation
+- Close Combat
+- Psychic Fangs
+- Aqua Jet
 
 === TRAINER_GRUNT_RUSTURF_TUNNEL ===
 Name: GRUNT
@@ -3321,9 +3333,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Horsea
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Kingler @ Life Orb
+Level: 62
+Ability: Sheer Force
+- Crabhammer
+- Knock Off
+- X-Scissor
+- Swords Dance
+
+Golisopod @ Sitrus Berry
+Level: 62
+Ability: Emergency Exit
+- First Impression
+- Liquidation
+- Knock Off
+- Leech Life
 
 === TRAINER_BARRY ===
 Name: BARRY
@@ -4727,9 +4751,22 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Kirlia
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Espeon @ Oran Berry
+Level: 62
+Ability: Magic Bounce
+- Psychic
+- Dazzling Gleam
+- Shadow Ball
+- Calm Mind
+
+Alakazam @ Focus Sash
+Level: 63
+Ability: Magic Guard
+Nature: Timid
+- Psychic
+- Focus Blast
+- Shadow Ball
+- Energy Ball
 
 === TRAINER_VIRGIL ===
 Name: VIRGIL
@@ -4740,9 +4777,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Ralts
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Medicham @ Oran Berry
+Level: 62
+Ability: Pure Power
+- High Jump Kick
+- Zen Headbutt
+- Bullet Punch
+- Ice Punch
+
+Gallade @ Sitrus Berry
+Level: 63
+Ability: Sharpness
+- Psycho Cut
+- Sacred Sword
+- Leaf Blade
+- Swords Dance
 
 === TRAINER_BLAKE ===
 Name: BLAKE
@@ -4927,9 +4976,23 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Xatu
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Bronzong @ Leftovers
+Level: 62
+Ability: Levitate
+Nature: Relaxed
+- Trick Room
+- Gyro Ball
+- Psychic
+- Earthquake
+
+Slowbro @ Sitrus Berry
+Level: 63
+Ability: Regenerator
+Nature: Quiet
+- Psychic
+- Scald
+- Fire Blast
+- Slack Off
 
 === TRAINER_MAURA ===
 Name: MAURA
@@ -4940,9 +5003,21 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Kadabra
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Hypno @ Oran Berry
+Level: 62
+Ability: Insomnia
+- Hypnosis
+- Psychic
+- Focus Blast
+- Nasty Plot
+
+Musharna @ Leftovers
+Level: 63
+Ability: Synchronize
+- Psychic
+- Moonblast
+- Calm Mind
+- Moonlight
 
 === TRAINER_KAYLA ===
 Name: KAYLA
@@ -5767,41 +5842,67 @@ Class: Leader
 Pic: Leader Tate And Liza
 Gender: Male
 Music: Female
-Items: Hyper Potion / Hyper Potion / Hyper Potion / Hyper Potion
 Double Battle: Yes
 AI: Basic Trainer
 
-Claydol
-Level: 41
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Earthquake
-- Ancient Power
-- Psychic
-- Light Screen
+Indeedee-F @ Psychic Seed
+Level: 64
+Ability: Psychic Surge
+Nature: Relaxed
+- Follow Me
+- Expanding Force
+- Dazzling Gleam
+- Protect
 
-Xatu
-Level: 41
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Psychic
-- Sunny Day
-- Confuse Ray
-- Calm Mind
-
-Lunatone @ Sitrus Berry
-Level: 42
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Light Screen
-- Psychic
-- Hypnosis
-- Calm Mind
+Hatterene @ Mental Herb
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+Ability: Magic Bounce
+Nature: Quiet
+- Trick Room
+- Expanding Force
+- Dazzling Gleam
+- Mystical Fire
 
 Solrock @ Sitrus Berry
-Level: 42
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Sunny Day
-- Solar Beam
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+Ability: Levitate
+Nature: Brave
+- Rock Slide
+- Flare Blitz
+- Explosion
+- Protect
+
+Lunatone @ Sitrus Berry
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+Ability: Levitate
+Nature: Quiet
 - Psychic
-- Flamethrower
+- Moonblast
+- Ice Beam
+- Protect
+
+Reuniclus @ Life Orb
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+Ability: Magic Guard
+Nature: Quiet
+- Expanding Force
+- Focus Blast
+- Shadow Ball
+- Protect
+
+Metagross @ Metagrossite
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+Ability: Clear Body
+Nature: Brave
+- Meteor Mash
+- Zen Headbutt
+- Ice Punch
+- Protect
 
 === TRAINER_JUAN_1 ===
 Name: JUAN
@@ -9396,9 +9497,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Marill
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lanturn @ Leftovers
+Level: 61
+Ability: Volt Absorb
+- Scald
+- Thunderbolt
+- Ice Beam
+- Volt Switch
+
+Mantine @ Oran Berry
+Level: 62
+Ability: Water Absorb
+- Scald
+- Hurricane
+- Roost
+- Haze
 
 === TRAINER_TANYA ===
 Name: TANYA
@@ -12408,9 +12521,22 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 36
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Gardevoir @ Choice Specs
+Level: 62
+Ability: Trace
+- Moonblast
+- Psychic
+- Shadow Ball
+- Mystical Fire
+
+Hatterene @ Leftovers
+Level: 63
+Ability: Magic Bounce
+Nature: Quiet
+- Trick Room
+- Dazzling Gleam
+- Psychic
+- Mystical Fire
 
 === TRAINER_LEONARDO ===
 Name: LEONARDO
@@ -12547,9 +12673,23 @@ Music: Rich
 Double Battle: No
 AI: Check Bad Move
 
-Girafarig
-Level: 36
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Starmie @ Life Orb
+Level: 62
+Ability: Analytic
+Nature: Timid
+- Hydro Pump
+- Psychic
+- Thunderbolt
+- Ice Beam
+
+Exeggutor @ Sitrus Berry
+Level: 63
+Ability: Harvest
+Nature: Quiet
+- Psychic
+- Giga Drain
+- Trick Room
+- Leech Seed
 
 === TRAINER_NICHOLAS ===
 Name: NICHOLAS
@@ -14799,21 +14939,29 @@ Music: Twins
 Double Battle: Yes
 AI: Check Bad Move
 
-Swablu
-Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Sing
-- Fury Attack
-- Safeguard
-- Aerial Ace
+Pelipper @ Damp Rock
+Level: 62
+Ability: Drizzle
+- Hurricane
+- Scald
+- Tailwind
+- Protect
 
-Numel
-Level: 35
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Flamethrower
-- Take Down
-- Rest
-- Earthquake
+Kingdra @ Life Orb
+Level: 62
+Ability: Swift Swim
+- Muddy Water
+- Draco Meteor
+- Ice Beam
+- Protect
+
+Ludicolo @ Sitrus Berry
+Level: 62
+Ability: Swift Swim
+- Fake Out
+- Muddy Water
+- Giga Drain
+- Ice Beam
 
 === TRAINER_TYRA_AND_IVY ===
 Name: TYRA & IVY
