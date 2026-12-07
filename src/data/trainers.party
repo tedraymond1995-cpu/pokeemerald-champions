@@ -1934,17 +1934,26 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Cacturne
-Level: 43
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Breloom @ Focus Sash
+Level: 89
+Ability: Technician
+Nature: Jolly
+- Spore
+- Mach Punch
+- Bullet Seed
+- Rock Tomb
 
-Pelipper
-Level: 43
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Scizor @ Choice Band
+Level: 90
+Ability: Technician
+Nature: Adamant
+- Bullet Punch
+- U-turn
+- Knock Off
+- Close Combat
 
 === TRAINER_ALBERT ===
 Name: ALBERT
@@ -1952,17 +1961,25 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Magneton
-Level: 43
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Hippowdon @ Smooth Rock
+Level: 89
+Ability: Sand Stream
+- Earthquake
+- Slack Off
+- Stealth Rock
+- Whirlwind
 
-Muk
-Level: 43
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Excadrill @ Life Orb
+Level: 90
+Ability: Sand Rush
+Nature: Adamant
+- Earthquake
+- Iron Head
+- Rock Slide
+- Swords Dance
 
 === TRAINER_SAMUEL ===
 Name: SAMUEL
@@ -1970,21 +1987,22 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Swellow
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ditto @ Choice Scarf
+Level: 90
+Ability: Imposter
+- Transform
 
-Mawile
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Kadabra
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Snorlax @ Leftovers
+Level: 91
+Ability: Thick Fat
+Nature: Careful
+- Body Slam
+- Curse
+- Rest
+- Heavy Slam
 
 === TRAINER_VITO ===
 Name: VITO
@@ -1992,25 +2010,26 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Dodrio
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Dragapult @ Choice Specs
+Level: 91
+Ability: Infiltrator
+Nature: Timid
+- Shadow Ball
+- Draco Meteor
+- Fire Blast
+- U-turn
 
-Kadabra
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Electrode
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Shiftry
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Garchomp @ Rocky Helmet
+Level: 91
+Ability: Rough Skin
+Nature: Jolly
+- Earthquake
+- Dragon Claw
+- Stone Edge
+- Swords Dance
 
 === TRAINER_OWEN ===
 Name: OWEN
@@ -2018,21 +2037,26 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Kecleon
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Metagross @ Life Orb
+Level: 91
+Ability: Clear Body
+Nature: Adamant
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch
 
-Graveler
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Wailord
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Aggron @ Sitrus Berry
+Level: 92
+Ability: Rock Head
+Nature: Adamant
+- Head Smash
+- Heavy Slam
+- Earthquake
+- Rock Polish
 
 === TRAINER_WILTON_2 ===
 Name: WILTON
@@ -2128,17 +2152,24 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Graveler
-Level: 33
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Ferrothorn @ Leftovers
+Level: 80
+Ability: Iron Barbs
+- Spikes
+- Leech Seed
+- Power Whip
+- Gyro Ball
 
-Ludicolo
-Level: 33
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Corviknight @ Leftovers
+Level: 80
+Ability: Mirror Armor
+- Brave Bird
+- Iron Head
+- Bulk Up
+- Roost
 
 === TRAINER_MARY ===
 Name: MARY
@@ -2357,13 +2388,25 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Roselia
-Level: 45
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Grimmsnarl @ Light Clay
+Level: 89
+Ability: Prankster
+- Reflect
+- Light Screen
+- Spirit Break
+- Thunder Wave
+
+Hatterene @ Life Orb
+Level: 90
+Ability: Magic Bounce
+Nature: Quiet
+- Psychic
+- Dazzling Gleam
+- Mystical Fire
+- Calm Mind
 
 === TRAINER_SHANNON ===
 Name: SHANNON
@@ -2371,13 +2414,26 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Claydol
-Level: 45
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Whimsicott @ Focus Sash
+Level: 90
+Ability: Prankster
+Nature: Timid
+- Tailwind
+- Moonblast
+- Encore
+- Energy Ball
+
+Talonflame @ Life Orb
+Level: 91
+Ability: Gale Wings
+Nature: Adamant
+- Brave Bird
+- Flare Blitz
+- U-turn
+- Swords Dance
 
 === TRAINER_MICHELLE ===
 Name: MICHELLE
@@ -2385,21 +2441,25 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Torkoal
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Toxapex @ Black Sludge
+Level: 90
+Ability: Regenerator
+- Toxic Spikes
+- Scald
+- Recover
+- Haze
 
-Medicham
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Ludicolo
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Salazzle @ Focus Sash
+Level: 91
+Ability: Corrosion
+Nature: Timid
+- Toxic
+- Flamethrower
+- Sludge Wave
+- Nasty Plot
 
 === TRAINER_CAROLINE ===
 Name: CAROLINE
@@ -3834,9 +3894,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Gyarados
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Slowking @ Leftovers
+Level: 76
+Ability: Regenerator
+- Trick Room
+- Scald
+- Psychic
+- Slack Off
+
+Cursola @ Focus Sash
+Level: 77
+Ability: Perish Body
+- Shadow Ball
+- Earth Power
+- Strength Sap
+- Hex
 
 === TRAINER_RICHARD ===
 Name: RICHARD
@@ -3852,21 +3924,40 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_HERMAN ===
-Name: HERMAN
-Class: Swimmer M
-Pic: Swimmer M
+Name: LUCIAN
+Class: Elite Four
+Pic: Psychic M
 Gender: Male
-Music: Swimmer
+Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Wingull
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Bronzong @ Leftovers
+Level: 78
+Ability: Levitate
+Nature: Relaxed
+- Trick Room
+- Gyro Ball
+- Earthquake
+- Stealth Rock
 
-Tentacruel
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gallade @ Life Orb
+Level: 79
+Ability: Sharpness
+Nature: Brave
+- Psycho Cut
+- Sacred Sword
+- Leaf Blade
+- Night Slash
+
+Espeon @ Choice Specs
+Level: 79
+Ability: Magic Bounce
+Nature: Modest
+- Psychic
+- Dazzling Gleam
+- Shadow Ball
+- Trick
 
 === TRAINER_SANTIAGO ===
 Name: SANTIAGO
@@ -3894,9 +3985,22 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Sharpedo
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Hitmontop @ Sitrus Berry
+Level: 79
+Ability: Intimidate
+- Fake Out
+- Close Combat
+- Sucker Punch
+- Rapid Spin
+
+Conkeldurr @ Flame Orb
+Level: 80
+Ability: Guts
+Nature: Adamant
+- Drain Punch
+- Mach Punch
+- Knock Off
+- Ice Punch
 
 === TRAINER_FRANKLIN ===
 Name: FRANKLIN
@@ -3912,17 +4016,49 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KEVIN ===
-Name: KEVIN
-Class: Swimmer M
-Pic: Swimmer M
-Gender: Male
-Music: Swimmer
+Name: CAITLIN
+Class: Elite Four
+Pic: Lady
+Gender: Female
+Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Spheal
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gothitelle @ Choice Specs
+Level: 79
+Ability: Shadow Tag
+Nature: Modest
+- Psychic
+- Thunderbolt
+- Focus Blast
+- Trick
+
+Sigilyph @ Life Orb
+Level: 79
+Ability: Magic Guard
+Nature: Timid
+- Psychic
+- Air Slash
+- Heat Wave
+- Cosmic Power
+
+Reuniclus @ Life Orb
+Level: 80
+Ability: Magic Guard
+Nature: Modest
+- Psychic
+- Focus Blast
+- Shadow Ball
+- Calm Mind
+
+Gardevoir @ Gardevoirite
+Level: 80
+Ability: Trace
+Nature: Timid
+- Hyper Voice
+- Psychic
+- Mystical Fire
+- Calm Mind
 
 === TRAINER_JACK ===
 Name: JACK
@@ -5929,50 +6065,63 @@ Class: Elite Four
 Pic: Elite Four Sidney
 Gender: Male
 Music: Elite Four
-Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer / Force Setup First Turn
 Mugshot: Purple
 
-Mightyena
-Level: 46
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Roar
-- Double Edge
-- Sand Attack
+Tyranitar @ Chople Berry
+Level: 94
+Ability: Sand Stream
+Nature: Adamant
+- Stone Edge
 - Crunch
+- Earthquake
+- Dragon Dance
 
-Shiftry
-Level: 48
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Torment
-- Double Team
-- Swagger
-- Extrasensory
+Krookodile @ Choice Scarf
+Level: 94
+Ability: Moxie
+Nature: Jolly
+- Earthquake
+- Knock Off
+- Stone Edge
+- Close Combat
 
-Cacturne
-Level: 46
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Leech Seed
-- Feint Attack
-- Needle Arm
-- Cotton Spore
+Hydreigon @ Life Orb
+Level: 95
+Ability: Levitate
+Nature: Timid
+- Dark Pulse
+- Draco Meteor
+- Flamethrower
+- Nasty Plot
 
-Crawdaunt
-Level: 48
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Surf
+Weavile @ Focus Sash
+Level: 95
+Ability: Pressure
+Nature: Jolly
+- Triple Axel
+- Knock Off
+- Ice Shard
+- Low Kick
+
+Kingambit @ Black Glasses
+Level: 96
+Ability: Supreme Overlord
+Nature: Adamant
+- Kowtow Cleave
+- Iron Head
+- Sucker Punch
 - Swords Dance
-- Strength
-- Facade
 
-Absol @ Sitrus Berry
-Level: 49
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aerial Ace
-- Rock Slide
+Absol @ Absolite
+Level: 96
+Ability: Super Luck
+Nature: Jolly
 - Swords Dance
-- Slash
+- Knock Off
+- Sucker Punch
+- Play Rough
 
 === TRAINER_PHOEBE ===
 Name: PHOEBE
@@ -5980,50 +6129,62 @@ Class: Elite Four
 Pic: Elite Four Phoebe
 Gender: Female
 Music: Elite Four
-Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 Mugshot: Green
 
-Dusclops
-Level: 48
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Shadow Punch
-- Confuse Ray
-- Curse
-- Protect
+Dusknoir @ Leftovers
+Level: 94
+Ability: Frisk
+Nature: Relaxed
+- Trick Room
+- Shadow Sneak
+- Poltergeist
+- Will-O-Wisp
 
-Banette
-Level: 49
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Shadow Ball
-- Grudge
-- Will O Wisp
-- Feint Attack
+Mimikyu @ Life Orb
+Level: 94
+Ability: Disguise
+Nature: Jolly
+- Swords Dance
+- Play Rough
+- Shadow Claw
+- Shadow Sneak
 
-Sableye
-Level: 50
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Chandelure @ Choice Specs
+Level: 95
+Ability: Flash Fire
+Nature: Modest
 - Shadow Ball
-- Double Team
-- Night Shade
-- Feint Attack
+- Fire Blast
+- Energy Ball
+- Trick
 
-Banette
-Level: 49
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
+Aegislash @ Leftovers
+Level: 95
+Ability: Stance Change
+- King's Shield
 - Shadow Ball
-- Psychic
-- Thunderbolt
-- Facade
+- Close Combat
+- Shadow Sneak
 
-Dusclops @ Sitrus Berry
-Level: 51
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Dragapult @ Heavy-Duty Boots
+Level: 95
+Ability: Infiltrator
+Nature: Timid
+- Will-O-Wisp
+- Hex
+- Draco Meteor
+- U-turn
+
+Gengar @ Gengarite
+Level: 96
+Ability: Cursed Body
+Nature: Timid
 - Shadow Ball
-- Ice Beam
-- Rock Slide
-- Earthquake
+- Sludge Bomb
+- Focus Blast
+- Destiny Bond
 
 === TRAINER_GLACIA ===
 Name: GLACIA
@@ -6031,50 +6192,63 @@ Class: Elite Four
 Pic: Elite Four Glacia
 Gender: Female
 Music: Elite Four
-Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 Mugshot: Pink
 
-Sealeo
-Level: 50
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Encore
-- Body Slam
-- Hail
-- Ice Ball
-
-Glalie
-Level: 50
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Light Screen
-- Crunch
-- Icy Wind
-- Ice Beam
-
-Sealeo
-Level: 52
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Attract
-- Double Edge
-- Hail
+Abomasnow @ Abomasite
+Level: 96
+Ability: Soundproof
+Nature: Mild
 - Blizzard
+- Giga Drain
+- Earthquake
+- Ice Shard
 
-Glalie
-Level: 52
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Shadow Ball
-- Explosion
-- Hail
-- Ice Beam
+Ninetales-Alola @ Light Clay
+Level: 96
+Ability: Snow Cloak
+Nature: Timid
+- Aurora Veil
+- Freeze-Dry
+- Moonblast
+- Nasty Plot
 
-Walrein @ Sitrus Berry
-Level: 53
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Body Slam
-- Ice Beam
-- Sheer Cold
+Beartic @ Choice Band
+Level: 96
+Ability: Slush Rush
+Nature: Adamant
+- Icicle Crash
+- Close Combat
+- Aqua Jet
+- Superpower
+
+Baxcalibur @ Loaded Dice
+Level: 97
+Ability: Thermal Exchange
+Nature: Jolly
+- Dragon Dance
+- Icicle Spear
+- Glaive Rush
+- Earthquake
+
+Lapras @ Leftovers
+Level: 97
+Ability: Water Absorb
+Nature: Modest
+- Freeze-Dry
+- Sparkling Aria
+- Thunderbolt
+- Perish Song
+
+Cloyster @ White Herb
+Level: 97
+Ability: Skill Link
+Nature: Adamant
+- Shell Smash
+- Icicle Spear
+- Rock Blast
+- Liquidation
 
 === TRAINER_DRAKE ===
 Name: DRAKE
@@ -6082,50 +6256,63 @@ Class: Elite Four
 Pic: Elite Four Drake
 Gender: Male
 Music: Elite Four
-Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 Mugshot: Blue
 
-Shelgon
-Level: 52
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Rock Tomb
-- Dragon Claw
-- Protect
-- Double Edge
-
-Altaria
-Level: 54
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Edge
-- Dragon Breath
-- Dragon Dance
-- Aerial Ace
-
-Kingdra
-Level: 53
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Smokescreen
-- Dragon Dance
-- Surf
-- Body Slam
-
-Flygon
-Level: 53
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Flamethrower
-- Crunch
-- Dragon Breath
+Flygon @ Choice Scarf
+Level: 96
+Ability: Levitate
+Nature: Jolly
 - Earthquake
+- Outrage
+- U-turn
+- Fire Punch
 
-Salamence @ Sitrus Berry
-Level: 55
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
+Kingdra @ Scope Lens
+Level: 96
+Ability: Sniper
+Nature: Modest
+- Focus Energy
+- Hydro Pump
+- Draco Meteor
+- Ice Beam
+
+Dragonite @ Heavy-Duty Boots
+Level: 96
+Ability: Multiscale
+Nature: Adamant
+- Dragon Dance
+- Extreme Speed
+- Earthquake
+- Fire Punch
+
+Garchomp @ Life Orb
+Level: 97
+Ability: Rough Skin
+Nature: Jolly
+- Earthquake
 - Dragon Claw
-- Rock Slide
-- Crunch
+- Stone Edge
+- Swords Dance
+
+Kommo-o @ Throat Spray
+Level: 97
+Ability: Bulletproof
+Nature: Timid
+- Clanging Scales
+- Aura Sphere
+- Flamethrower
+- Clangorous Soul
+
+Salamence @ Salamencite
+Level: 97
+Ability: Intimidate
+Nature: Adamant
+- Dragon Dance
+- Double-Edge
+- Earthquake
+- Roost
 
 === TRAINER_ROXANNE_1 ===
 Name: ROXANNE
@@ -7973,58 +8160,63 @@ Class: Champion
 Pic: Champion Wallace
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 Mugshot: Yellow
 
-Wailord
-Level: 57
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rain Dance
-- Water Spout
-- Double Edge
-- Blizzard
+Pelipper @ Damp Rock
+Level: 96
+Ability: Drizzle
+Nature: Bold
+- Hurricane
+- Scald
+- U-turn
+- Roost
 
-Tentacruel
-Level: 55
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Toxic
+Ludicolo @ Life Orb
+Level: 97
+Ability: Swift Swim
+Nature: Modest
 - Hydro Pump
-- Sludge Bomb
-- Ice Beam
-
-Ludicolo
-Level: 56
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Giga Drain
-- Surf
-- Leech Seed
-- Double Team
-
-Whiscash
-Level: 56
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Surf
-- Amnesia
-- Hyper Beam
-
-Gyarados
-Level: 56
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Dragon Dance
-- Earthquake
-- Hyper Beam
-- Surf
-
-Milotic @ Sitrus Berry
-Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Recover
-- Surf
 - Ice Beam
-- Toxic
+- Focus Blast
+
+Kingdra @ Choice Specs
+Level: 97
+Ability: Swift Swim
+Nature: Modest
+- Hydro Pump
+- Draco Meteor
+- Hurricane
+- Flash Cannon
+
+Milotic @ Leftovers
+Level: 97
+Ability: Competitive
+Nature: Calm
+- Scald
+- Ice Beam
+- Recover
+- Haze
+
+Primarina @ Leftovers
+Level: 97
+Ability: Torrent
+Nature: Modest
+- Moonblast
+- Sparkling Aria
+- Psychic
+- Calm Mind
+
+Gyarados @ Gyaradosite
+Level: 98
+Ability: Intimidate
+Nature: Adamant
+- Dragon Dance
+- Waterfall
+- Crunch
+- Earthquake
 
 === TRAINER_ANDREW ===
 Name: ANDREW
@@ -8906,13 +9098,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Wingull
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Qwilfish @ Eviolite
+Level: 76
+Ability: Intimidate
+- Spikes
+- Waterfall
+- Poison Jab
+- Destiny Bond
 
-Staryu
-Level: 34
-IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
+Lanturn @ Leftovers
+Level: 77
+Ability: Volt Absorb
+- Scald
+- Thunderbolt
+- Ice Beam
+- Volt Switch
 
 === TRAINER_ISAIAH_2 ===
 Name: ISAIAH
@@ -9017,9 +9217,23 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Staryu
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gyarados @ Sitrus Berry
+Level: 76
+Ability: Intimidate
+Nature: Jolly
+- Dragon Dance
+- Waterfall
+- Earthquake
+- Crunch
+
+Dragalge @ Black Sludge
+Level: 77
+Ability: Adaptability
+Nature: Modest
+- Sludge Bomb
+- Draco Meteor
+- Hydro Pump
+- Toxic Spikes
 
 === TRAINER_KATELYN_1 ===
 Name: KATELYN
@@ -9043,13 +9257,22 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Wingull
-Level: 27
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Araquanid @ Leftovers
+Level: 76
+Ability: Water Bubble
+- Sticky Web
+- Liquidation
+- Leech Life
+- Mirror Coat
 
-Staryu
-Level: 33
-IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
+Lumineon @ Focus Sash
+Level: 77
+Ability: Storm Drain
+Nature: Timid
+- Scald
+- Ice Beam
+- U-turn
+- Tailwind
 
 === TRAINER_KATELYN_2 ===
 Name: KATELYN
@@ -9742,20 +9965,25 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Cool
-Items: Full Restore
 Double Battle: No
 
-Claydol
-Level: 43
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Skill Swap
-- Earthquake
+Blissey @ Leftovers
+Level: 91
+Ability: Natural Cure
+Nature: Bold
+- Seismic Toss
+- Soft-Boiled
+- Thunder Wave
+- Heal Bell
 
-Lanturn
-Level: 43
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Thunderbolt
-- Earthquake
+Volcarona @ Heavy-Duty Boots
+Level: 92
+Ability: Flame Body
+Nature: Timid
+- Quiver Dance
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
 
 === TRAINER_JANI ===
 Name: JANI
@@ -10531,13 +10759,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Goldeen
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tentacruel @ Black Sludge
+Level: 76
+Ability: Clear Body
+- Toxic Spikes
+- Sludge Bomb
+- Scald
+- Rapid Spin
 
-Spheal
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Jellicent @ Leftovers
+Level: 77
+Ability: Cursed Body
+- Scald
+- Shadow Ball
+- Will-O-Wisp
+- Recover
 
 === TRAINER_SUSIE ===
 Name: SUSIE
@@ -10553,17 +10789,40 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KARA ===
-Name: KARA
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Female
-Music: Swimmer
+Name: GRIMSLEY
+Class: Elite Four
+Pic: Gentleman
+Gender: Male
+Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Seaking
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Liepard @ Focus Sash
+Level: 78
+Ability: Prankster
+Nature: Timid
+- Encore
+- Thunder Wave
+- Foul Play
+- Copycat
+
+Krookodile @ Choice Scarf
+Level: 79
+Ability: Moxie
+Nature: Jolly
+- Earthquake
+- Knock Off
+- Stone Edge
+- Close Combat
+
+Kingambit @ Black Glasses
+Level: 80
+Ability: Supreme Overlord
+Nature: Adamant
+- Kowtow Cleave
+- Iron Head
+- Sucker Punch
+- Swords Dance
 
 === TRAINER_DANA ===
 Name: DANA
@@ -10574,9 +10833,23 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Azumarill
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Clefable @ Leftovers
+Level: 79
+Ability: Unaware
+Nature: Bold
+- Moonblast
+- Moonlight
+- Thunder Wave
+- Flamethrower
+
+Blissey @ Leftovers
+Level: 80
+Ability: Natural Cure
+Nature: Bold
+- Seismic Toss
+- Soft-Boiled
+- Toxic
+- Heal Bell
 
 === TRAINER_SIENNA ===
 Name: SIENNA
@@ -10617,13 +10890,23 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Horsea
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Weavile @ Focus Sash
+Level: 80
+Ability: Pressure
+Nature: Jolly
+- Triple Axel
+- Knock Off
+- Ice Shard
+- Low Kick
 
-Seadra
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Hydreigon @ Choice Scarf
+Level: 81
+Ability: Levitate
+Nature: Timid
+- Draco Meteor
+- Dark Pulse
+- Flamethrower
+- U-turn
 
 === TRAINER_KAYLEE ===
 Name: KAYLEE
@@ -11593,13 +11876,22 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 33
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Togekiss @ Leftovers
+Level: 80
+Ability: Serene Grace
+- Air Slash
+- Dazzling Gleam
+- Thunder Wave
+- Roost
 
-Hariyama
-Level: 33
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Volcarona @ Heavy-Duty Boots
+Level: 81
+Ability: Flame Body
+Nature: Timid
+- Quiver Dance
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
 
 === TRAINER_HUDSON ===
 Name: HUDSON
@@ -11610,9 +11902,22 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Wailmer
-Level: 34
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Aegislash @ Leftovers
+Level: 80
+Ability: Stance Change
+- King's Shield
+- Shadow Ball
+- Iron Head
+- Shadow Sneak
+
+Tyranitar @ Chople Berry
+Level: 81
+Ability: Sand Stream
+Nature: Adamant
+- Stone Edge
+- Crunch
+- Earthquake
+- Dragon Dance
 
 === TRAINER_CONOR ===
 Name: CONOR
@@ -11779,49 +12084,62 @@ Class: Rival
 Pic: Wally
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Altaria
-Level: 44
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Aerial Ace
-- Safeguard
-- Dragon Breath
+Altaria @ Leftovers
+Level: 88
+Ability: Natural Cure
+Nature: Jolly
 - Dragon Dance
+- Earthquake
+- Brave Bird
+- Roost
 
-Delcatty
-Level: 43
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Sing
-- Assist
-- Charm
-- Feint Attack
+Roserade @ Focus Sash
+Level: 89
+Ability: Technician
+Nature: Timid
+- Spikes
+- Sludge Bomb
+- Leaf Storm
+- Toxic Spikes
 
-Roselia
-Level: 44
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Magical Leaf
-- Leech Seed
-- Giga Drain
-- Toxic
-
-Magneton
-Level: 41
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Supersonic
+Magnezone @ Assault Vest
+Level: 89
+Ability: Analytic
+Nature: Modest
 - Thunderbolt
-- Tri Attack
-- Screech
+- Flash Cannon
+- Volt Switch
+- Body Press
 
-Gardevoir
-Level: 45
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Team
-- Calm Mind
-- Psychic
-- Future Sight
+Togekiss @ Leftovers
+Level: 90
+Ability: Serene Grace
+Nature: Bold
+- Air Slash
+- Dazzling Gleam
+- Nasty Plot
+- Roost
+
+Goodra @ Assault Vest
+Level: 90
+Ability: Sap Sipper
+Nature: Modest
+- Draco Meteor
+- Fire Blast
+- Thunderbolt
+- Sludge Bomb
+
+Gallade @ Galladite
+Level: 91
+Ability: Sharpness
+Nature: Jolly
+- Swords Dance
+- Sacred Sword
+- Psycho Cut
+- Leaf Blade
 
 === TRAINER_BRENDAN_ROUTE_103_MUDKIP ===
 Name: BRENDAN
@@ -13952,21 +14270,67 @@ Ability: Torrent
 - Protect
 
 === TRAINER_PAXTON ===
-Name: PAXTON
-Class: Expert
-Pic: Expert M
+Name: DRAYDEN
+Class: Leader
+Pic: Dragon Tamer
 Gender: Male
 Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Swellow
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Druddigon @ Rocky Helmet
+Level: 82
+Ability: Rough Skin
+Nature: Impish
+- Dragon Tail
+- Glare
+- Gunk Shot
+- Sucker Punch
 
-Breloom
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Flygon @ Choice Scarf
+Level: 83
+Ability: Levitate
+Nature: Jolly
+- Earthquake
+- Outrage
+- U-turn
+- Fire Punch
+
+Kommo-o @ Throat Spray
+Level: 83
+Ability: Bulletproof
+Nature: Timid
+- Clanging Scales
+- Aura Sphere
+- Flamethrower
+- Clangorous Soul
+
+Hydreigon @ Choice Specs
+Level: 84
+Ability: Levitate
+Nature: Modest
+- Draco Meteor
+- Dark Pulse
+- Flamethrower
+- Flash Cannon
+
+Haxorus @ Life Orb
+Level: 84
+Ability: Mold Breaker
+Nature: Jolly
+- Dragon Dance
+- Outrage
+- Earthquake
+- Poison Jab
+
+Ampharos @ Ampharosite
+Level: 85
+Ability: Static
+Nature: Modest
+- Dragon Pulse
+- Thunderbolt
+- Focus Blast
+- Agility
 
 === TRAINER_ISABELLA ===
 Name: ISABELLA
@@ -16438,13 +16802,30 @@ Music: Swimmer
 Double Battle: Yes
 AI: Check Bad Move
 
-Azumarill
-Level: 35
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pelipper @ Damp Rock
+Level: 77
+Ability: Drizzle
+- Hurricane
+- Scald
+- Tailwind
+- Protect
 
-Wingull
-Level: 33
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Floatzel @ Life Orb
+Level: 77
+Ability: Swift Swim
+Nature: Jolly
+- Wave Crash
+- Ice Spinner
+- Aqua Jet
+- Protect
+
+Ludicolo @ Sitrus Berry
+Level: 77
+Ability: Swift Swim
+- Fake Out
+- Hydro Pump
+- Giga Drain
+- Ice Beam
 
 === TRAINER_LILA_AND_ROY_1 ===
 Name: LILA & ROY

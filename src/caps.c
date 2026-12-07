@@ -36,6 +36,9 @@ u32 GetCurrentLevelCap(void)
         {TRAINER_FLAGS_START + TRAINER_MAXIE_MOSSDEEP, 68}, // Maxie and Tabitha with Steven, Space Center (Pokémon Emerald Champions)
         {TRAINER_FLAGS_START + TRAINER_ARCHIE, 72}, // Archie, Seafloor Cavern (Pokémon Emerald Champions)
         {FLAG_BADGE08_GET, 75}, // Juan (Rain Badge)
+        {TRAINER_FLAGS_START + TRAINER_KEVIN, 80}, // Lucian, Grimsley and Caitlin back to back, Pacifidlog (Pokémon Emerald Champions)
+        {TRAINER_FLAGS_START + TRAINER_PAXTON, 85}, // Drayden, Sealed Chamber (Pokémon Emerald Champions)
+        {TRAINER_FLAGS_START + TRAINER_WALLY_VR_1, 90}, // Wally, Victory Road (Pokémon Emerald Champions)
         {FLAG_IS_CHAMPION, 98}, // Elite Four and Champion
     };
 
