@@ -2,7 +2,8 @@
 #define GUARD_CONSTANTS_TMS_HMS_H
 
 // Pokémon Emerald Champions: the four weather TMs (07 Hail, 11 Sunny Day,
-// 18 Rain Dance, 37 Sandstorm) teach setup moves instead.
+// 18 Rain Dance, 37 Sandstorm) teach setup moves instead, and ten weak TMs
+// teach useful moves (7 Dec 2026; see docs/design/decisions.md).
 #define FOREACH_TM(F) \
     F(FOCUS_PUNCH) \
     F(DRAGON_CLAW) \
@@ -23,8 +24,8 @@
     F(PROTECT) \
     F(DRAGON_DANCE) \
     F(GIGA_DRAIN) \
-    F(SAFEGUARD) \
-    F(FRUSTRATION) \
+    F(TAILWIND) \
+    F(KNOCK_OFF) \
     F(SOLAR_BEAM) \
     F(IRON_TAIL) \
     F(THUNDERBOLT) \
@@ -35,24 +36,24 @@
     F(PSYCHIC) \
     F(SHADOW_BALL) \
     F(BRICK_BREAK) \
-    F(DOUBLE_TEAM) \
+    F(U_TURN) \
     F(REFLECT) \
-    F(SHOCK_WAVE) \
+    F(VOLT_SWITCH) \
     F(FLAMETHROWER) \
     F(SLUDGE_BOMB) \
     F(AGILITY) \
     F(FIRE_BLAST) \
     F(ROCK_TOMB) \
     F(AERIAL_ACE) \
-    F(TORMENT) \
+    F(WILL_O_WISP) \
     F(FACADE) \
-    F(SECRET_POWER) \
+    F(ROCK_SLIDE) \
     F(REST) \
-    F(ATTRACT) \
-    F(THIEF) \
+    F(THUNDER_WAVE) \
+    F(SCALD) \
     F(STEEL_WING) \
-    F(SKILL_SWAP) \
-    F(SNATCH) \
+    F(TRICK_ROOM) \
+    F(STEALTH_ROCK) \
     F(OVERHEAT)
 
 #define FOREACH_HM(F) \
