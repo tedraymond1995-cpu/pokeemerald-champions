@@ -6557,23 +6557,24 @@ Double Battle: No
 AI: Basic Trainer
 
 Toxapex @ Black Sludge
-Level: 73
+Level: 74
 Ability: Regenerator
 - Toxic Spikes
 - Scald
 - Recover
 - Haze
 
-Gastrodon @ Leftovers
-Level: 74
-Ability: Storm Drain
-- Earth Power
-- Scald
-- Recover
+Greninja @ Life Orb
+Level: 75
+Ability: Protean
+Nature: Timid
+- Hydro Pump
+- Dark Pulse
 - Ice Beam
+- Grass Knot
 
 Milotic @ Flame Orb
-Level: 74
+Level: 75
 Ability: Marvel Scale
 Nature: Bold
 - Scald
@@ -6582,7 +6583,7 @@ Nature: Bold
 - Haze
 
 Kingdra @ Choice Specs
-Level: 74
+Level: 75
 Ability: Sniper
 Nature: Modest
 - Hydro Pump
@@ -6591,7 +6592,7 @@ Nature: Modest
 - Flash Cannon
 
 Primarina @ Throat Spray
-Level: 75
+Level: 76
 Ability: Liquid Voice
 Nature: Modest
 - Hyper Voice
@@ -6600,7 +6601,7 @@ Nature: Modest
 - Ice Beam
 
 Blastoise @ Blastoisinite
-Level: 76
+Level: 77
 Ability: Torrent
 Nature: Modest
 - Shell Smash

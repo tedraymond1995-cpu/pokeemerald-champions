@@ -50,5 +50,5 @@ On 5 Dec 2026 the owner asked Claude to build the rest of the game from his idea
 | 7 Dec 2026 | Space Center / Seafloor | Space Center keeps Emerald's three back-to-back grunts on 2F; the Maxie and Tabitha multi battle with Steven is the split's first boss (cap 68), Archie the second (cap 72). | Run & Bun's split; the gauntlet is the kind of fight the owner likes. |
 | 7 Dec 2026 | Space Center / Seafloor | Seafloor Cavern holds fossils (land and Surf). | A fun encounter zone: the ancient seabed. |
 | 7 Dec 2026 | Space Center / Seafloor | Shelly is a 4-Pokémon mini-boss before Archie. | She was too easy with 3 (sim 100%). |
-| 7 Dec 2026 | Juan split | Juan at 73-76 with Mega Blastoise; Sky Pillar gets a sky-dragon table. | Gym 8; a dragon table before the late game. |
+| 7 Dec 2026 | Juan split | Juan at 74-77 with Greninja and Mega Blastoise; Sky Pillar gets a sky-dragon table. | Gym 8; a dragon table before the late game. |
 | 7 Dec 2026 | Sim | Sim player teams now hold the exchange item and a reachable Mega Stone; Flannery raised one level after re-sim. | The owner: relook at the bosses with the items the player will have. |
