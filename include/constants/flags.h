@@ -717,13 +717,13 @@
 #define FLAG_ITEM_PACIFIDLOG_HEART_SCALE  0x294 // Pokémon Emerald Champions
 #define FLAG_ITEM_SEALED_CHAMBER_HEART_SCALE  0x295 // Pokémon Emerald Champions
 #define FLAG_CHAMPIONS_GATE_REWARD  0x296 // Pokémon Emerald Champions: the Champions' Gate legendary was chosen
-#define FLAG_UNUSED_0x297  0x297 // Unused Flag
-#define FLAG_UNUSED_0x298  0x298 // Unused Flag
-#define FLAG_UNUSED_0x299  0x299 // Unused Flag
-#define FLAG_UNUSED_0x29A  0x29A // Unused Flag
-#define FLAG_UNUSED_0x29B  0x29B // Unused Flag
-#define FLAG_UNUSED_0x29C  0x29C // Unused Flag
-#define FLAG_UNUSED_0x29D  0x29D // Unused Flag
+#define FLAG_HIDE_CHAMPIONS_GUIDES  0x297 // Pokémon Emerald Champions: hides the Champions' Hall guides until the Hall of Fame
+#define FLAG_CHAMPIONS_REWARD_KANTO  0x298 // Pokémon Emerald Champions: the Kanto Hall legendary was chosen
+#define FLAG_CHAMPIONS_REWARD_JOHTO  0x299 // Pokémon Emerald Champions: the Johto Hall legendary was chosen
+#define FLAG_CHAMPIONS_REWARD_SINNOH  0x29A // Pokémon Emerald Champions: the Sinnoh Hall legendary was chosen
+#define FLAG_CHAMPIONS_REWARD_UNOVA_KALOS  0x29B // Pokémon Emerald Champions: the Unova Kalos Hall legendary was chosen
+#define FLAG_CHAMPIONS_REWARD_GALAR_PALDEA  0x29C // Pokémon Emerald Champions: the Galar Paldea Hall legendary was chosen
+#define FLAG_CHAMPIONS_PEAK_OPEN  0x29D // Pokémon Emerald Champions: all 15 Champions' Hall leaders beaten: Cynthia's room opens
 #define FLAG_UNUSED_0x29E  0x29E // Unused Flag
 #define FLAG_UNUSED_0x29F  0x29F // Unused Flag
 #define FLAG_UNUSED_0x2A0  0x2A0 // Unused Flag

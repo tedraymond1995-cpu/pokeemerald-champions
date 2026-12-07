@@ -3072,9 +3072,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
 
 ### Trainers
 
-**Leader Erika**, Kanto Hall (Boss)
+**Leader Erika**, Scent Garden (guide in the Verdanturf Town Pokémon Center) (Boss)
 
-> IDEA: Erika's garden puts you to sleep and drains you. Sun boosts her Chlorophyll sweepers. TRAP: Amoonguss's Spore and Regenerator; Kartana's Focus Sash and Beast Boost; Hisuian Lilligant's Victory Dance in the sun; Mega Venusaur's Thick Fat shrugs off Fire and Ice.
+> IDEA: Erika's garden puts you to sleep and drains you. Sun boosts her Chlorophyll sweepers. TRAP: Amoonguss's Spore and Regenerator; Kartana's Focus Sash and Beast Boost; Hisuian Lilligant's Victory Dance in the sun; Mega Venusaur's Thick Fat shrugs off Fire and Ice. Beat all three Kanto leaders, in any order, for a choice of Articuno, Zapdos, Moltres (level 90).
 
   - **Amoonguss** @ Rocky Helmet, Lv 98, Regenerator, Bold: Spore, Giga Drain, Sludge Bomb, Clear Smog
   - **Vileplume** @ Heat Rock, Lv 98, Chlorophyll, Modest: Sunny Day, Sleep Powder, Giga Drain, Sludge Bomb
@@ -3083,9 +3083,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Lilligant-Hisui** @ Life Orb, Lv 99, Chlorophyll, Jolly: Victory Dance, Close Combat, Leaf Blade, Ice Spinner
   - **Venusaur** @ Venusaurite, Lv 100, Chlorophyll, Modest: Giga Drain, Sludge Bomb, Earth Power, Synthesis
 
-**Leader Sabrina**, Kanto Hall (Boss)
+**Leader Sabrina**, Mind Dojo (guide in the Mossdeep City Pokémon Center) (Boss)
 
-> IDEA: mind games. Mr. Mime puts up both screens, then Psychic sweepers set up behind them. TRAP: Espeon's Magic Bounce sends your status moves back; Mega Alakazam's Trace copies your ability.
+> IDEA: mind games. Mr. Mime puts up both screens, then Psychic sweepers set up behind them. TRAP: Espeon's Magic Bounce sends your status moves back; Mega Alakazam's Trace copies your ability. Beat all three Kanto leaders, in any order, for a choice of Articuno, Zapdos, Moltres (level 90).
 
   - **Mr. Mime** @ Light Clay, Lv 98, Filter, Timid: Reflect, Light Screen, Psychic, Encore
   - **Espeon** @ Life Orb, Lv 98, Magic Bounce, Timid: Psychic, Dazzling Gleam, Shadow Ball, Calm Mind
@@ -3094,9 +3094,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Gardevoir** @ Choice Scarf, Lv 99, Trace, Timid: Moonblast, Psychic, Mystical Fire, Trick
   - **Alakazam** @ Alakazite, Lv 100, Magic Guard, Timid: Psychic, Focus Blast, Shadow Ball, Nasty Plot
 
-**Leader Giovanni**, Kanto Hall (Boss)
+**Leader Giovanni**, Rocket Vault (guide in the Battle Frontier Pokémon Center) (Boss)
 
-> IDEA: Ground-type bruisers with Team Rocket's dirty tricks. TRAP: Persian's Fake Out and Hypnosis; Rhyperior's Weakness Policy; Mega Kangaskhan's Parental Bond hits twice. Clearing the Kanto Hall gives a choice of Articuno, Zapdos, Moltres (level 90).
+> IDEA: Ground-type bruisers with Team Rocket's dirty tricks. TRAP: Persian's Fake Out and Hypnosis; Rhyperior's Weakness Policy; Mega Kangaskhan's Parental Bond hits twice. Beat all three Kanto leaders, in any order, for a choice of Articuno, Zapdos, Moltres (level 90).
 
   - **Persian** @ Focus Sash, Lv 98, Technician, Jolly: Fake Out, Knock Off, U-turn, Hypnosis
   - **Nidoqueen** @ Leftovers, Lv 99, Sheer Force, Modest: Earth Power, Sludge Wave, Ice Beam, Stealth Rock
@@ -3105,9 +3105,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Nidoking** @ Life Orb, Lv 100, Sheer Force, Modest: Earth Power, Sludge Wave, Ice Beam, Flamethrower
   - **Kangaskhan** @ Kangaskhanite, Lv 100, Scrappy, Jolly: Fake Out, Double-Edge, Earthquake, Sucker Punch
 
-**Leader Whitney**, Johto Hall (Boss)
+**Leader Whitney**, Moomoo Ranch (guide in the Oldale Town Pokémon Center) (Boss)
 
-> IDEA: Whitney's infamous Miltank. Defense Curl doubles Rollout, which grows every turn, and Milk Drink heals it. TRAP: break the Rollout chain with Protect or a switch; Ursaluna's Guts; Farigiraf's Armor Tail blocks priority.
+> IDEA: Whitney's infamous Miltank. Defense Curl doubles Rollout, which grows every turn, and Milk Drink heals it. TRAP: break the Rollout chain with Protect or a switch; Ursaluna's Guts; Farigiraf's Armor Tail blocks priority. Beat all three Johto leaders, in any order, for a choice of Raikou, Entei, Suicune (level 90).
 
   - **Clefable** @ Leftovers, Lv 96, Unaware, Bold: Moonblast, Calm Mind, Moonlight, Flamethrower
   - **Togekiss** @ Leftovers, Lv 96, Serene Grace, Timid: Air Slash, Dazzling Gleam, Thunder Wave, Roost
@@ -3116,9 +3116,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Lopunny** @ Lopunnite, Lv 97, Limber, Jolly: Fake Out, High Jump Kick, Return, Ice Punch
   - **Miltank** @ Leftovers, Lv 98, Thick Fat, Impish: Defense Curl, Rollout, Milk Drink, Body Slam
 
-**Leader Clair**, Johto Hall (Boss)
+**Leader Clair**, Dragon'S Den (guide in the Fallarbor Town Pokémon Center) (Boss)
 
-> IDEA: dragons that Dragon Dance and outspeed. TRAP: Dragonite's Multiscale; Mega Gyarados's Mold Breaker; Kingdra's Dragon Dance with Life Orb.
+> IDEA: dragons that Dragon Dance and outspeed. TRAP: Dragonite's Multiscale; Mega Gyarados's Mold Breaker; Kingdra's Dragon Dance with Life Orb. Beat all three Johto leaders, in any order, for a choice of Raikou, Entei, Suicune (level 90).
 
   - **Noivern** @ Choice Specs, Lv 96, Infiltrator, Timid: Draco Meteor, Hurricane, Flamethrower, U-turn
   - **Goodra** @ Assault Vest, Lv 96, Sap Sipper, Modest: Draco Meteor, Fire Blast, Thunderbolt, Sludge Bomb
@@ -3127,9 +3127,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Gyarados** @ Gyaradosite, Lv 97, Moxie, Jolly: Dragon Dance, Waterfall, Crunch, Earthquake
   - **Kingdra** @ Life Orb, Lv 98, Sniper, Adamant: Dragon Dance, Waterfall, Outrage, Iron Head
 
-**Leader Morty**, Johto Hall (Boss)
+**Leader Morty**, Phantom Tower (guide in the Lavaridge Town Pokémon Center) (Boss)
 
-> IDEA: ghosts that trap and haunt. TRAP: Mega Gengar's Shadow Tag with Perish Song: you can't switch, and in three turns it's over; Spiritomb's Will-O-Wisp; Gholdengo's Good as Gold blocks your status moves. Clearing the Johto Hall gives a choice of Raikou, Entei, Suicune (level 90).
+> IDEA: ghosts that trap and haunt. TRAP: Mega Gengar's Shadow Tag with Perish Song: you can't switch, and in three turns it's over; Spiritomb's Will-O-Wisp; Gholdengo's Good as Gold blocks your status moves. Beat all three Johto leaders, in any order, for a choice of Raikou, Entei, Suicune (level 90).
 
   - **Spiritomb** @ Leftovers, Lv 96, Infiltrator, Careful: Foul Play, Will-O-Wisp, Pain Split, Sucker Punch
   - **Drifblim** @ Sitrus Berry, Lv 96, Unburden, Timid: Will-O-Wisp, Shadow Ball, Calm Mind, Strength Sap
@@ -3138,9 +3138,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Gholdengo** @ Leftovers, Lv 97, Good as Gold, Modest: Make It Rain, Shadow Ball, Nasty Plot, Recover
   - **Gengar** @ Gengarite, Lv 98, Cursed Body, Timid: Perish Song, Protect, Shadow Ball, Sludge Bomb
 
-**Leader Volkner**, Sinnoh Hall (Boss)
+**Leader Volkner**, Volt Lighthouse (guide in the Mauville City Pokémon Center) (Boss)
 
-> IDEA: fast Electric pressure that never stops attacking. TRAP: Electivire's Motor Drive eats your Electric moves; Mega Manectric's Intimidate; Rotom-Wash's Volt Switch keeps the pressure on.
+> IDEA: fast Electric pressure that never stops attacking. TRAP: Electivire's Motor Drive eats your Electric moves; Mega Manectric's Intimidate; Rotom-Wash's Volt Switch keeps the pressure on. Beat all three Sinnoh leaders, in any order, for a choice of Heatran, Cresselia, Azelf (level 90).
 
   - **Rotom-Wash** @ Leftovers, Lv 96, Levitate, Bold: Volt Switch, Hydro Pump, Will-O-Wisp, Pain Split
   - **Raichu** @ Life Orb, Lv 97, Lightning Rod, Timid: Thunderbolt, Nasty Plot, Focus Blast, Grass Knot
@@ -3149,9 +3149,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Manectric** @ Manectite, Lv 98, Lightning Rod, Timid: Thunderbolt, Flamethrower, Volt Switch, Overheat
   - **Electivire** @ Life Orb, Lv 98, Motor Drive, Adamant: Wild Charge, Ice Punch, Earthquake, Cross Chop
 
-**Leader Fantina**, Sinnoh Hall (Boss)
+**Leader Fantina**, Opera Hall (guide in the Lilycove City Pokémon Center) (Boss)
 
-> IDEA: flashy ghosts that burn and set up. TRAP: Mega Banette's Prankster Will-O-Wisp goes first; Polteageist's Shell Smash with a White Herb; Aegislash's King's Shield drops your Attack.
+> IDEA: flashy ghosts that burn and set up. TRAP: Mega Banette's Prankster Will-O-Wisp goes first; Polteageist's Shell Smash with a White Herb; Aegislash's King's Shield drops your Attack. Beat all three Sinnoh leaders, in any order, for a choice of Heatran, Cresselia, Azelf (level 90).
 
   - **Sableye** @ Leftovers, Lv 96, Prankster, Bold: Will-O-Wisp, Recover, Foul Play, Knock Off
   - **Polteageist** @ White Herb, Lv 97, Weak Armor, Modest: Shell Smash, Shadow Ball, Giga Drain, Strength Sap
@@ -3160,9 +3160,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Banette** @ Banettite, Lv 98, Cursed Body, Adamant: Will-O-Wisp, Poltergeist, Shadow Sneak, Knock Off
   - **Mismagius** @ Life Orb, Lv 98, Levitate, Timid: Nasty Plot, Shadow Ball, Mystical Fire, Thunderbolt
 
-**Leader Gardenia**, Sinnoh Hall (Boss)
+**Leader Gardenia**, Chateau Woods (guide in the Petalburg City Pokémon Center) (Boss)
 
-> IDEA: a garden in Grassy Terrain. Rillaboom's Grassy Surge powers Grassy Glide, which goes first in the terrain. TRAP: Grassy Glide priority; Torterra's Shell Smash; Ferrothorn's Iron Barbs and Spikes. Clearing the Sinnoh Hall gives a choice of Heatran, Cresselia, Azelf (level 90).
+> IDEA: a garden in Grassy Terrain. Rillaboom's Grassy Surge powers Grassy Glide, which goes first in the terrain. TRAP: Grassy Glide priority; Torterra's Shell Smash; Ferrothorn's Iron Barbs and Spikes. Beat all three Sinnoh leaders, in any order, for a choice of Heatran, Cresselia, Azelf (level 90).
 
   - **Ferrothorn** @ Leftovers, Lv 97, Iron Barbs, Relaxed: Spikes, Leech Seed, Power Whip, Gyro Ball
   - **Rillaboom** @ Choice Band, Lv 97, Grassy Surge, Adamant: Grassy Glide, Wood Hammer, Knock Off, U-turn
@@ -3171,9 +3171,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Sceptile** @ Sceptilite, Lv 98, Overgrow, Timid: Leaf Storm, Dragon Pulse, Focus Blast, Earthquake
   - **Roserade** @ Life Orb, Lv 98, Technician, Timid: Leaf Storm, Sludge Bomb, Shadow Ball, Toxic Spikes
 
-**Leader Elesa**, Unova Kalos Hall (Boss)
+**Leader Elesa**, Runway (guide in the Slateport City Pokémon Center) (Boss)
 
-> IDEA: speed control and Volt Switch chains. Galvantula lays Sticky Web, Emolga paralyzes, and everything pivots. TRAP: Sticky Web slows your whole team; Zebstrika's Sap Sipper; Eelektross's Levitate dodges Ground.
+> IDEA: speed control and Volt Switch chains. Galvantula lays Sticky Web, Emolga paralyzes, and everything pivots. TRAP: Sticky Web slows your whole team; Zebstrika's Sap Sipper; Eelektross's Levitate dodges Ground. Beat all three Unova and Kalos leaders, in any order, for a choice of Tornadus, Thundurus, Landorus (level 90).
 
   - **Galvantula** @ Focus Sash, Lv 97, Compound Eyes, Timid: Sticky Web, Thunder, Bug Buzz, Energy Ball
   - **Emolga** @ Sitrus Berry, Lv 97, Motor Drive, Timid: Thunder Wave, Volt Switch, Encore, Air Slash
@@ -3182,9 +3182,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Zebstrika** @ Life Orb, Lv 98, Sap Sipper, Jolly: Wild Charge, Flare Blitz, High Horsepower, Volt Switch
   - **Ampharos** @ Ampharosite, Lv 98, Static, Modest: Thunderbolt, Dragon Pulse, Focus Blast, Volt Switch
 
-**Leader Roxie**, Unova Kalos Hall (Boss)
+**Leader Roxie**, Club Roxie (guide in the Dewford Town Pokémon Center) (Boss)
 
-> IDEA: poison punk rock. Glimmora's Toxic Debris spreads Toxic Spikes, then Toxtricity's Punk Rock blasts sound moves. TRAP: Salazzle's Corrosion poisons Steel and Poison types; Scolipede's Speed Boost; Mega Beedrill's Adaptability.
+> IDEA: poison punk rock. Glimmora's Toxic Debris spreads Toxic Spikes, then Toxtricity's Punk Rock blasts sound moves. TRAP: Salazzle's Corrosion poisons Steel and Poison types; Scolipede's Speed Boost; Mega Beedrill's Adaptability. Beat all three Unova and Kalos leaders, in any order, for a choice of Tornadus, Thundurus, Landorus (level 90).
 
   - **Glimmora** @ Focus Sash, Lv 97, Toxic Debris, Timid: Mortal Spin, Power Gem, Sludge Wave, Earth Power
   - **Salazzle** @ Life Orb, Lv 97, Corrosion, Timid: Toxic, Flamethrower, Sludge Wave, Nasty Plot
@@ -3193,9 +3193,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Beedrill** @ Beedrillite, Lv 98, Swarm, Jolly: U-turn, Poison Jab, Drill Run, Swords Dance
   - **Toxtricity** @ Throat Spray, Lv 99, Punk Rock, Modest: Overdrive, Boomburst, Sludge Bomb, Volt Switch
 
-**Leader Valerie**, Unova Kalos Hall (Boss)
+**Leader Valerie**, Fairy Pavilion (guide in the Fortree City Pokémon Center) (Boss)
 
-> IDEA: Fairy elegance. Klefki's Prankster screens shield Mimikyu and Sylveon while they set up. TRAP: Mimikyu's Disguise takes one free hit; Hatterene's Magic Bounce; Sylveon's Pixilate Hyper Voice with Choice Specs. Clearing the Unova Kalos Hall gives a choice of Tornadus, Thundurus, Landorus (level 90).
+> IDEA: Fairy elegance. Klefki's Prankster screens shield Mimikyu and Sylveon while they set up. TRAP: Mimikyu's Disguise takes one free hit; Hatterene's Magic Bounce; Sylveon's Pixilate Hyper Voice with Choice Specs. Beat all three Unova and Kalos leaders, in any order, for a choice of Tornadus, Thundurus, Landorus (level 90).
 
   - **Klefki** @ Light Clay, Lv 97, Prankster, Bold: Reflect, Light Screen, Thunder Wave, Play Rough
   - **Mimikyu** @ Life Orb, Lv 98, Disguise, Jolly: Swords Dance, Play Rough, Shadow Claw, Shadow Sneak
@@ -3204,9 +3204,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Gardevoir** @ Gardevoirite, Lv 98, Trace, Timid: Hyper Voice, Psychic, Mystical Fire, Calm Mind
   - **Sylveon** @ Choice Specs, Lv 99, Pixilate, Modest: Hyper Voice, Psyshock, Shadow Ball, Mystical Fire
 
-**Leader Raihan**, Galar Paldea (Boss)
+**Leader Raihan**, Storm Grove (guide in the Sootopolis City Pokémon Center) (Boss)
 
-> IDEA: weather dragons. Gigalith starts a sandstorm, Torkoal swaps in the sun, and Mega Garchomp's Sand Force cashes in. TRAP: Sandaconda's Sand Spit restarts the sand when hit; Duraludon's Stalwart ignores redirection; Flygon's Choice Scarf.
+> IDEA: weather dragons. Gigalith starts a sandstorm, Torkoal swaps in the sun, and Mega Garchomp's Sand Force cashes in. TRAP: Sandaconda's Sand Spit restarts the sand when hit; Duraludon's Stalwart ignores redirection; Flygon's Choice Scarf. Beat all three Galar and Paldea leaders, in any order, for a choice of Chi-Yu, Chien-Pao, Ting-Lu, Wo-Chien (level 90).
 
   - **Gigalith** @ Smooth Rock, Lv 98, Sand Stream, Adamant: Stone Edge, Earthquake, Stealth Rock, Explosion
   - **Sandaconda** @ Leftovers, Lv 98, Sand Spit, Impish: Earthquake, Coil, Glare, Stone Edge
@@ -3215,9 +3215,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Garchomp** @ Garchompite, Lv 99, Rough Skin, Jolly: Earthquake, Dragon Claw, Stone Edge, Swords Dance
   - **Duraludon** @ Life Orb, Lv 99, Stalwart, Modest: Draco Meteor, Flash Cannon, Thunderbolt, Body Press
 
-**Leader Piers**, Galar Paldea (Boss)
+**Leader Piers**, Spike Alley (guide in the Pacifidlog Town Pokémon Center) (Boss)
 
-> IDEA: Dark-type spite. Grimmsnarl's Prankster screens, then Obstagoon blocks with Obstruct and punishes. TRAP: Malamar's Contrary Superpower raises its stats; Scrafty's Intimidate and Fake Out; Obstagoon's Guts with a Flame Orb.
+> IDEA: Dark-type spite. Grimmsnarl's Prankster screens, then Obstagoon blocks with Obstruct and punishes. TRAP: Malamar's Contrary Superpower raises its stats; Scrafty's Intimidate and Fake Out; Obstagoon's Guts with a Flame Orb. Beat all three Galar and Paldea leaders, in any order, for a choice of Chi-Yu, Chien-Pao, Ting-Lu, Wo-Chien (level 90).
 
   - **Grimmsnarl** @ Light Clay, Lv 98, Prankster, Careful: Reflect, Light Screen, Spirit Break, Thunder Wave
   - **Scrafty** @ Sitrus Berry, Lv 98, Intimidate, Careful: Fake Out, Drain Punch, Knock Off, Bulk Up
@@ -3226,9 +3226,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Houndoom** @ Houndoominite, Lv 99, Flash Fire, Timid: Fire Blast, Dark Pulse, Sludge Bomb, Nasty Plot
   - **Obstagoon** @ Flame Orb, Lv 99, Guts, Adamant: Obstruct, Facade, Knock Off, Close Combat
 
-**Leader Iono**, Galar Paldea (Boss)
+**Leader Iono**, Stream Studio (guide in the Rustboro City Pokémon Center) (Boss)
 
-> IDEA: electric chaos. Pincurchin's Electric Surge powers everything, Kilowattrel sets Tailwind, and Bellibolt's Electromorphosis charges up when hit. TRAP: Electric Terrain boosts every Electric move; Mismagius's Nasty Plot; Hisuian Electrode's Aftermath. Clearing the Galar Paldea gives a choice of Chi-Yu, Chien-Pao, Ting-Lu, Wo-Chien (level 90).
+> IDEA: electric chaos. Pincurchin's Electric Surge powers everything, Kilowattrel sets Tailwind, and Bellibolt's Electromorphosis charges up when hit. TRAP: Electric Terrain boosts every Electric move; Mismagius's Nasty Plot; Hisuian Electrode's Aftermath. Beat all three Galar and Paldea leaders, in any order, for a choice of Chi-Yu, Chien-Pao, Ting-Lu, Wo-Chien (level 90).
 
   - **Pincurchin** @ Focus Sash, Lv 98, Electric Surge, Adamant: Spikes, Rising Voltage, Liquidation, Sucker Punch
   - **Kilowattrel** @ Heavy-Duty Boots, Lv 98, Competitive, Timid: Tailwind, Hurricane, Thunderbolt, Volt Switch
@@ -3237,9 +3237,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Mismagius** @ Life Orb, Lv 99, Levitate, Timid: Nasty Plot, Shadow Ball, Thunderbolt, Mystical Fire
   - **Bellibolt** @ Leftovers, Lv 99, Electromorphosis, Modest: Discharge, Muddy Water, Slack Off, Volt Switch
 
-**Champion Cynthia**, Champions' Peak (Boss)
+**Champion Cynthia**, Champions' Peak (through the Champions' Gate, Pokémon League lobby) (Boss)
 
-> FINAL BOSS. IDEA: Cynthia's legendary team at its strongest, and in this one battle she may Mega Evolve more than once. TRAP: Mega Garchomp and Mega Lucario both Mega Evolve; Spiritomb's Will-O-Wisp; Giratina's Shadow Force; Milotic's Competitive. Clearing the Champions' Peak gives a choice of Dialga, Palkia, Giratina (level 90).
+> FINAL BOSS. IDEA: Cynthia's legendary team at its strongest, and in this one battle she may Mega Evolve more than once. TRAP: Mega Garchomp and Mega Lucario both Mega Evolve; Spiritomb's Will-O-Wisp; Giratina's Shadow Force; Milotic's Competitive. Opens once all fifteen leaders are beaten. Reward: a choice of Dialga, Palkia, Giratina (level 90).
 
   - **Spiritomb** @ Leftovers, Lv 99, Infiltrator, Careful: Will-O-Wisp, Foul Play, Pain Split, Sucker Punch
   - **Togekiss** @ Leftovers, Lv 99, Serene Grace, Timid: Air Slash, Dazzling Gleam, Nasty Plot, Roost
