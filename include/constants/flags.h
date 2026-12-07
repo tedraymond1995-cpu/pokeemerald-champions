@@ -708,10 +708,10 @@
 #define FLAG_RECEIVED_MEGA_RING_FLANNERY  0x28B // Pokémon Emerald Champions
 #define FLAG_ITEM_MT_CHIMNEY_RARE_CANDY  0x28C // Pokémon Emerald Champions
 #define FLAG_ITEM_MT_CHIMNEY_HEART_SCALE  0x28D // Pokémon Emerald Champions
-#define FLAG_UNUSED_0x28E  0x28E // Unused Flag
-#define FLAG_UNUSED_0x28F  0x28F // Unused Flag
-#define FLAG_UNUSED_0x290  0x290 // Unused Flag
-#define FLAG_UNUSED_0x291  0x291 // Unused Flag
+#define FLAG_ITEM_SEAFLOOR_CAVERN_RARE_CANDY  0x28E // Pokémon Emerald Champions
+#define FLAG_ITEM_SEAFLOOR_CAVERN_HEART_SCALE  0x28F // Pokémon Emerald Champions
+#define FLAG_ITEM_SOOTOPOLIS_RARE_CANDY  0x290 // Pokémon Emerald Champions
+#define FLAG_ITEM_SOOTOPOLIS_HEART_SCALE  0x291 // Pokémon Emerald Champions
 #define FLAG_UNUSED_0x292  0x292 // Unused Flag
 #define FLAG_UNUSED_0x293  0x293 // Unused Flag
 #define FLAG_UNUSED_0x294  0x294 // Unused Flag
