@@ -32,7 +32,7 @@ static u32 GetFishingOdds(const struct WildPokemonInfo *info, enum Species speci
     for (i = 0; i < NUM_FISHING_MONS_ENCOUNTER_SLOTS; i++)
     {
         if (info->wildPokemon[i].species == species)
-            odds += sExpectedSlotOdds[i];
+            odds += info->slotChances != NULL ? info->slotChances[i] : sExpectedSlotOdds[i]; // Pokémon Emerald Champions: a table's own odds
     }
     return odds;
 }
@@ -71,19 +71,21 @@ TEST("Fishing: Littleroot's pond has its locked table")
     }
 }
 
-// The old Super Rod slots were 40/40/15/4/1. Route 119's Super Rod table is Carvanha only in
-// Emerald, and Route 118's is Sharpedo 40, Carvanha 60 (the last four slots); both must survive
-// the change of slot layout.
-TEST("Fishing: tables that are not redesigned yet keep their Super Rod odds")
+// Pokémon Emerald Champions: Routes 118 and 119 were redesigned (Norman and Winona splits) with
+// their own odds; this test used to check that their Emerald Super Rod odds survived the slot change.
+TEST("Fishing: Routes 118 and 119 use their redesigned odds")
 {
     const struct WildPokemonInfo *route118 = GetFishingTable(MAP_GROUP(MAP_ROUTE118), MAP_NUM(MAP_ROUTE118));
     const struct WildPokemonInfo *route119 = GetFishingTable(MAP_GROUP(MAP_ROUTE119), MAP_NUM(MAP_ROUTE119));
 
     ASSUME(route118 != NULL);
     ASSUME(route119 != NULL);
-    EXPECT_EQ(GetFishingOdds(route119, SPECIES_CARVANHA), 100);
-    EXPECT_EQ(GetFishingOdds(route118, SPECIES_SHARPEDO), 40);
-    EXPECT_EQ(GetFishingOdds(route118, SPECIES_CARVANHA), 60);
+    EXPECT_EQ(GetFishingOdds(route118, SPECIES_CLAUNCHER), 26);
+    EXPECT_EQ(GetFishingOdds(route118, SPECIES_RELICANTH), 26);
+    EXPECT_EQ(GetFishingOdds(route118, SPECIES_WISHIWASHI), 16);
+    EXPECT_EQ(GetFishingOdds(route119, SPECIES_FEEBAS), 26);
+    EXPECT_EQ(GetFishingOdds(route119, SPECIES_BASCULIN), 26);
+    EXPECT_EQ(GetFishingOdds(route119, SPECIES_CORPHISH), 16);
 }
 
 TEST("Fishing: every rod fishes the same table at Littleroot's pond")
