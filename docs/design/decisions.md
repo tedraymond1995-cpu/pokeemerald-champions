@@ -56,3 +56,5 @@ On 5 Dec 2026 the owner asked Claude to build the rest of the game from his idea
 | 7 Dec 2026 | Southern Sea | Mirage Island's grass is a baby-Pokémon table. | A fun rare zone. |
 | 7 Dec 2026 | League | Caps 90 at Wally (Victory Road entrance) and 98 for the Elite Four; each Elite Four member has a Mega; healing with items between rooms stays allowed. | The bag is only locked during trainer battles. |
 | 7 Dec 2026 | League | Victory Road's TM Psychic ball is now a Rare Candy. | Item budget; TMs get their own pass. |
+| 7 Dec 2026 | Leftovers | The Lilycove rival, Routes 111, 115, 123, the sea routes 105-109, the Abandoned Ship and the Jagged Pass grunt got teams; most of their other trainers were removed. | They still had vanilla teams at vanilla levels. |
+| 7 Dec 2026 | Leftovers | Every remaining vanilla Surf, fishing and Rock Smash table in Hoenn got a simple themed table; Route 115's grass is a "space beach" (Clefairy, Swablu, Minior, Beldum and friends). | Vanilla tables had Emerald's levels; fun zone. |

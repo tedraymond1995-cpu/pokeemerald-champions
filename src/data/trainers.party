@@ -763,13 +763,22 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Makuhita
-Level: 30
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Araquanid @ Leftovers
+Level: 51
+Ability: Water Bubble
+- Liquidation
+- Leech Life
+- Sticky Web
+- Mirror Coat
 
-Machoke
-Level: 30
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Victreebel @ Life Orb
+Level: 52
+Ability: Chlorophyll
+Nature: Modest
+- Sludge Bomb
+- Leaf Storm
+- Sleep Powder
+- Weather Ball
 
 === TRAINER_MATT ===
 Name: MATT
@@ -1243,13 +1252,22 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Sandslash
-Level: 23
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
-- Dig
-- Slash
-- Sand Attack
-- Poison Sting
+Claydol @ Leftovers
+Level: 39
+Ability: Levitate
+- Earth Power
+- Psychic
+- Stealth Rock
+- Rapid Spin
+
+Sigilyph @ Life Orb
+Level: 40
+Ability: Magic Guard
+Nature: Timid
+- Psychic
+- Air Slash
+- Heat Wave
+- Cosmic Power
 
 === TRAINER_CHIP ===
 Name: CHIP
@@ -1524,9 +1542,21 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Marill
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lapras @ Leftovers
+Level: 48
+Ability: Water Absorb
+- Freeze-Dry
+- Surf
+- Thunderbolt
+- Sparkling Aria
+
+Dewgong @ Sitrus Berry
+Level: 49
+Ability: Thick Fat
+- Ice Beam
+- Surf
+- Encore
+- Perish Song
 
 === TRAINER_LOLA_2 ===
 Name: LOLA
@@ -1640,9 +1670,23 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Marill
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dhelmise @ Sitrus Berry
+Level: 48
+Ability: Steelworker
+Nature: Adamant
+- Anchor Shot
+- Power Whip
+- Earthquake
+- Rapid Spin
+
+Banette @ Life Orb
+Level: 49
+Ability: Cursed Body
+Nature: Adamant
+- Poltergeist
+- Shadow Sneak
+- Knock Off
+- Gunk Shot
 
 === TRAINER_RICKY_2 ===
 Name: RICKY
@@ -3615,9 +3659,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Tentacool
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tentacruel @ Black Sludge
+Level: 46
+Ability: Clear Body
+- Toxic Spikes
+- Sludge Bomb
+- Scald
+- Rapid Spin
+
+Lanturn @ Leftovers
+Level: 47
+Ability: Volt Absorb
+- Scald
+- Thunderbolt
+- Ice Beam
+- Volt Switch
 
 === TRAINER_DOUGLAS ===
 Name: DOUGLAS
@@ -3666,9 +3722,22 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Carvanha
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Crawdaunt @ Life Orb
+Level: 47
+Ability: Adaptability
+Nature: Adamant
+- Crabhammer
+- Knock Off
+- Aqua Jet
+- Swords Dance
+
+Sharpedo @ Focus Sash
+Level: 48
+Ability: Speed Boost
+- Liquidation
+- Crunch
+- Protect
+- Psychic Fangs
 
 === TRAINER_JEROME ===
 Name: JEROME
@@ -3692,9 +3761,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Carvanha
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Jellicent @ Leftovers
+Level: 48
+Ability: Cursed Body
+- Scald
+- Shadow Ball
+- Will-O-Wisp
+- Recover
+
+Quagsire @ Leftovers
+Level: 49
+Ability: Unaware
+- Earthquake
+- Scald
+- Recover
+- Toxic
 
 === TRAINER_DAVID ===
 Name: DAVID
@@ -3705,13 +3786,23 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Tentacool
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Wailord @ Choice Specs
+Level: 48
+Ability: Water Veil
+Nature: Modest
+- Water Spout
+- Hydro Pump
+- Ice Beam
+- Hypnosis
 
-Carvanha
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Kingler @ Life Orb
+Level: 49
+Ability: Sheer Force
+Nature: Adamant
+- Crabhammer
+- Knock Off
+- X-Scissor
+- Swords Dance
 
 === TRAINER_SPENCER ===
 Name: SPENCER
@@ -4252,13 +4343,23 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Machop
-Level: 24
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Hariyama @ Assault Vest
+Level: 43
+Ability: Thick Fat
+Nature: Adamant
+- Fake Out
+- Close Combat
+- Knock Off
+- Bullet Punch
 
-Machoke
-Level: 28
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Pangoro @ Sitrus Berry
+Level: 44
+Ability: Iron Fist
+Nature: Adamant
+- Drain Punch
+- Knock Off
+- Bullet Punch
+- Ice Punch
 
 === TRAINER_NOB_1 ===
 Name: NOB
@@ -4877,13 +4978,23 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Sandshrew
-Level: 23
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Dig
-- Sand Attack
-- Poison Sting
-- Slash
+Sandslash @ Soft Sand
+Level: 38
+Ability: Sand Rush
+Nature: Jolly
+- Earthquake
+- Knock Off
+- Rock Slide
+- Rapid Spin
+
+Dugtrio @ Focus Sash
+Level: 39
+Ability: Arena Trap
+Nature: Jolly
+- Earthquake
+- Sucker Punch
+- Rock Slide
+- Memento
 
 === TRAINER_BEAU ===
 Name: BEAU
@@ -5800,13 +5911,22 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Kadabra
-Level: 30
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Appletun @ Leftovers
+Level: 52
+Ability: Thick Fat
+- Apple Acid
+- Dragon Pulse
+- Recover
+- Leech Seed
 
-Lunatone
-Level: 30
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Flapple @ Choice Band
+Level: 53
+Ability: Hustle
+Nature: Jolly
+- Grav Apple
+- Outrage
+- U-turn
+- Sucker Punch
 
 === TRAINER_JACKI_2 ===
 Name: JACKI
@@ -7533,9 +7653,23 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Hariyama
-Level: 27
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Medicham @ Black Belt
+Level: 42
+Ability: Pure Power
+Nature: Jolly
+- High Jump Kick
+- Zen Headbutt
+- Ice Punch
+- Bullet Punch
+
+Hawlucha @ Psychic Seed
+Level: 43
+Ability: Unburden
+Nature: Jolly
+- Swords Dance
+- Acrobatics
+- Close Combat
+- Roost
 
 === TRAINER_TIMOTHY_2 ===
 Name: TIMOTHY
@@ -9041,13 +9175,23 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move
 
-Zigzagoon
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Golurk @ Sitrus Berry
+Level: 48
+Ability: No Guard
+Nature: Adamant
+- Dynamic Punch
+- Earthquake
+- Poltergeist
+- Rock Slide
 
-Electrike
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Machamp @ Sitrus Berry
+Level: 49
+Ability: No Guard
+Nature: Adamant
+- Dynamic Punch
+- Stone Edge
+- Knock Off
+- Bullet Punch
 
 === TRAINER_ISAIAH_1 ===
 Name: ISAIAH
@@ -10558,9 +10702,22 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Marill
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mantine @ Leftovers
+Level: 46
+Ability: Water Absorb
+- Scald
+- Hurricane
+- Roost
+- Haze
+
+Starmie @ Life Orb
+Level: 47
+Ability: Analytic
+Nature: Timid
+- Hydro Pump
+- Psychic
+- Ice Beam
+- Thunderbolt
 
 === TRAINER_KYLA ===
 Name: KYLA
@@ -10571,9 +10728,21 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Wailmer
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Corsola-Galar @ Eviolite
+Level: 46
+Ability: Cursed Body
+- Night Shade
+- Will-O-Wisp
+- Strength Sap
+- Haze
+
+Golisopod @ Sitrus Berry
+Level: 47
+Ability: Emergency Exit
+- First Impression
+- Liquidation
+- Knock Off
+- Aqua Jet
 
 === TRAINER_DENISE ===
 Name: DENISE
@@ -10631,9 +10800,23 @@ Music: Swimmer
 Double Battle: No
 AI: Check Bad Move
 
-Goldeen
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gorebyss @ White Herb
+Level: 48
+Ability: Swift Swim
+Nature: Modest
+- Shell Smash
+- Hydro Pump
+- Psychic
+- Ice Beam
+
+Huntail @ Sitrus Berry
+Level: 49
+Ability: Swift Swim
+Nature: Adamant
+- Shell Smash
+- Waterfall
+- Sucker Punch
+- Ice Fang
 
 === TRAINER_ALICE ===
 Name: ALICE
@@ -11028,21 +11211,21 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Sandshrew
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Dig
-- Sand Attack
-- Poison Sting
-- Slash
+Maractus @ Sitrus Berry
+Level: 38
+Ability: Storm Drain
+- Giga Drain
+- Spiky Shield
+- Leech Seed
+- Sucker Punch
 
-Baltoy
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Rapid Spin
-- Mud Slap
-- Psybeam
-- Rock Tomb
+Cacturne @ Black Glasses
+Level: 39
+Ability: Water Absorb
+- Sucker Punch
+- Seed Bomb
+- Spikes
+- Swords Dance
 
 === TRAINER_BECKY ===
 Name: BECKY
@@ -11765,13 +11948,22 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-Koffing
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Toxic
-- Thunder
-- Self Destruct
-- Sludge Bomb
+Ferrothorn @ Leftovers
+Level: 50
+Ability: Iron Barbs
+- Spikes
+- Leech Seed
+- Power Whip
+- Gyro Ball
+
+Breloom @ Focus Sash
+Level: 51
+Ability: Technician
+Nature: Jolly
+- Spore
+- Mach Punch
+- Bullet Seed
+- Rock Tomb
 
 === TRAINER_KAYLEY ===
 Name: KAYLEY
@@ -11782,13 +11974,23 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Castform
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Sunny Day
-- Weather Ball
-- Flamethrower
-- Solar Beam
+Comfey @ Leftovers
+Level: 50
+Ability: Triage
+Nature: Bold
+- Draining Kiss
+- Calm Mind
+- Giga Drain
+- Synthesis
+
+Tsareena @ Life Orb
+Level: 51
+Ability: Queenly Majesty
+Nature: Jolly
+- Power Whip
+- High Jump Kick
+- Triple Axel
+- U-turn
 
 === TRAINER_AURON ===
 Name: AURON
@@ -13766,13 +13968,22 @@ Music: Magma
 Double Battle: No
 AI: Check Bad Move
 
-Poochyena
-Level: 22
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Camerupt @ Sitrus Berry
+Level: 55
+Ability: Solid Rock
+- Earth Power
+- Lava Plume
+- Stealth Rock
+- Yawn
 
-Numel
-Level: 22
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Houndoom @ Focus Sash
+Level: 56
+Ability: Flash Fire
+Nature: Timid
+- Fire Blast
+- Dark Pulse
+- Sludge Bomb
+- Nasty Plot
 
 === TRAINER_MARC ===
 Name: MARC
@@ -15610,13 +15821,23 @@ Music: Girl
 Double Battle: Yes
 AI: Check Bad Move
 
-Volbeat
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Hatterene @ Sitrus Berry
+Level: 49
+Ability: Magic Bounce
+Nature: Quiet
+- Trick Room
+- Dazzling Gleam
+- Psychic
+- Protect
 
-Illumise
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mimikyu @ Life Orb
+Level: 50
+Ability: Disguise
+Nature: Brave
+- Swords Dance
+- Play Rough
+- Shadow Claw
+- Shadow Sneak
 
 === TRAINER_KIRA_AND_DAN_2 ===
 Name: KIRA & DAN
@@ -16229,21 +16450,59 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Staraptor @ Choice Band
+Level: 56
+Ability: Reckless
+Nature: Jolly
+- Brave Bird
+- Close Combat
+- U-turn
+- Double-Edge
 
-Slugma
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Gardevoir @ Life Orb
+Level: 56
+Ability: Trace
+Nature: Timid
+- Psychic
+- Moonblast
+- Mystical Fire
+- Thunderbolt
 
-Pelipper
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Luxray @ Sitrus Berry
+Level: 56
+Ability: Intimidate
+Nature: Adamant
+- Wild Charge
+- Crunch
+- Ice Fang
+- Volt Switch
 
-Servine
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Lucario @ Lucarionite
+Level: 57
+Ability: Inner Focus
+Nature: Jolly
+- Close Combat
+- Extreme Speed
+- Swords Dance
+- Meteor Mash
+
+Swampert @ Leftovers
+Level: 57
+Ability: Torrent
+Nature: Adamant
+- Waterfall
+- Earthquake
+- Ice Punch
+- Stealth Rock
+
+Serperior @ Life Orb
+Level: 57
+Ability: Contrary
+Nature: Timid
+- Leaf Storm
+- Dragon Pulse
+- Glare
+- Leech Seed
 
 === TRAINER_BRENDAN_LILYCOVE_TREECKO ===
 Name: BRENDAN
@@ -16254,21 +16513,59 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Staraptor @ Choice Band
+Level: 56
+Ability: Reckless
+Nature: Jolly
+- Brave Bird
+- Close Combat
+- U-turn
+- Double-Edge
 
-Pelipper
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Gardevoir @ Life Orb
+Level: 56
+Ability: Trace
+Nature: Timid
+- Psychic
+- Moonblast
+- Mystical Fire
+- Thunderbolt
 
-Ludicolo
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Luxray @ Sitrus Berry
+Level: 56
+Ability: Intimidate
+Nature: Adamant
+- Wild Charge
+- Crunch
+- Ice Fang
+- Volt Switch
 
-Pignite
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Lucario @ Lucarionite
+Level: 57
+Ability: Inner Focus
+Nature: Jolly
+- Close Combat
+- Extreme Speed
+- Swords Dance
+- Meteor Mash
+
+Sceptile @ Life Orb
+Level: 57
+Ability: Unburden
+Nature: Jolly
+- Leaf Blade
+- Dragon Claw
+- Earthquake
+- Swords Dance
+
+Emboar @ Sitrus Berry
+Level: 57
+Ability: Reckless
+Nature: Adamant
+- Flare Blitz
+- Superpower
+- Wild Charge
+- Head Smash
 
 === TRAINER_BRENDAN_LILYCOVE_TORCHIC ===
 Name: BRENDAN
@@ -16279,21 +16576,59 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Staraptor @ Choice Band
+Level: 56
+Ability: Reckless
+Nature: Jolly
+- Brave Bird
+- Close Combat
+- U-turn
+- Double-Edge
 
-Ludicolo
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Gardevoir @ Life Orb
+Level: 56
+Ability: Trace
+Nature: Timid
+- Psychic
+- Moonblast
+- Mystical Fire
+- Thunderbolt
 
-Slugma
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Luxray @ Sitrus Berry
+Level: 56
+Ability: Intimidate
+Nature: Adamant
+- Wild Charge
+- Crunch
+- Ice Fang
+- Volt Switch
 
-Dewott
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Lucario @ Lucarionite
+Level: 57
+Ability: Inner Focus
+Nature: Jolly
+- Close Combat
+- Extreme Speed
+- Swords Dance
+- Meteor Mash
+
+Blaziken @ Life Orb
+Level: 57
+Ability: Speed Boost
+Nature: Adamant
+- Flare Blitz
+- Close Combat
+- Protect
+- Knock Off
+
+Samurott @ Sitrus Berry
+Level: 57
+Ability: Shell Armor
+Nature: Adamant
+- Razor Shell
+- Aqua Jet
+- Megahorn
+- Swords Dance
 
 === TRAINER_MAY_LILYCOVE_MUDKIP ===
 Name: MAY
@@ -16304,21 +16639,59 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Staraptor @ Choice Band
+Level: 56
+Ability: Reckless
+Nature: Jolly
+- Brave Bird
+- Close Combat
+- U-turn
+- Double-Edge
 
-Slugma
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Gardevoir @ Life Orb
+Level: 56
+Ability: Trace
+Nature: Timid
+- Psychic
+- Moonblast
+- Mystical Fire
+- Thunderbolt
 
-Pelipper
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Luxray @ Sitrus Berry
+Level: 56
+Ability: Intimidate
+Nature: Adamant
+- Wild Charge
+- Crunch
+- Ice Fang
+- Volt Switch
 
-Servine
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Lucario @ Lucarionite
+Level: 57
+Ability: Inner Focus
+Nature: Jolly
+- Close Combat
+- Extreme Speed
+- Swords Dance
+- Meteor Mash
+
+Swampert @ Leftovers
+Level: 57
+Ability: Torrent
+Nature: Adamant
+- Waterfall
+- Earthquake
+- Ice Punch
+- Stealth Rock
+
+Serperior @ Life Orb
+Level: 57
+Ability: Contrary
+Nature: Timid
+- Leaf Storm
+- Dragon Pulse
+- Glare
+- Leech Seed
 
 === TRAINER_MAY_LILYCOVE_TREECKO ===
 Name: MAY
@@ -16329,21 +16702,59 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Staraptor @ Choice Band
+Level: 56
+Ability: Reckless
+Nature: Jolly
+- Brave Bird
+- Close Combat
+- U-turn
+- Double-Edge
 
-Pelipper
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Gardevoir @ Life Orb
+Level: 56
+Ability: Trace
+Nature: Timid
+- Psychic
+- Moonblast
+- Mystical Fire
+- Thunderbolt
 
-Ludicolo
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Luxray @ Sitrus Berry
+Level: 56
+Ability: Intimidate
+Nature: Adamant
+- Wild Charge
+- Crunch
+- Ice Fang
+- Volt Switch
 
-Pignite
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Lucario @ Lucarionite
+Level: 57
+Ability: Inner Focus
+Nature: Jolly
+- Close Combat
+- Extreme Speed
+- Swords Dance
+- Meteor Mash
+
+Sceptile @ Life Orb
+Level: 57
+Ability: Unburden
+Nature: Jolly
+- Leaf Blade
+- Dragon Claw
+- Earthquake
+- Swords Dance
+
+Emboar @ Sitrus Berry
+Level: 57
+Ability: Reckless
+Nature: Adamant
+- Flare Blitz
+- Superpower
+- Wild Charge
+- Head Smash
 
 === TRAINER_MAY_LILYCOVE_TORCHIC ===
 Name: MAY
@@ -16354,21 +16765,59 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-Tropius
-Level: 31
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Staraptor @ Choice Band
+Level: 56
+Ability: Reckless
+Nature: Jolly
+- Brave Bird
+- Close Combat
+- U-turn
+- Double-Edge
 
-Ludicolo
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Gardevoir @ Life Orb
+Level: 56
+Ability: Trace
+Nature: Timid
+- Psychic
+- Moonblast
+- Mystical Fire
+- Thunderbolt
 
-Slugma
-Level: 32
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Luxray @ Sitrus Berry
+Level: 56
+Ability: Intimidate
+Nature: Adamant
+- Wild Charge
+- Crunch
+- Ice Fang
+- Volt Switch
 
-Dewott
-Level: 34
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Lucario @ Lucarionite
+Level: 57
+Ability: Inner Focus
+Nature: Jolly
+- Close Combat
+- Extreme Speed
+- Swords Dance
+- Meteor Mash
+
+Blaziken @ Life Orb
+Level: 57
+Ability: Speed Boost
+Nature: Adamant
+- Flare Blitz
+- Close Combat
+- Protect
+- Knock Off
+
+Samurott @ Sitrus Berry
+Level: 57
+Ability: Shell Armor
+Nature: Adamant
+- Razor Shell
+- Aqua Jet
+- Megahorn
+- Swords Dance
 
 === TRAINER_JONAH ===
 Name: JONAH
@@ -16921,13 +17370,22 @@ Music: Swimmer
 Double Battle: Yes
 AI: Check Bad Move
 
-Goldeen
-Level: 27
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Pelipper @ Damp Rock
+Level: 47
+Ability: Drizzle
+- Hurricane
+- Scald
+- Tailwind
+- Protect
 
-Tentacool
-Level: 25
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Floatzel @ Life Orb
+Level: 48
+Ability: Swift Swim
+Nature: Jolly
+- Wave Crash
+- Ice Spinner
+- Aqua Jet
+- Protect
 
 === TRAINER_CHRIS ===
 Name: CHRIS
@@ -18151,13 +18609,23 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-Marill
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ninjask @ Focus Sash
+Level: 40
+Ability: Speed Boost
+Nature: Jolly
+- Swords Dance
+- Baton Pass
+- X-Scissor
+- Protect
 
-Lombre
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Flygon @ Choice Scarf
+Level: 40
+Ability: Levitate
+Nature: Jolly
+- Earthquake
+- Dragon Claw
+- U-turn
+- Fire Punch
 
 === TRAINER_BRYAN ===
 Name: BRYAN
@@ -18168,13 +18636,22 @@ Music: Hiker
 Double Battle: No
 AI: Check Bad Move
 
-Sandshrew
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Hippowdon @ Smooth Rock
+Level: 40
+Ability: Sand Stream
+- Earthquake
+- Slack Off
+- Stealth Rock
+- Yawn
 
-Sandslash
-Level: 22
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Krookodile @ Sitrus Berry
+Level: 40
+Ability: Moxie
+Nature: Jolly
+- Earthquake
+- Knock Off
+- Stone Edge
+- Close Combat
 
 === TRAINER_BRANDEN ===
 Name: BRANDEN
@@ -18252,13 +18729,23 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-Doduo
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lopunny @ Sitrus Berry
+Level: 43
+Ability: Limber
+Nature: Jolly
+- Fake Out
+- High Jump Kick
+- Return
+- Ice Punch
 
-Dodrio
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Toxicroak @ Life Orb
+Level: 44
+Ability: Dry Skin
+Nature: Adamant
+- Drain Punch
+- Gunk Shot
+- Sucker Punch
+- Swords Dance
 
 === TRAINER_JAIDEN ===
 Name: JAIDEN
@@ -18303,13 +18790,23 @@ Music: Intense
 Double Battle: No
 AI: Check Bad Move
 
-Meditite
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Hitmonlee @ Life Orb
+Level: 42
+Ability: Reckless
+Nature: Jolly
+- High Jump Kick
+- Knock Off
+- Mach Punch
+- Blaze Kick
 
-Makuhita
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Lucario @ Focus Sash
+Level: 43
+Ability: Inner Focus
+Nature: Timid
+- Aura Sphere
+- Flash Cannon
+- Vacuum Wave
+- Nasty Plot
 
 === TRAINER_MARLENE ===
 Name: MARLENE
