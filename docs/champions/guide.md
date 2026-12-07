@@ -3068,6 +3068,186 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Primarina** @ Leftovers, Lv 97, Torrent, Modest: Moonblast, Sparkling Aria, Psychic, Calm Mind
   - **Gyarados** @ Gyaradosite, Lv 98, Intimidate, Adamant: Dragon Dance, Waterfall, Crunch, Earthquake
 
+## Split 18 - Champions' Hall (cap 100)
+
+### Trainers
+
+**Leader Erika**, Kanto Hall (Boss)
+
+> IDEA: Erika's garden puts you to sleep and drains you. Sun boosts her Chlorophyll sweepers. TRAP: Amoonguss's Spore and Regenerator; Kartana's Focus Sash and Beast Boost; Hisuian Lilligant's Victory Dance in the sun; Mega Venusaur's Thick Fat shrugs off Fire and Ice.
+
+  - **Amoonguss** @ Rocky Helmet, Lv 98, Regenerator, Bold: Spore, Giga Drain, Sludge Bomb, Clear Smog
+  - **Vileplume** @ Heat Rock, Lv 98, Chlorophyll, Modest: Sunny Day, Sleep Powder, Giga Drain, Sludge Bomb
+  - **Kartana** @ Focus Sash, Lv 98, Beast Boost, Jolly: Leaf Blade, Sacred Sword, Smart Strike, Swords Dance
+  - **Victreebel** @ Life Orb, Lv 99, Chlorophyll, Adamant: Power Whip, Sucker Punch, Sleep Powder, Poison Jab
+  - **Lilligant-Hisui** @ Life Orb, Lv 99, Chlorophyll, Jolly: Victory Dance, Close Combat, Leaf Blade, Ice Spinner
+  - **Venusaur** @ Venusaurite, Lv 100, Chlorophyll, Modest: Giga Drain, Sludge Bomb, Earth Power, Synthesis
+
+**Leader Sabrina**, Kanto Hall (Boss)
+
+> IDEA: mind games. Mr. Mime puts up both screens, then Psychic sweepers set up behind them. TRAP: Espeon's Magic Bounce sends your status moves back; Mega Alakazam's Trace copies your ability.
+
+  - **Mr. Mime** @ Light Clay, Lv 98, Filter, Timid: Reflect, Light Screen, Psychic, Encore
+  - **Espeon** @ Life Orb, Lv 98, Magic Bounce, Timid: Psychic, Dazzling Gleam, Shadow Ball, Calm Mind
+  - **Bronzong** @ Leftovers, Lv 98, Levitate, Relaxed: Gyro Ball, Earthquake, Stealth Rock, Psychic
+  - **Reuniclus** @ Life Orb, Lv 99, Magic Guard, Modest: Psychic, Focus Blast, Shadow Ball, Calm Mind
+  - **Gardevoir** @ Choice Scarf, Lv 99, Trace, Timid: Moonblast, Psychic, Mystical Fire, Trick
+  - **Alakazam** @ Alakazite, Lv 100, Magic Guard, Timid: Psychic, Focus Blast, Shadow Ball, Nasty Plot
+
+**Leader Giovanni**, Kanto Hall (Boss)
+
+> IDEA: Ground-type bruisers with Team Rocket's dirty tricks. TRAP: Persian's Fake Out and Hypnosis; Rhyperior's Weakness Policy; Mega Kangaskhan's Parental Bond hits twice. Clearing the Kanto Hall gives a choice of Articuno, Zapdos, Moltres (level 90).
+
+  - **Persian** @ Focus Sash, Lv 98, Technician, Jolly: Fake Out, Knock Off, U-turn, Hypnosis
+  - **Nidoqueen** @ Leftovers, Lv 99, Sheer Force, Modest: Earth Power, Sludge Wave, Ice Beam, Stealth Rock
+  - **Excadrill** @ Choice Scarf, Lv 99, Mold Breaker, Jolly: Earthquake, Iron Head, Rock Slide, Rapid Spin
+  - **Rhyperior** @ Weakness Policy, Lv 99, Solid Rock, Adamant: Earthquake, Stone Edge, Megahorn, Rock Polish
+  - **Nidoking** @ Life Orb, Lv 100, Sheer Force, Modest: Earth Power, Sludge Wave, Ice Beam, Flamethrower
+  - **Kangaskhan** @ Kangaskhanite, Lv 100, Scrappy, Jolly: Fake Out, Double-Edge, Earthquake, Sucker Punch
+
+**Leader Whitney**, Johto Hall (Boss)
+
+> IDEA: Whitney's infamous Miltank. Defense Curl doubles Rollout, which grows every turn, and Milk Drink heals it. TRAP: break the Rollout chain with Protect or a switch; Ursaluna's Guts; Farigiraf's Armor Tail blocks priority.
+
+  - **Clefable** @ Leftovers, Lv 96, Unaware, Bold: Moonblast, Calm Mind, Moonlight, Flamethrower
+  - **Togekiss** @ Leftovers, Lv 96, Serene Grace, Timid: Air Slash, Dazzling Gleam, Thunder Wave, Roost
+  - **Farigiraf** @ Sitrus Berry, Lv 96, Armor Tail, Modest: Psychic, Hyper Voice, Nasty Plot, Thunderbolt
+  - **Ursaluna** @ Flame Orb, Lv 97, Guts, Adamant: Facade, Headlong Rush, Crunch, Swords Dance
+  - **Lopunny** @ Lopunnite, Lv 97, Limber, Jolly: Fake Out, High Jump Kick, Return, Ice Punch
+  - **Miltank** @ Leftovers, Lv 98, Thick Fat, Impish: Defense Curl, Rollout, Milk Drink, Body Slam
+
+**Leader Clair**, Johto Hall (Boss)
+
+> IDEA: dragons that Dragon Dance and outspeed. TRAP: Dragonite's Multiscale; Mega Gyarados's Mold Breaker; Kingdra's Dragon Dance with Life Orb.
+
+  - **Noivern** @ Choice Specs, Lv 96, Infiltrator, Timid: Draco Meteor, Hurricane, Flamethrower, U-turn
+  - **Goodra** @ Assault Vest, Lv 96, Sap Sipper, Modest: Draco Meteor, Fire Blast, Thunderbolt, Sludge Bomb
+  - **Haxorus** @ Lum Berry, Lv 97, Mold Breaker, Jolly: Dragon Dance, Outrage, Earthquake, Poison Jab
+  - **Dragonite** @ Heavy-Duty Boots, Lv 97, Multiscale, Adamant: Dragon Dance, Extreme Speed, Earthquake, Fire Punch
+  - **Gyarados** @ Gyaradosite, Lv 97, Moxie, Jolly: Dragon Dance, Waterfall, Crunch, Earthquake
+  - **Kingdra** @ Life Orb, Lv 98, Sniper, Adamant: Dragon Dance, Waterfall, Outrage, Iron Head
+
+**Leader Morty**, Johto Hall (Boss)
+
+> IDEA: ghosts that trap and haunt. TRAP: Mega Gengar's Shadow Tag with Perish Song: you can't switch, and in three turns it's over; Spiritomb's Will-O-Wisp; Gholdengo's Good as Gold blocks your status moves. Clearing the Johto Hall gives a choice of Raikou, Entei, Suicune (level 90).
+
+  - **Spiritomb** @ Leftovers, Lv 96, Infiltrator, Careful: Foul Play, Will-O-Wisp, Pain Split, Sucker Punch
+  - **Drifblim** @ Sitrus Berry, Lv 96, Unburden, Timid: Will-O-Wisp, Shadow Ball, Calm Mind, Strength Sap
+  - **Jellicent** @ Leftovers, Lv 97, Water Absorb, Bold: Scald, Hex, Will-O-Wisp, Recover
+  - **Dragapult** @ Choice Band, Lv 97, Infiltrator, Jolly: Dragon Darts, Phantom Force, U-turn, Sucker Punch
+  - **Gholdengo** @ Leftovers, Lv 97, Good as Gold, Modest: Make It Rain, Shadow Ball, Nasty Plot, Recover
+  - **Gengar** @ Gengarite, Lv 98, Cursed Body, Timid: Perish Song, Protect, Shadow Ball, Sludge Bomb
+
+**Leader Volkner**, Sinnoh Hall (Boss)
+
+> IDEA: fast Electric pressure that never stops attacking. TRAP: Electivire's Motor Drive eats your Electric moves; Mega Manectric's Intimidate; Rotom-Wash's Volt Switch keeps the pressure on.
+
+  - **Rotom-Wash** @ Leftovers, Lv 96, Levitate, Bold: Volt Switch, Hydro Pump, Will-O-Wisp, Pain Split
+  - **Raichu** @ Life Orb, Lv 97, Lightning Rod, Timid: Thunderbolt, Nasty Plot, Focus Blast, Grass Knot
+  - **Jolteon** @ Choice Specs, Lv 97, Volt Absorb, Timid: Thunderbolt, Shadow Ball, Volt Switch, Hyper Voice
+  - **Luxray** @ Sitrus Berry, Lv 97, Intimidate, Adamant: Wild Charge, Crunch, Ice Fang, Volt Switch
+  - **Manectric** @ Manectite, Lv 98, Lightning Rod, Timid: Thunderbolt, Flamethrower, Volt Switch, Overheat
+  - **Electivire** @ Life Orb, Lv 98, Motor Drive, Adamant: Wild Charge, Ice Punch, Earthquake, Cross Chop
+
+**Leader Fantina**, Sinnoh Hall (Boss)
+
+> IDEA: flashy ghosts that burn and set up. TRAP: Mega Banette's Prankster Will-O-Wisp goes first; Polteageist's Shell Smash with a White Herb; Aegislash's King's Shield drops your Attack.
+
+  - **Sableye** @ Leftovers, Lv 96, Prankster, Bold: Will-O-Wisp, Recover, Foul Play, Knock Off
+  - **Polteageist** @ White Herb, Lv 97, Weak Armor, Modest: Shell Smash, Shadow Ball, Giga Drain, Strength Sap
+  - **Chandelure** @ Choice Specs, Lv 97, Flash Fire, Modest: Shadow Ball, Fire Blast, Energy Ball, Trick
+  - **Aegislash** @ Leftovers, Lv 97, Stance Change, Quiet: King's Shield, Shadow Ball, Close Combat, Shadow Sneak
+  - **Banette** @ Banettite, Lv 98, Cursed Body, Adamant: Will-O-Wisp, Poltergeist, Shadow Sneak, Knock Off
+  - **Mismagius** @ Life Orb, Lv 98, Levitate, Timid: Nasty Plot, Shadow Ball, Mystical Fire, Thunderbolt
+
+**Leader Gardenia**, Sinnoh Hall (Boss)
+
+> IDEA: a garden in Grassy Terrain. Rillaboom's Grassy Surge powers Grassy Glide, which goes first in the terrain. TRAP: Grassy Glide priority; Torterra's Shell Smash; Ferrothorn's Iron Barbs and Spikes. Clearing the Sinnoh Hall gives a choice of Heatran, Cresselia, Azelf (level 90).
+
+  - **Ferrothorn** @ Leftovers, Lv 97, Iron Barbs, Relaxed: Spikes, Leech Seed, Power Whip, Gyro Ball
+  - **Rillaboom** @ Choice Band, Lv 97, Grassy Surge, Adamant: Grassy Glide, Wood Hammer, Knock Off, U-turn
+  - **Torterra** @ White Herb, Lv 97, Shell Armor, Adamant: Shell Smash, Wood Hammer, Earthquake, Stone Edge
+  - **Leafeon** @ Life Orb, Lv 97, Chlorophyll, Jolly: Swords Dance, Leaf Blade, X-Scissor, Knock Off
+  - **Sceptile** @ Sceptilite, Lv 98, Overgrow, Timid: Leaf Storm, Dragon Pulse, Focus Blast, Earthquake
+  - **Roserade** @ Life Orb, Lv 98, Technician, Timid: Leaf Storm, Sludge Bomb, Shadow Ball, Toxic Spikes
+
+**Leader Elesa**, Unova Kalos Hall (Boss)
+
+> IDEA: speed control and Volt Switch chains. Galvantula lays Sticky Web, Emolga paralyzes, and everything pivots. TRAP: Sticky Web slows your whole team; Zebstrika's Sap Sipper; Eelektross's Levitate dodges Ground.
+
+  - **Galvantula** @ Focus Sash, Lv 97, Compound Eyes, Timid: Sticky Web, Thunder, Bug Buzz, Energy Ball
+  - **Emolga** @ Sitrus Berry, Lv 97, Motor Drive, Timid: Thunder Wave, Volt Switch, Encore, Air Slash
+  - **Magnezone** @ Assault Vest, Lv 97, Analytic, Modest: Thunderbolt, Flash Cannon, Volt Switch, Body Press
+  - **Eelektross** @ Assault Vest, Lv 98, Levitate, Adamant: Wild Charge, Drain Punch, Knock Off, U-turn
+  - **Zebstrika** @ Life Orb, Lv 98, Sap Sipper, Jolly: Wild Charge, Flare Blitz, High Horsepower, Volt Switch
+  - **Ampharos** @ Ampharosite, Lv 98, Static, Modest: Thunderbolt, Dragon Pulse, Focus Blast, Volt Switch
+
+**Leader Roxie**, Unova Kalos Hall (Boss)
+
+> IDEA: poison punk rock. Glimmora's Toxic Debris spreads Toxic Spikes, then Toxtricity's Punk Rock blasts sound moves. TRAP: Salazzle's Corrosion poisons Steel and Poison types; Scolipede's Speed Boost; Mega Beedrill's Adaptability.
+
+  - **Glimmora** @ Focus Sash, Lv 97, Toxic Debris, Timid: Mortal Spin, Power Gem, Sludge Wave, Earth Power
+  - **Salazzle** @ Life Orb, Lv 97, Corrosion, Timid: Toxic, Flamethrower, Sludge Wave, Nasty Plot
+  - **Toxapex** @ Black Sludge, Lv 97, Regenerator, Bold: Toxic Spikes, Scald, Recover, Haze
+  - **Scolipede** @ Focus Sash, Lv 98, Speed Boost, Jolly: Swords Dance, Megahorn, Poison Jab, Earthquake
+  - **Beedrill** @ Beedrillite, Lv 98, Swarm, Jolly: U-turn, Poison Jab, Drill Run, Swords Dance
+  - **Toxtricity** @ Throat Spray, Lv 99, Punk Rock, Modest: Overdrive, Boomburst, Sludge Bomb, Volt Switch
+
+**Leader Valerie**, Unova Kalos Hall (Boss)
+
+> IDEA: Fairy elegance. Klefki's Prankster screens shield Mimikyu and Sylveon while they set up. TRAP: Mimikyu's Disguise takes one free hit; Hatterene's Magic Bounce; Sylveon's Pixilate Hyper Voice with Choice Specs. Clearing the Unova Kalos Hall gives a choice of Tornadus, Thundurus, Landorus (level 90).
+
+  - **Klefki** @ Light Clay, Lv 97, Prankster, Bold: Reflect, Light Screen, Thunder Wave, Play Rough
+  - **Mimikyu** @ Life Orb, Lv 98, Disguise, Jolly: Swords Dance, Play Rough, Shadow Claw, Shadow Sneak
+  - **Hatterene** @ Leftovers, Lv 98, Magic Bounce, Quiet: Psychic, Dazzling Gleam, Mystical Fire, Calm Mind
+  - **Florges** @ Leftovers, Lv 98, Flower Veil, Calm: Moonblast, Calm Mind, Synthesis, Psychic
+  - **Gardevoir** @ Gardevoirite, Lv 98, Trace, Timid: Hyper Voice, Psychic, Mystical Fire, Calm Mind
+  - **Sylveon** @ Choice Specs, Lv 99, Pixilate, Modest: Hyper Voice, Psyshock, Shadow Ball, Mystical Fire
+
+**Leader Raihan**, Galar Paldea (Boss)
+
+> IDEA: weather dragons. Gigalith starts a sandstorm, Torkoal swaps in the sun, and Mega Garchomp's Sand Force cashes in. TRAP: Sandaconda's Sand Spit restarts the sand when hit; Duraludon's Stalwart ignores redirection; Flygon's Choice Scarf.
+
+  - **Gigalith** @ Smooth Rock, Lv 98, Sand Stream, Adamant: Stone Edge, Earthquake, Stealth Rock, Explosion
+  - **Sandaconda** @ Leftovers, Lv 98, Sand Spit, Impish: Earthquake, Coil, Glare, Stone Edge
+  - **Torkoal** @ Heat Rock, Lv 98, Drought, Modest: Eruption, Earth Power, Solar Beam, Stealth Rock
+  - **Flygon** @ Choice Scarf, Lv 98, Levitate, Jolly: Earthquake, Outrage, U-turn, Fire Punch
+  - **Garchomp** @ Garchompite, Lv 99, Rough Skin, Jolly: Earthquake, Dragon Claw, Stone Edge, Swords Dance
+  - **Duraludon** @ Life Orb, Lv 99, Stalwart, Modest: Draco Meteor, Flash Cannon, Thunderbolt, Body Press
+
+**Leader Piers**, Galar Paldea (Boss)
+
+> IDEA: Dark-type spite. Grimmsnarl's Prankster screens, then Obstagoon blocks with Obstruct and punishes. TRAP: Malamar's Contrary Superpower raises its stats; Scrafty's Intimidate and Fake Out; Obstagoon's Guts with a Flame Orb.
+
+  - **Grimmsnarl** @ Light Clay, Lv 98, Prankster, Careful: Reflect, Light Screen, Spirit Break, Thunder Wave
+  - **Scrafty** @ Sitrus Berry, Lv 98, Intimidate, Careful: Fake Out, Drain Punch, Knock Off, Bulk Up
+  - **Malamar** @ Leftovers, Lv 98, Contrary, Adamant: Superpower, Knock Off, Psycho Cut, Rest
+  - **Skuntank** @ Focus Sash, Lv 98, Aftermath, Jolly: Sucker Punch, Gunk Shot, Fire Blast, Toxic
+  - **Houndoom** @ Houndoominite, Lv 99, Flash Fire, Timid: Fire Blast, Dark Pulse, Sludge Bomb, Nasty Plot
+  - **Obstagoon** @ Flame Orb, Lv 99, Guts, Adamant: Obstruct, Facade, Knock Off, Close Combat
+
+**Leader Iono**, Galar Paldea (Boss)
+
+> IDEA: electric chaos. Pincurchin's Electric Surge powers everything, Kilowattrel sets Tailwind, and Bellibolt's Electromorphosis charges up when hit. TRAP: Electric Terrain boosts every Electric move; Mismagius's Nasty Plot; Hisuian Electrode's Aftermath. Clearing the Galar Paldea gives a choice of Chi-Yu, Chien-Pao, Ting-Lu, Wo-Chien (level 90).
+
+  - **Pincurchin** @ Focus Sash, Lv 98, Electric Surge, Adamant: Spikes, Rising Voltage, Liquidation, Sucker Punch
+  - **Kilowattrel** @ Heavy-Duty Boots, Lv 98, Competitive, Timid: Tailwind, Hurricane, Thunderbolt, Volt Switch
+  - **Electrode-Hisui** @ Life Orb, Lv 98, Aftermath, Timid: Rising Voltage, Leaf Storm, Volt Switch, Taunt
+  - **Rotom-Heat** @ Choice Scarf, Lv 98, Levitate, Timid: Volt Switch, Overheat, Trick, Thunderbolt
+  - **Mismagius** @ Life Orb, Lv 99, Levitate, Timid: Nasty Plot, Shadow Ball, Thunderbolt, Mystical Fire
+  - **Bellibolt** @ Leftovers, Lv 99, Electromorphosis, Modest: Discharge, Muddy Water, Slack Off, Volt Switch
+
+**Champion Cynthia**, Champions' Peak (Boss)
+
+> FINAL BOSS. IDEA: Cynthia's legendary team at its strongest, and in this one battle she may Mega Evolve more than once. TRAP: Mega Garchomp and Mega Lucario both Mega Evolve; Spiritomb's Will-O-Wisp; Giratina's Shadow Force; Milotic's Competitive. Clearing the Champions' Peak gives a choice of Dialga, Palkia, Giratina (level 90).
+
+  - **Spiritomb** @ Leftovers, Lv 99, Infiltrator, Careful: Will-O-Wisp, Foul Play, Pain Split, Sucker Punch
+  - **Togekiss** @ Leftovers, Lv 99, Serene Grace, Timid: Air Slash, Dazzling Gleam, Nasty Plot, Roost
+  - **Milotic** @ Leftovers, Lv 99, Competitive, Calm: Scald, Ice Beam, Recover, Dragon Tail
+  - **Giratina-Origin** @ Griseous Core, Lv 100, Levitate, Naive: Shadow Force, Draco Meteor, Earthquake, Will-O-Wisp
+  - **Lucario** @ Lucarionite, Lv 100, Justified, Timid: Aura Sphere, Flash Cannon, Nasty Plot, Vacuum Wave
+  - **Garchomp** @ Garchompite, Lv 100, Rough Skin, Jolly: Swords Dance, Earthquake, Dragon Claw, Stone Edge
+
 ## Item balls
 
 Every item ball in Hoenn, by map (x, y). There are no hidden items.

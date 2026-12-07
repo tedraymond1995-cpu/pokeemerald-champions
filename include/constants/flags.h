@@ -716,7 +716,7 @@
 #define FLAG_ITEM_PACIFIDLOG_RARE_CANDY  0x293 // Pokémon Emerald Champions
 #define FLAG_ITEM_PACIFIDLOG_HEART_SCALE  0x294 // Pokémon Emerald Champions
 #define FLAG_ITEM_SEALED_CHAMBER_HEART_SCALE  0x295 // Pokémon Emerald Champions
-#define FLAG_UNUSED_0x296  0x296 // Unused Flag
+#define FLAG_CHAMPIONS_GATE_REWARD  0x296 // Pokémon Emerald Champions: the Champions' Gate legendary was chosen
 #define FLAG_UNUSED_0x297  0x297 // Unused Flag
 #define FLAG_UNUSED_0x298  0x298 // Unused Flag
 #define FLAG_UNUSED_0x299  0x299 // Unused Flag

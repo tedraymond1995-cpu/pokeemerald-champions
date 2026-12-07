@@ -84,9 +84,21 @@ bool32 ShouldTrainerBattlerUseGimmick(enum BattlerId battler, enum Gimmick gimmi
     return FALSE;
 }
 
+// Pokémon Emerald Champions: trainers allowed more than one Mega Evolution per battle.
+bool32 IsChampionsMultiMegaTrainer(enum BattlerId battler)
+{
+    return (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
+        && GetBattlerSide(battler) == B_SIDE_OPPONENT
+        && TRAINER_BATTLE_PARAM.opponentA == CHAMPIONS_MULTI_MEGA_TRAINER;
+}
+
 // Returns whether a trainer has used a gimmick during a battle.
 bool32 HasTrainerUsedGimmick(enum BattlerId battler, enum Gimmick gimmick)
 {
+    // Pokémon Emerald Champions: Cynthia at the top of the Champions' Hall may Mega Evolve every Pokémon that can.
+    if (gimmick == GIMMICK_MEGA && IsChampionsMultiMegaTrainer(battler))
+        return FALSE;
+
     if (IsDoubleBattle() && (IsPartnerMonFromSameTrainer(battler) || (gimmick == GIMMICK_DYNAMAX)))
     {
         enum BattlerId partner = GetPartnerBattler(battler);

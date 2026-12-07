@@ -3918,5 +3918,181 @@
    "TRAINER_MYLES"
   ],
   "notes": "Guards the Blazikenite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Kanto Hall",
+  "trainer": "Leader Erika",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_AIDAN"
+  ],
+  "notes": "IDEA: Erika's garden puts you to sleep and drains you. Sun boosts her Chlorophyll sweepers. TRAP: Amoonguss's Spore and Regenerator; Kartana's Focus Sash and Beast Boost; Hisuian Lilligant's Victory Dance in the sun; Mega Venusaur's Thick Fat shrugs off Fire and Ice."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Kanto Hall",
+  "trainer": "Leader Sabrina",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DONNY"
+  ],
+  "notes": "IDEA: mind games. Mr. Mime puts up both screens, then Psychic sweepers set up behind them. TRAP: Espeon's Magic Bounce sends your status moves back; Mega Alakazam's Trace copies your ability."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Kanto Hall",
+  "trainer": "Leader Giovanni",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_HENRY"
+  ],
+  "notes": "IDEA: Ground-type bruisers with Team Rocket's dirty tricks. TRAP: Persian's Fake Out and Hypnosis; Rhyperior's Weakness Policy; Mega Kangaskhan's Parental Bond hits twice. Clearing the Kanto Hall gives a choice of Articuno, Zapdos, Moltres (level 90)."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Johto Hall",
+  "trainer": "Leader Whitney",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JONAH"
+  ],
+  "notes": "IDEA: Whitney's infamous Miltank. Defense Curl doubles Rollout, which grows every turn, and Milk Drink heals it. TRAP: break the Rollout chain with Protect or a switch; Ursaluna's Guts; Farigiraf's Armor Tail blocks priority."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Johto Hall",
+  "trainer": "Leader Clair",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ROGER"
+  ],
+  "notes": "IDEA: dragons that Dragon Dance and outspeed. TRAP: Dragonite's Multiscale; Mega Gyarados's Mold Breaker; Kingdra's Dragon Dance with Life Orb."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Johto Hall",
+  "trainer": "Leader Morty",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ALEXA"
+  ],
+  "notes": "IDEA: ghosts that trap and haunt. TRAP: Mega Gengar's Shadow Tag with Perish Song: you can't switch, and in three turns it's over; Spiritomb's Will-O-Wisp; Gholdengo's Good as Gold blocks your status moves. Clearing the Johto Hall gives a choice of Raikou, Entei, Suicune (level 90)."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Sinnoh Hall",
+  "trainer": "Leader Volkner",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CARLEE"
+  ],
+  "notes": "IDEA: fast Electric pressure that never stops attacking. TRAP: Electivire's Motor Drive eats your Electric moves; Mega Manectric's Intimidate; Rotom-Wash's Volt Switch keeps the pressure on."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Sinnoh Hall",
+  "trainer": "Leader Fantina",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_HARRISON"
+  ],
+  "notes": "IDEA: flashy ghosts that burn and set up. TRAP: Mega Banette's Prankster Will-O-Wisp goes first; Polteageist's Shell Smash with a White Herb; Aegislash's King's Shield drops your Attack."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Sinnoh Hall",
+  "trainer": "Leader Gardenia",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CLARENCE"
+  ],
+  "notes": "IDEA: a garden in Grassy Terrain. Rillaboom's Grassy Surge powers Grassy Glide, which goes first in the terrain. TRAP: Grassy Glide priority; Torterra's Shell Smash; Ferrothorn's Iron Barbs and Spikes. Clearing the Sinnoh Hall gives a choice of Heatran, Cresselia, Azelf (level 90)."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Unova Kalos Hall",
+  "trainer": "Leader Elesa",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_REED"
+  ],
+  "notes": "IDEA: speed control and Volt Switch chains. Galvantula lays Sticky Web, Emolga paralyzes, and everything pivots. TRAP: Sticky Web slows your whole team; Zebstrika's Sap Sipper; Eelektross's Levitate dodges Ground."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Unova Kalos Hall",
+  "trainer": "Leader Roxie",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TISHA"
+  ],
+  "notes": "IDEA: poison punk rock. Glimmora's Toxic Debris spreads Toxic Spikes, then Toxtricity's Punk Rock blasts sound moves. TRAP: Salazzle's Corrosion poisons Steel and Poison types; Scolipede's Speed Boost; Mega Beedrill's Adaptability."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Unova Kalos Hall",
+  "trainer": "Leader Valerie",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SANTIAGO"
+  ],
+  "notes": "IDEA: Fairy elegance. Klefki's Prankster screens shield Mimikyu and Sylveon while they set up. TRAP: Mimikyu's Disguise takes one free hit; Hatterene's Magic Bounce; Sylveon's Pixilate Hyper Voice with Choice Specs. Clearing the Unova Kalos Hall gives a choice of Tornadus, Thundurus, Landorus (level 90)."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Galar Paldea",
+  "trainer": "Leader Raihan",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_RICHARD"
+  ],
+  "notes": "IDEA: weather dragons. Gigalith starts a sandstorm, Torkoal swaps in the sun, and Mega Garchomp's Sand Force cashes in. TRAP: Sandaconda's Sand Spit restarts the sand when hit; Duraludon's Stalwart ignores redirection; Flygon's Choice Scarf."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Galar Paldea",
+  "trainer": "Leader Piers",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SUSIE"
+  ],
+  "notes": "IDEA: Dark-type spite. Grimmsnarl's Prankster screens, then Obstagoon blocks with Obstruct and punishes. TRAP: Malamar's Contrary Superpower raises its stats; Scrafty's Intimidate and Fake Out; Obstagoon's Guts with a Flame Orb."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Galar Paldea",
+  "trainer": "Leader Iono",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DARCY"
+  ],
+  "notes": "IDEA: electric chaos. Pincurchin's Electric Surge powers everything, Kilowattrel sets Tailwind, and Bellibolt's Electromorphosis charges up when hit. TRAP: Electric Terrain boosts every Electric move; Mismagius's Nasty Plot; Hisuian Electrode's Aftermath. Clearing the Galar Paldea gives a choice of Chi-Yu, Chien-Pao, Ting-Lu, Wo-Chien (level 90)."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Champions' Peak",
+  "trainer": "Champion Cynthia",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JONATHAN"
+  ],
+  "notes": "FINAL BOSS. IDEA: Cynthia's legendary team at its strongest, and in this one battle she may Mega Evolve more than once. TRAP: Mega Garchomp and Mega Lucario both Mega Evolve; Spiritomb's Will-O-Wisp; Giratina's Shadow Force; Milotic's Competitive. Clearing the Champions' Peak gives a choice of Dialga, Palkia, Giratina (level 90)."
  }
 ]

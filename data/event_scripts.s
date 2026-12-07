@@ -348,6 +348,23 @@ gStdScripts_End::
 	.include "data/maps/SootopolisCity_LotadAndSeedotHouse/scripts.inc"
 	.include "data/maps/SootopolisCity_MysteryEventsHouse_1F/scripts.inc"
 	.include "data/maps/SootopolisCity_MysteryEventsHouse_B1F/scripts.inc"
+	.include "data/maps/ChampionsHall_Gate/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Erika/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Sabrina/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Giovanni/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Whitney/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Clair/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Morty/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Volkner/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Fantina/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Gardenia/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Elesa/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Roxie/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Valerie/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Raihan/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Piers/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Iono/scripts.inc" @ Pokémon Emerald Champions
+	.include "data/maps/ChampionsHall_Cynthia/scripts.inc" @ Pokémon Emerald Champions
 	.include "data/maps/EverGrandeCity_SidneysRoom/scripts.inc"
 	.include "data/maps/EverGrandeCity_PhoebesRoom/scripts.inc"
 	.include "data/maps/EverGrandeCity_GlaciasRoom/scripts.inc"
@@ -1751,6 +1768,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/honey_trees.inc" @ Pokémon Emerald Champions
 	.include "data/scripts/mega_guards.inc" @ Pokémon Emerald Champions
 	.include "data/scripts/southern_sea.inc" @ Pokémon Emerald Champions
+	.include "data/scripts/champions_hall.inc" @ Pokémon Emerald Champions
 	.include "data/scripts/pokemon_center_services.inc" @ Pokémon Emerald Champions
 	.include "data/scripts/item_exchange.inc" @ Pokémon Emerald Champions
 	.include "data/scripts/playtest.inc" @ Pokémon Emerald Champions

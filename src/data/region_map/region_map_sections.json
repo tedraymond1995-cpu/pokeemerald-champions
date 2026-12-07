@@ -1662,6 +1662,62 @@
       "y": 9,
       "width": 1,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_CHAMPIONS_GATE",
+      "name": "CHAMPIONS GATE",
+      "x": 27,
+      "y": 8,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_KANTO_HALL",
+      "name": "KANTO HALL",
+      "x": 27,
+      "y": 8,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_JOHTO_HALL",
+      "name": "JOHTO HALL",
+      "x": 27,
+      "y": 8,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_SINNOH_HALL",
+      "name": "SINNOH HALL",
+      "x": 27,
+      "y": 8,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_UNOVA_KALOS_HALL",
+      "name": "UNOVA KALOS HALL",
+      "x": 27,
+      "y": 8,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_GALAR_PALDEA_HALL",
+      "name": "GALAR PALDEA",
+      "x": 27,
+      "y": 8,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_CHAMPIONS_PEAK",
+      "name": "CHAMPIONS' PEAK",
+      "x": 27,
+      "y": 8,
+      "width": 1,
+      "height": 1
     }
   ]
 }

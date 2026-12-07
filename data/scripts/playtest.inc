@@ -112,8 +112,10 @@ Playtest_EventScript_Setup::
 	setflag FLAG_DEFEATED_MOSSDEEP_GYM
 	setflag FLAG_DEFEATED_SOOTOPOLIS_GYM
 
-	@ Every trainer counts as beaten.
+	@ Every trainer counts as beaten (except the Champions' Hall leaders), and the game counts as cleared
+	@ so the Champions' Hall attendant in the League lobby lets you in.
 	special Playtest_DefeatAllTrainers
+	setflag FLAG_SYS_GAME_CLEAR
 
 	@ Every town and city can be flown to.
 	setflag FLAG_VISITED_LITTLEROOT_TOWN
