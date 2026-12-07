@@ -1,0 +1,3922 @@
+[
+ {
+  "split": "1 - Aqua Grunt",
+  "location": "Route 103",
+  "trainer": "Rival (you picked Squirtle)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MAY_ROUTE_103_MUDKIP",
+   "TRAINER_BRENDAN_ROUTE_103_MUDKIP"
+  ],
+  "notes": "The gentle opener. The rival leads with the starter that beats yours; its second Pokémon beats your Oldale gift."
+ },
+ {
+  "split": "1 - Aqua Grunt",
+  "location": "Route 103",
+  "trainer": "Rival (you picked Charmander)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MAY_ROUTE_103_TORCHIC",
+   "TRAINER_BRENDAN_ROUTE_103_TORCHIC"
+  ],
+  "notes": "The gentle opener. The rival leads with the starter that beats yours; its second Pokémon beats your Oldale gift."
+ },
+ {
+  "split": "1 - Aqua Grunt",
+  "location": "Route 103",
+  "trainer": "Rival (you picked Bulbasaur)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MAY_ROUTE_103_TREECKO",
+   "TRAINER_BRENDAN_ROUTE_103_TREECKO"
+  ],
+  "notes": "The gentle opener. The rival leads with the starter that beats yours; its second Pokémon beats your Oldale gift."
+ },
+ {
+  "split": "1 - Aqua Grunt",
+  "location": "Route 102",
+  "trainer": "Youngster Calvin",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CALVIN_1"
+  ],
+  "notes": "IDEA: weaken you, then hit. Shinx's Intimidate on entry plus Leer stacks fast. TRAP: keep attacking physically and your damage halves; switch out to reset the drops, or bring a special attacker. Poochyena's Bite is Dark: Psychic Pokémon take double damage."
+ },
+ {
+  "split": "1 - Aqua Grunt",
+  "location": "Route 102",
+  "trainer": "Bug Catcher Rick",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_RICK"
+  ],
+  "notes": "Guards the berry patch. IDEA: Sturdy and Protect: it survives your one big hit and stalls a turn. TRAP: a hit that would knock it out from full HP leaves it at 1 HP. Grubbin's Bug Bite eats your berry; String Shot drops your Speed."
+ },
+ {
+  "split": "1 - Aqua Grunt",
+  "location": "Route 102",
+  "trainer": "Youngster Allen",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ALLEN"
+  ],
+  "notes": "IDEA: speed control. Mareep paralyzes you or drops your Speed, then the team outspeeds. TRAP: Static paralyzes contact attackers; Unburden Nickit doubles its Speed after its berry, and Beat Up breaks a Focus Sash or Sturdy."
+ },
+ {
+  "split": "1 - Aqua Grunt",
+  "location": "Route 104",
+  "trainer": "Youngster Billy",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BILLY"
+  ],
+  "notes": "IDEA: Stamina wall. Mudbray's Defense rises with every hit it takes. TRAP: physical attackers get walled; Starly's Quick Attack picks off weakened Pokémon; Bulldoze drops your Speed."
+ },
+ {
+  "split": "1 - Aqua Grunt",
+  "location": "Route 104",
+  "trainer": "Fisherman Darian",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DARIAN"
+  ],
+  "notes": "IDEA: guaranteed crits. Focus Energy plus the Scope Lens means every hit after it crits, and Sniper makes crits 2.25x. TRAP: don't give it a free Focus Energy turn. Chinchou's Volt Absorb heals from Electric moves."
+ },
+ {
+  "split": "1 - Aqua Grunt",
+  "location": "Route 104",
+  "trainer": "Lass Tiana",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TIANA"
+  ],
+  "notes": "Guards the south berry patch. IDEA: Fairy pressure plus paralysis. TRAP: Stun Spore from a fast Cutiefly; Fidough's Baby-Doll Eyes has priority."
+ },
+ {
+  "split": "1 - Aqua Grunt",
+  "location": "Route 104",
+  "trainer": "Lady Cindy",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CINDY_1"
+  ],
+  "notes": "Last fight before the woods. IDEA: a long, bulky fight. Skwovet's Stuff Cheeks gives +2 Defense and heals. TRAP: Pawmi's Nuzzle always paralyzes; Lechonk's Mud Shot drops your Speed."
+ },
+ {
+  "split": "1 - Aqua Grunt",
+  "location": "Petalburg Woods",
+  "trainer": "Aqua Grunt",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_PETALBURG_WOODS"
+  ],
+  "notes": "First boss (cap 12). IDEA: an ambush. TRAP: Carvanha's Rough Skin and Aqua Jet; Croagunk's Fake Out, Salac Berry and Belch; Exeggcute stalls with Leech Seed and Stun Spore."
+ },
+ {
+  "split": "2 - Museum",
+  "location": "Route 109",
+  "trainer": "Tuber Chandler",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CHANDLER"
+  ],
+  "notes": "IDEA: Huge Power babies. TRAP: Huge Power doubles their Attack; Defense Curl doubles Rollout."
+ },
+ {
+  "split": "2 - Museum",
+  "location": "Route 109",
+  "trainer": "Tuber Lola",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LOLA_1"
+  ],
+  "notes": "IDEA: snowball. TRAP: Defense Curl then Ice Ball doubles every turn; switch out to break the chain. Psyduck's Disable."
+ },
+ {
+  "split": "2 - Museum",
+  "location": "Route 109",
+  "trainer": "Sailor Huey",
+  "role": "Mandatory",
+  "battle": "Double (with Edmond)",
+  "ids": [
+   "TRAINER_HUEY"
+  ],
+  "notes": "IDEA: Fake Out pair. TRAP: Fake Out stops one of your Pokémon while both foes aim at the other."
+ },
+ {
+  "split": "2 - Museum",
+  "location": "Route 109",
+  "trainer": "Sailor Edmond",
+  "role": "Mandatory",
+  "battle": "Double (with Huey)",
+  "ids": [
+   "TRAINER_EDMOND"
+  ],
+  "notes": "Air Cutter hits both of your Pokémon."
+ },
+ {
+  "split": "2 - Museum",
+  "location": "Route 109",
+  "trainer": "Tuber Ricky",
+  "role": "Mandatory",
+  "battle": "Single (double with Hailey if you step on (22,7))",
+  "ids": [
+   "TRAINER_RICKY_1"
+  ],
+  "notes": "IDEA: speedsters. TRAP: two priority moves; Pursuit hits harder if you switch."
+ },
+ {
+  "split": "2 - Museum",
+  "location": "Route 109",
+  "trainer": "Tuber Hailey",
+  "role": "Mandatory",
+  "battle": "Single (double with Ricky if you step on (22,7))",
+  "ids": [
+   "TRAINER_HAILEY"
+  ],
+  "notes": "TRAP: Disable locks your best move."
+ },
+ {
+  "split": "2 - Museum",
+  "location": "Slateport Museum",
+  "trainer": "Aqua Grunt #1",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MUSEUM_1"
+  ],
+  "notes": "Back to back with Grunt #2 (no healing). IDEA: a fast rush. TRAP: Speed Boost Carvanha; Prankster Taunt shuts off your setup move."
+ },
+ {
+  "split": "2 - Museum",
+  "location": "Slateport Museum",
+  "trainer": "Aqua Grunt #2",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MUSEUM_2"
+  ],
+  "notes": "Right after Grunt #1. IDEA: a grind for whatever HP you have left. TRAP: Defense Curl Rollout; Merciless Mareanie crits poisoned targets; Hex doubles on statused Pokémon."
+ },
+ {
+  "split": "3 - Brawly",
+  "location": "Route 106",
+  "trainer": "Fisherman Elliot",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ELLIOT_1"
+  ],
+  "notes": "IDEA: carp trap. TRAP: Flail is huge when Magikarp is nearly fainted. Tentacool's Acid Spray drops your Sp. Def by 2."
+ },
+ {
+  "split": "3 - Brawly",
+  "location": "Route 106",
+  "trainer": "Fisherman Ned",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_NED"
+  ],
+  "notes": "IDEA: one big fish. TRAP: Intimidate on entry; Pin Missile breaks a Focus Sash; Spikes."
+ },
+ {
+  "split": "3 - Brawly",
+  "location": "Granite Cave 1F",
+  "trainer": "Hiker Silas",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SILAS"
+  ],
+  "notes": "IDEA: sandstorm (8 turns with the Smooth Rock). TRAP: Yawn; Rock Tomb drops your Speed; Sand Rush doubles Sandshrew's and Drilbur's Speed."
+ },
+ {
+  "split": "3 - Brawly",
+  "location": "Dewford Gym",
+  "trainer": "Sailor Brenden",
+  "role": "Mandatory",
+  "battle": "Double (with Lilith)",
+  "ids": [
+   "TRAINER_BRENDEN"
+  ],
+  "notes": "IDEA: priority. TRAP: Iron Fist Mach Punch picks off weakened Pokémon."
+ },
+ {
+  "split": "3 - Brawly",
+  "location": "Dewford Gym",
+  "trainer": "Battle Girl Lilith",
+  "role": "Mandatory",
+  "battle": "Double (with Brenden)",
+  "ids": [
+   "TRAINER_LILITH"
+  ],
+  "notes": "TRAP: Feint goes through Protect; Prankster Copycat goes first."
+ },
+ {
+  "split": "3 - Brawly",
+  "location": "Dewford Gym",
+  "trainer": "Battle Girl Laura",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LAURA"
+  ],
+  "notes": "IDEA: Defiant. TRAP: lowering any of its stats raises its Attack by 2."
+ },
+ {
+  "split": "3 - Brawly",
+  "location": "Dewford Gym",
+  "trainer": "Black Belt Cristian",
+  "role": "Mandatory",
+  "battle": "Double (with Takao)",
+  "ids": [
+   "TRAINER_CRISTIAN"
+  ],
+  "notes": "IDEA: Fake Out plus Intimidate. TRAP: Fake Out on the first turn while Scraggy sets up."
+ },
+ {
+  "split": "3 - Brawly",
+  "location": "Dewford Gym",
+  "trainer": "Black Belt Takao",
+  "role": "Mandatory",
+  "battle": "Double (with Cristian)",
+  "ids": [
+   "TRAINER_TAKAO"
+  ],
+  "notes": "Scraggy is Dark/Fighting: Psychic moves do nothing; Intimidate cuts your Attack."
+ },
+ {
+  "split": "3 - Brawly",
+  "location": "Dewford Gym",
+  "trainer": "Battle Girl Jocelyn",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JOCELYN"
+  ],
+  "notes": "TRAP: Dry Skin heals from Water moves; Sucker Punch hits first when you attack."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Petalburg Woods",
+  "trainer": "Bug Catcher James",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JAMES_1"
+  ],
+  "notes": "Idea: Speed Boost Ninjask passes its boosts on. TRAP: Baton Pass into Shedinja, whose Wonder Guard blocks everything that isn't super effective; bring a Fire, Flying, Rock, Ghost or Dark move, or poison or burn it."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Route 104",
+  "trainer": "Bug Catcher Lyle",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LYLE"
+  ],
+  "notes": "Optional, guards the north-west berry patch. Idea: his Wurmple grew up. TRAP: Dustox stalls with Toxic and Protect."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Route 104",
+  "trainer": "Rich Boy Winston",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WINSTON_1"
+  ],
+  "notes": "Idea: Technician Persian makes every weak move hit hard, Fake Out first. TRAP: Granbull's Intimidate, and Fire Fang for your Grass, Bug and Steel types. His bag Full Restore is gone."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Route 104",
+  "trainer": "Twins Gina & Mia",
+  "role": "Mandatory",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_GINA_AND_MIA_1"
+  ],
+  "notes": "The true double on the bridge. Idea: Plus and Minus power each other's special moves, with Helping Hand on top. TRAP: Nuzzle paralyzes; Pachirisu's Follow Me pulls your attacks away. A Ground type ignores most of this team."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Route 104",
+  "trainer": "Lass Haley",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_HALEY_1"
+  ],
+  "notes": "Idea: two sleepers. TRAP: Competitive Jigglypuff gets +2 Special Attack if you lower one of its stats (Intimidate too)."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Route 104",
+  "trainer": "Fisherman Ivan",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_IVAN"
+  ],
+  "notes": "Optional, guards the north-east berry patch. Idea: Flail Magikarp. TRAP: the third one already evolved into an Intimidate Gyarados."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Rustboro Gym",
+  "trainer": "Youngster Josh",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JOSH"
+  ],
+  "notes": "Idea: hazards and walls. TRAP: Steam Engine Rolycoly gets +6 Speed when a Fire or Water move hits it."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Rustboro Gym",
+  "trainer": "Youngster Tommy",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TOMMY"
+  ],
+  "notes": "Idea: pups that hit first. TRAP: Bonsly's Sucker Punch hits before your attack."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Rustboro Gym",
+  "trainer": "Hiker Marc",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MARC"
+  ],
+  "notes": "Idea: one Shell Smash. TRAP: Sturdy Dwebble survives any one hit at 1 HP, then Shell Smashes (White Herb removes the defense drop); multi-hit moves break Sturdy."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Route 116",
+  "trainer": "Rival (you picked Squirtle)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MAY_RUSTBORO_MUDKIP",
+   "TRAINER_BRENDAN_RUSTBORO_MUDKIP"
+  ],
+  "notes": "On Route 116 in front of Rusturf Tunnel, after Roxanne. Idea: the rival still counters both of your first starters. TRAP: Staravia's Intimidate; Kirlia's Trace copies your ability."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Route 116",
+  "trainer": "Rival (you picked Charmander)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MAY_RUSTBORO_TORCHIC",
+   "TRAINER_BRENDAN_RUSTBORO_TORCHIC"
+  ],
+  "notes": "On Route 116 in front of Rusturf Tunnel, after Roxanne. Idea: the rival still counters both of your first starters. TRAP: Staravia's Intimidate; Kirlia's Trace copies your ability."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Route 116",
+  "trainer": "Rival (you picked Bulbasaur)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MAY_RUSTBORO_TREECKO",
+   "TRAINER_BRENDAN_RUSTBORO_TREECKO"
+  ],
+  "notes": "On Route 116 in front of Rusturf Tunnel, after Roxanne. Idea: the rival still counters both of your first starters. TRAP: Staravia's Intimidate; Kirlia's Trace copies your ability."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 116",
+  "trainer": "Youngster Joey",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JOEY"
+  ],
+  "notes": "Idea: the Fighting road's first test. TRAP: No Guard Machoke's Dynamic Punch never misses and always confuses; Tyrogue opens with Fake Out."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 116",
+  "trainer": "Bug Catcher Jose",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JOSE"
+  ],
+  "notes": "Idea: bugs that punch. TRAP: Iron Fist Ledian carries Ice, Thunder and Mach Punch, so a Flying or Rock type that walks in for the Bug weakness gets hit back."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 116",
+  "trainer": "Hiker Clark",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CLARK"
+  ],
+  "notes": "Idea: rocks and walls. TRAP: Sturdy Onix survives one hit to set Stealth Rock; Rock Head Lairon uses Head Smash with no recoil."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 116",
+  "trainer": "School Kid Karen",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KAREN_1"
+  ],
+  "notes": "Idea: sleep, then punch. TRAP: Breloom's Spore always puts you to sleep (Grass types and Overcoat are immune); Technician Mach Punch picks off weakened Pokémon."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 116",
+  "trainer": "Youngster Johnson",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JOHNSON"
+  ],
+  "notes": "Idea: hit first. TRAP: Nuzleaf's Fake Out and Sucker Punch both go before you; Lopunny's High Jump Kick hurts it if it misses, so Protect or a Ghost type punishes it."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 116",
+  "trainer": "Hiker Devan",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DEVAN"
+  ],
+  "notes": "Last trainer before the tunnel. Idea: a preview of what beats Wattson. TRAP: Lightning Rod Rhyhorn soaks up Electric moves and gains Sp. Atk; Golett is immune to Normal and Fighting moves."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 116",
+  "trainer": "Lass Janice",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JANICE"
+  ],
+  "notes": "Optional. Idea: cute but dangerous. TRAP: Mawile's Intimidate and Sucker Punch; Clefairy's Thunder Wave slows your sweeper."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 116",
+  "trainer": "School Kid Jerry",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JERRY_1"
+  ],
+  "notes": "Optional. Idea: mind games. TRAP: Magic Bounce Natu sends your status moves and hazards back at you; Magic Guard Kadabra takes no poison or burn damage."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 116",
+  "trainer": "Lady Sarah",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SARAH"
+  ],
+  "notes": "Optional. Idea: flinches. TRAP: Serene Grace Togetic flinches you with Air Slash six times in ten when it is faster."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 116",
+  "trainer": "Rich Boy Dawson",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DAWSON"
+  ],
+  "notes": "Optional. Idea: snowball. TRAP: Moxie Mightyena gets +1 Attack for every Pokémon it knocks out; Thick Fat Purugly halves Fire and Ice damage."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Rusturf Tunnel",
+  "trainer": "Hiker Mike",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MIKE_2"
+  ],
+  "notes": "Idea: the cave bites back. TRAP: Sturdy Graveler survives any one hit and then Explodes; Thick Club Cubone's Bonemerang hits twice, breaking your Focus Sash or Sturdy."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 117",
+  "trainer": "Triathlete Dylan",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DYLAN_1"
+  ],
+  "notes": "Idea: raw speed. TRAP: Flash Fire Rapidash gets stronger from your Fire moves; Dodrio's Jump Kick hits Rock and Steel types."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 117",
+  "trainer": "Triathlete Maria",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MARIA_1"
+  ],
+  "notes": "Idea: status backfires. TRAP: Guts Swellow burns itself with its Flame Orb and then Facade hits hard; Sap Sipper Zebstrika gains Attack from your Grass moves."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 117",
+  "trainer": "Pkmn Breeder Lydia",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LYDIA_1"
+  ],
+  "notes": "Idea: unevolved but loaded. TRAP: Eviolite Chansey is almost impossible to hurt with special moves and Seismic Toss always does 27; Pikachu's Light Ball doubles its Attack and Sp. Atk."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 117",
+  "trainer": "Pkmn Breeder Isaac",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ISAAC_1"
+  ],
+  "notes": "Idea: copies and tricks. TRAP: Smeargle's Spore and Sticky Web; Imposter Ditto turns into your Pokémon, boosts included, so don't set up into it."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 117",
+  "trainer": "Bug Maniac Derek",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DEREK"
+  ],
+  "notes": "Optional. Idea: one Quiver Dance. TRAP: Tinted Lens Venomoth hits hard even into resistances; Intimidate Masquerain."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 117",
+  "trainer": "Sr. and Jr. Anna & Meg",
+  "role": "Optional",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_ANNA_AND_MEG_1"
+  ],
+  "notes": "Optional double. Idea: Follow Me shields a Belly Drum. TRAP: Clefairy pulls your attacks while Linoone Belly Drums; Gluttony eats its Sitrus Berry right away at half HP, and then Extreme Speed hits first."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 117",
+  "trainer": "Psychic Brandi",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRANDI"
+  ],
+  "notes": "Optional. Idea: you can't leave. TRAP: Shadow Tag Gothorita stops you from switching out; Thick Fat Grumpig."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 117",
+  "trainer": "Battle Girl Aisha",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_AISHA"
+  ],
+  "notes": "Optional. Idea: kicks. TRAP: Reckless High Jump Kick from Hitmonlee; Regenerator Mienfoo heals when it U-turns out."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Route 117",
+  "trainer": "Triathlete Melina",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MELINA"
+  ],
+  "notes": "Optional. Idea: priority birds. TRAP: Gale Wings Fletchinder's Flying moves go first while it is at full HP."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Mauville Gym",
+  "trainer": "Guitarist Shawn",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SHAWN"
+  ],
+  "notes": "Idea: the gym goes out with a bang. TRAP: Electrode Explodes when low; Levitate Rotom is immune to Ground moves."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Mauville Gym",
+  "trainer": "Battle Girl Vivian",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_VIVIAN"
+  ],
+  "notes": "Idea: Fighting in an Electric gym. TRAP: Pure Power doubles Medicham's Attack; Electabuzz carries Ice and Fire Punch for Ground and Grass types."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Mauville Gym",
+  "trainer": "Youngster Ben",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BEN"
+  ],
+  "notes": "Idea: dogs and fangs. TRAP: Dedenne's Super Fang always takes half your HP; Strong Jaw Boltund's fangs carry Fire and Psychic coverage."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Mauville Gym",
+  "trainer": "Guitarist Kirk",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KIRK"
+  ],
+  "notes": "Idea: no weak spot. TRAP: Levitate Eelektrik has no weakness at all; Iron Fist Pawmo's Mach Punch picks off weakened Pokémon."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Mauville Gym",
+  "trainer": "Bug Maniac Angelo",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ANGELO"
+  ],
+  "notes": "Idea: a Prankster battery. TRAP: Prankster Volbeat's Thunder Wave and Encore go first; Battery Charjabug."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Triathlete Jasmine",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JASMINE"
+  ],
+  "notes": "Idea: hit and run. TRAP: U-turn Ninjask switches out before you can hit back; Sheer Force Sawk's moves skip your Rocky Helmet and Life Orb has no recoil."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Triathlete Anthony",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ANTHONY"
+  ],
+  "notes": "Idea: Speed Boost. TRAP: Speed Boost Yanmega gets faster every turn; Protect on turn one makes it faster for free."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Triathlete Abigail",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ABIGAIL_1"
+  ],
+  "notes": "Idea: Water Absorb wall. TRAP: Water Absorb Lanturn heals from your Water moves; Volt Absorb Jolteon heals from Electric ones."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Triathlete Benjamin",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BENJAMIN_1"
+  ],
+  "notes": "Idea: priority wall. TRAP: Bullet Punch Scizor's Technician makes priority hurt; Quick Claw Linoone may move first anyway."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Psychic Edward",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_EDWARD"
+  ],
+  "notes": "Idea: Trick Room. TRAP: Slowbro sets Trick Room, so your fastest Pokémon move last for five turns; Duosion hits hard under it."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Psychic Jaclyn",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JACLYN"
+  ],
+  "notes": "Idea: screens. TRAP: Light Clay Meowstic's Prankster screens last eight turns; Espeon hits through them with Magic Bounce sending back your status."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Collector Edwin",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_EDWIN_1"
+  ],
+  "notes": "Optional; guards the Cycling Road's item. Idea: rare finds. TRAP: Imposter Ditto copies your lead; Shuckle's Sticky Web and Toxic wear you down."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Fisherman Dale",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DALE"
+  ],
+  "notes": "Idea: rain fishing. TRAP: Pelipper's Drizzle starts rain; Swift Swim Kingdra doubles its Speed in it."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Triathlete Jacob",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JACOB"
+  ],
+  "notes": "Idea: Fake Out pressure. TRAP: Ambipom's Technician Fake Out; Choice Scarf Talonflame's Brave Bird outspeeds and hits hard."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Youngster Timmy",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TIMMY"
+  ],
+  "notes": "SPOOK TRAINER (the owner, 6 Dec 2026: now and then a random trainer as hard as a boss, with innocent-looking Pokemon). Idea: a kid's favorite cuties, built like a boss team. TRAP: Smeargle's Spore and Sticky Web lead; Choice Scarf Ditto copies your best Pokemon; Wobbuffet's Shadow Tag traps you into Encore and Counter; Linoone and Huge Power Marill Belly Drum into priority. Deathless line: a Grass or Sleep-proof lead for Smeargle, and kill Wobbuffet with a Ghost type or set up behind a Substitute."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Pokefan Isabel",
+  "role": "Optional",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_ISABEL_1"
+  ],
+  "notes": "Optional: Isabel and Kaleb guard the Rare Candy in the pocket south of the Trick House; two doubles in a row. Idea: Plus and Minus. TRAP: Minun's Helping Hand powers up Plusle's Nasty Plot Thunderbolt."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Pokefan Kaleb",
+  "role": "Optional",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_KALEB"
+  ],
+  "notes": "Idea: friends forever. TRAP: Follow Me Clefable pulls your attacks while Pachirisu's Super Fang halves your HP; Clefable's Magic Guard ignores poison."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Triathlete Alyssa",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ALYSSA"
+  ],
+  "notes": "Idea: hail of blows. TRAP: Skill Link Cinccino's Tail Slap hits five times and breaks Sashes and Sturdy."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Guitarist Joseph",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JOSEPH"
+  ],
+  "notes": "Idea: sound. TRAP: Punk Rock Toxtricity's Boomburst; Exploud's Scrappy Hyper Voice hits Ghost types."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Rival (you picked Bulbasaur)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRENDAN_ROUTE_110_TREECKO",
+   "TRAINER_MAY_ROUTE_110_TREECKO"
+  ],
+  "notes": "Idea: the rival has caught up. TRAP: Staraptor's Intimidate; Kirlia's Trace; Pignite's Flame Charge raises its Speed."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Rival (you picked Charmander)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRENDAN_ROUTE_110_TORCHIC",
+   "TRAINER_MAY_ROUTE_110_TORCHIC"
+  ],
+  "notes": "Idea: the rival has caught up. TRAP: Staraptor's Intimidate; Kirlia's Trace; Combusken's Bulk Up."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 110",
+  "trainer": "Rival (you picked Squirtle)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRENDAN_ROUTE_110_MUDKIP",
+   "TRAINER_MAY_ROUTE_110_MUDKIP"
+  ],
+  "notes": "Idea: the rival has caught up. TRAP: Staraptor's Intimidate; Kirlia's Trace; Servine's Coil."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 103",
+  "trainer": "Aroma Lady Daisy",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DAISY"
+  ],
+  "notes": "Idea: sleep powder. TRAP: Vileplume's Effect Spore can put you to sleep on contact; Lilligant's Quiver Dance."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 103",
+  "trainer": "Twins Amy & Liv",
+  "role": "Mandatory",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_AMY_AND_LIV_1"
+  ],
+  "notes": "Idea: twin power. TRAP: Volbeat's Prankster Tailwind doubles its partner's Speed; Illumise redirects with Follow Me."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 103",
+  "trainer": "Fisherman Andrew",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ANDREW"
+  ],
+  "notes": "Guards the east rock. Idea: the big catch. TRAP: Gyarados's Dragon Dance; Moxie means each KO raises its Attack."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 103",
+  "trainer": "Pokefan Miguel",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MIGUEL_1"
+  ],
+  "notes": "Idea: cute bulk. TRAP: Audino's Regenerator; Wigglytuff's Competitive punishes Intimidate."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 103",
+  "trainer": "Black Belt Rhett",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_RHETT"
+  ],
+  "notes": "Idea: guard and punch. TRAP: Hitmontop's Intimidate and Fake Out; Iron Fist Hitmonchan's punches hit harder."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 103",
+  "trainer": "Guitarist Marcos",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MARCOS"
+  ],
+  "notes": "Idea: noise. TRAP: Noivern's Infiltrator ignores your screens and Substitute; Loudred's Soundproof blocks your sound moves."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 103",
+  "trainer": "Swimmer Isabelle",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ISABELLE"
+  ],
+  "notes": "Optional: battles only when talked to. Idea: swimmers' race. TRAP: Floatzel's Water Veil stops burns; Aqua Jet."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 103",
+  "trainer": "Swimmer Pete",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_PETE"
+  ],
+  "notes": "Optional: battles only when talked to. Idea: jellyfish. TRAP: Tentacruel's Toxic Spikes; Liquid Ooze hurts your drain moves."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 118",
+  "trainer": "Aroma Lady Rose",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ROSE_1"
+  ],
+  "notes": "Idea: bloom. TRAP: Whimsicott's Prankster Leech Seed and Encore; Roserade's Toxic Spikes."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 118",
+  "trainer": "Fisherman Wade",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WADE"
+  ],
+  "notes": "Idea: deep water. TRAP: Huntail's Shell Smash; Relicanth's Rock Head Head Smash has no recoil."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 118",
+  "trainer": "Guitarist Dalton",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DALTON_1"
+  ],
+  "notes": "Idea: electric guitar. TRAP: Ampharos's Thunder Wave; Electabuzz's Motor Drive feeds on your Electric moves."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Route 118",
+  "trainer": "Youngster Deandre",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DEANDRE"
+  ],
+  "notes": "Idea: the dark gang that lives here. TRAP: Zoroark's Illusion looks like another Pokémon; Mightyena's Moxie."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Petalburg Gym",
+  "trainer": "Cooltrainer Randall (Speed Room)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_RANDALL"
+  ],
+  "notes": "Idea: Speed Room. TRAP: Persian's Technician Fake Out; Swellow's Guts with a Flame Orb."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Petalburg Gym",
+  "trainer": "Cooltrainer Mary (Accuracy Room)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MARY"
+  ],
+  "notes": "Idea: Accuracy Room. TRAP: Noctowl's Tinted Lens Hypnosis with a Wide Lens; Dodrio's Tri Attack."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Petalburg Gym",
+  "trainer": "Cooltrainer Parker (Confusion Room)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_PARKER"
+  ],
+  "notes": "Idea: Confusion Room. TRAP: Contrary Spinda's Superpower raises its Attack instead of lowering it; Girafarig's Sap Sipper eats your Grass moves."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Petalburg Gym",
+  "trainer": "Cooltrainer Alexia (Defense Room)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ALEXIA"
+  ],
+  "notes": "Idea: Defense Room. TRAP: Fluffy Dubwool's Cotton Guard into Body Press; Lickilicky's Own Tempo."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Petalburg Gym",
+  "trainer": "Cooltrainer George (Recovery Room)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GEORGE"
+  ],
+  "notes": "Idea: Recovery Room. TRAP: Eviolite Chansey's Soft-Boiled and Seismic Toss; Miltank's Scrappy Body Slam hits Ghost types."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Petalburg Gym",
+  "trainer": "Cooltrainer Jody (Strength Room)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JODY"
+  ],
+  "notes": "Idea: Strength Room. TRAP: Snorlax's Curse; Thick Fat halves Fire and Ice moves."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Petalburg Gym",
+  "trainer": "Cooltrainer Berke (OHKO Room)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BERKE"
+  ],
+  "notes": "Idea: OHKO Room. TRAP: Glalie's Sheer Cold knocks out anything not Ice type 30% of the time; Kangaskhan's Scrappy Fake Out."
+ },
+ {
+  "split": "6 - Norman",
+  "location": "Petalburg Gym",
+  "trainer": "Leader Norman",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_NORMAN_1"
+  ],
+  "notes": "Draft (build mode, 5 Dec 2026). Idea: your father trained every Normal type to fix its one weakness: Fighting moves meet Ghost-type Shadow Claw cover, Staraptor's Brave Bird and Porygon2's Psychic. TRAP: Ambipom's Technician Fake Out; Bewear's Fluffy halves contact moves; Guts Ursaring's Flame Orb; Slaking's Truant means it attacks every other turn, but hits hardest of all. Deathless line: Ghost types, and Fighting types with a way past Staraptor."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Camper Tyron",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TYRON"
+  ],
+  "notes": "Idea: desert scouts. TRAP: Sandaconda's Glare paralyzes; Krokorok's Intimidate."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Aroma Lady Celina",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CELINA"
+  ],
+  "notes": "Idea: cactus garden. TRAP: Water Absorb Maractus heals from your Water moves; Cacturne's Sucker Punch."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Picnicker Bianca",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BIANCA"
+  ],
+  "notes": "Idea: little and bold. TRAP: Gogoat's Sap Sipper eats your Grass moves; Bulk Up."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Kindler Hayden",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_HAYDEN"
+  ],
+  "notes": "Idea: hot sand. TRAP: Flash Fire Houndoom; Magcargo's Shell Smash."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Winstrate Victor",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_VICTOR"
+  ],
+  "notes": "Optional: the Winstrate gauntlet, four battles back to back with no healing; a Rare Candy for winning all four. Idea: the family starts soft. TRAP: Zigzagoon's Belly Drum into Extreme Speed."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Winstrate Victoria",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_VICTORIA"
+  ],
+  "notes": "Optional (gauntlet, 2 of 4). Idea: support mom. TRAP: Roserade's Sleep Powder; Blissey's Seismic Toss always does 39."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Winstrate Vivi",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_VIVI"
+  ],
+  "notes": "Optional (gauntlet, 3 of 4). Idea: grandma's old team. TRAP: Medicham's Pure Power doubles its Attack."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Winstrate Vicky",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_VICKY"
+  ],
+  "notes": "Optional (gauntlet, 4 of 4). Idea: grandpa's ace. TRAP: Dragonair's Dragon Dance and Extreme Speed; Lapras's Freeze-Dry hits Water types."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 112",
+  "trainer": "Hiker Brice",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRICE"
+  ],
+  "notes": "Idea: mountain wall. TRAP: Sturdy Probopass; Bastiodon's Sturdy and Metal Burst."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 112",
+  "trainer": "Camper Larry",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LARRY"
+  ],
+  "notes": "Idea: trail runners. TRAP: Lycanroc's Accelerock priority."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 112",
+  "trainer": "Picnicker Carol",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CAROL"
+  ],
+  "notes": "Idea: lunch on the slope. TRAP: Snorlax's Thick Fat and Curse; Ninetales burns physical attackers."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 112",
+  "trainer": "Hiker Trent",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TRENT_1"
+  ],
+  "notes": "Idea: rockfall. TRAP: Golem's Sturdy and Explosion."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 112",
+  "trainer": "Kindler Bryant",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRYANT"
+  ],
+  "notes": "Fiery Path's exit. Idea: smoke screen. TRAP: Torkoal's White Smoke and Yawn; Weezing's Levitate."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 112",
+  "trainer": "Aroma Lady Shayla",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SHAYLA"
+  ],
+  "notes": "Idea: flower slope. TRAP: Bellossom's Quiver Dance; Leech Seed."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Cooltrainer Brooke",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BROOKE_1"
+  ],
+  "notes": "Idea: balanced team. TRAP: Gardevoir's Trace; Togekiss's Serene Grace Air Slash."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Cooltrainer Wilton",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WILTON_1"
+  ],
+  "notes": "Idea: physical core. TRAP: Lucario's Bullet Punch; Gallade's Sharpness boosts its slicing moves."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Black Belt Daisuke",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DAISUKE"
+  ],
+  "notes": "Idea: guts. TRAP: Gurdurr's Guts with a Flame Orb, and Mach Punch."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 113",
+  "trainer": "Youngster Jaylen",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JAYLEN"
+  ],
+  "notes": "Idea: ash bugs. TRAP: Volcarona's Quiver Dance."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 113",
+  "trainer": "Youngster Dillon",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DILLON"
+  ],
+  "notes": "Idea: steel in the ash. TRAP: Klefki's Prankster Thunder Wave and Spikes; Durant's Hustle."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 113",
+  "trainer": "Parasol Lady Madeline",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MADELINE_1"
+  ],
+  "notes": "Idea: parasol in the ash. TRAP: Altaria's Dragon Dance; Lilligant's Quiver Dance and Sleep Powder."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 113",
+  "trainer": "Twins Tori & Tia",
+  "role": "Mandatory",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_TORI_AND_TIA"
+  ],
+  "notes": "Idea: double trouble. TRAP: Pachirisu's Follow Me shields Spinda's Contrary Superpower."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 113",
+  "trainer": "Picnicker Sophie",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SOPHIE"
+  ],
+  "notes": "Idea: ash and steel birds. TRAP: Skarmory's Sturdy and Spikes."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 113",
+  "trainer": "Bird Keeper Coby",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_COBY"
+  ],
+  "notes": "Idea: ash storm. TRAP: Talonflame's Gale Wings Brave Bird has priority at full HP."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 114",
+  "trainer": "Hiker Lenny",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LENNY"
+  ],
+  "notes": "Idea: falling rocks. TRAP: Gigalith's Sturdy and Explosion; Steelix's Curse."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 114",
+  "trainer": "Hiker Lucas",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LUCAS_1"
+  ],
+  "notes": "Idea: dig deep. TRAP: Excadrill's Mold Breaker ignores Levitate and Sturdy."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 114",
+  "trainer": "Picnicker Nancy",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_NANCY"
+  ],
+  "notes": "Idea: riverside. TRAP: Quagsire's Unaware ignores your boosts."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 114",
+  "trainer": "Fisherman Claude",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CLAUDE"
+  ],
+  "notes": "Idea: river monsters. TRAP: Whiscash's Oblivious; Barraskewda's Propeller Tail ignores Follow Me."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 114",
+  "trainer": "Kindler Bernie",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BERNIE_1"
+  ],
+  "notes": "Idea: burning bridges. TRAP: Darmanitan's Sheer Force; Salazzle's Corrosion poisons Steel types."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 114",
+  "trainer": "Sr. and Jr. Tyra & Ivy",
+  "role": "Mandatory",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_TYRA_AND_IVY"
+  ],
+  "notes": "Idea: Trick Room double. TRAP: Hatterene sets Trick Room, then Ursaring's Guts Facade moves first."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 114",
+  "trainer": "Picnicker Charlotte",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CHARLOTTE"
+  ],
+  "notes": "Idea: pond picnic. TRAP: Toxapex's Regenerator and Toxic."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 114",
+  "trainer": "Picnicker Angelina",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ANGELINA"
+  ],
+  "notes": "Idea: swamp. TRAP: Gastrodon's Storm Drain soaks up your Water moves; Ludicolo's Fake Out."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Meteor Falls",
+  "trainer": "Dragon Tamer Nicolas",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_NICOLAS_1"
+  ],
+  "notes": "Idea: young dragons. TRAP: Shelgon's Rock Head Double-Edge; Fraxure's Mold Breaker."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Meteor Falls",
+  "trainer": "Old Couple John & Jay",
+  "role": "Mandatory",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_JOHN_AND_JAY_1"
+  ],
+  "notes": "Idea: old pros. TRAP: Whimsicott's Prankster Tailwind; Medicham's Pure Power."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Meteor Falls",
+  "trainer": "Magma Grunt (boss, battle 1 of 2)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_METEOR_FALLS"
+  ],
+  "notes": "Draft (build mode, 5 Dec 2026). The Fallarbor split's boss: two battles back to back with no healing, then Archie's scene. Idea: Magma's fire and ash. TRAP: Houndoom's Focus Sash and Nasty Plot; Camerupt's Stealth Rock and Yawn; each battle starts clean, but your HP doesn't."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Meteor Falls",
+  "trainer": "Magma Admin Courtney (boss, battle 2 of 2)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_COURTNEY_METEOR_FALLS"
+  ],
+  "notes": "Draft (build mode, 5 Dec 2026). Idea: Drought sun. TRAP: Drought Torkoal with a Heat Rock makes eight turns of sun (Fire moves 1.5x, Water moves halved); Krookodile's Moxie. Deathless line: Water types that don't need their Water moves, Ground types for Torkoal and Magmortar, and a Fighting or Grass answer to Krookodile."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Mt. Chimney",
+  "trainer": "Expert Shelby",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SHELBY_1"
+  ],
+  "notes": "Idea: the old master. TRAP: Medicham's Pure Power; Hariyama's Fake Out."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Mt. Chimney",
+  "trainer": "Beauty Melissa",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MELISSA"
+  ],
+  "notes": "Idea: hot spring beauty. TRAP: Milotic's Competitive punishes Intimidate; Recover."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Mt. Chimney",
+  "trainer": "Hiker Sawyer",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SAWYER_1"
+  ],
+  "notes": "Idea: crater rocks. TRAP: Coalossal's Steam Engine maxes its Speed when hit by Water or Fire."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Mt. Chimney",
+  "trainer": "Magma Grunt (1)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MT_CHIMNEY_1"
+  ],
+  "notes": "Idea: ash and bats. TRAP: Crobat's Taunt; Magmar's Flame Body."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Mt. Chimney",
+  "trainer": "Magma Grunt (2)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MT_CHIMNEY_2"
+  ],
+  "notes": "Idea: fumes. TRAP: Weezing's Levitate; Mightyena's Intimidate."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Mt. Chimney",
+  "trainer": "Magma Admin Tabitha",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TABITHA_MT_CHIMNEY"
+  ],
+  "notes": "Idea: the admin guards the machine. TRAP: Coalossal's Steam Engine; Swalot's Liquid Ooze hurts your drain moves."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Mt. Chimney",
+  "trainer": "Magma Leader Maxie",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MAXIE_MT_CHIMNEY"
+  ],
+  "notes": "Draft (build mode, 6 Dec 2026). Idea: Maxie brings the sandstorm: Sand Stream Hippowdon with a Smooth Rock, then Sand Rush Excadrill and Garchomp. TRAP: Sand Rush doubles Excadrill's Speed in sand; Crobat's Taunt stops your setup; Garchomp's Rough Skin. Deathless line: Water and Grass types that outspeed or tank Excadrill, and an Ice answer to Garchomp."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Jagged Pass",
+  "trainer": "Hiker Eric",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ERIC"
+  ],
+  "notes": "Idea: rockslide. TRAP: Tyrantrum's Strong Jaw."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Jagged Pass",
+  "trainer": "Camper Ethan",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ETHAN_1"
+  ],
+  "notes": "Idea: the downhill sprint. TRAP: Zebstrika's Lightning Rod; Rapidash's Flash Fire."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Jagged Pass",
+  "trainer": "Picnicker Diana",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DIANA_1"
+  ],
+  "notes": "Idea: poison picnic. TRAP: Toxicroak's Dry Skin heals from Water moves; Sucker Punch."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Jagged Pass",
+  "trainer": "Picnicker Autumn",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_AUTUMN"
+  ],
+  "notes": "Idea: autumn leaves. TRAP: Breloom's Spore; Technician Mach Punch."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Jagged Pass",
+  "trainer": "Triathlete Julio",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JULIO"
+  ],
+  "notes": "Idea: mountain bikers. TRAP: Cyclizar's Shed Tail passes a Substitute to Talonflame."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Lavaridge Gym",
+  "trainer": "Kindler Axle",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_AXLE"
+  ],
+  "notes": "Idea: hot springs ambush. TRAP: Magcargo's Shell Smash."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Lavaridge Gym",
+  "trainer": "Kindler Cole",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_COLE"
+  ],
+  "notes": "Idea: torch. TRAP: Chandelure's Flash Fire; Hex after Will-O-Wisp."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Lavaridge Gym",
+  "trainer": "Battle Girl Danielle",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DANIELLE"
+  ],
+  "notes": "Idea: fire fists. TRAP: Monferno's Iron Fist Mach Punch; Pyroar's Unnerve stops your berries."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Lavaridge Gym",
+  "trainer": "Hiker Eli",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ELI"
+  ],
+  "notes": "Idea: lava rock. TRAP: Camerupt's Solid Rock."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Lavaridge Gym",
+  "trainer": "Cooltrainer Gerald",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GERALD"
+  ],
+  "notes": "Idea: the gym's ace student. TRAP: Houndoom's Flash Fire; Arcanine's Intimidate and Extreme Speed."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Lavaridge Gym",
+  "trainer": "Kindler Jace",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JACE"
+  ],
+  "notes": "Idea: sizzling bugs. TRAP: Centiskorch's Flash Fire; Coil."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Lavaridge Gym",
+  "trainer": "Kindler Jeff",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JEFF"
+  ],
+  "notes": "Idea: lizards. TRAP: Salazzle's Corrosion; Turtonator's Shell Trap."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Lavaridge Gym",
+  "trainer": "Kindler Keegan",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KEEGAN"
+  ],
+  "notes": "Idea: steam. TRAP: Torkoal's White Smoke and Yawn."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Lavaridge Gym",
+  "trainer": "Leader Flannery",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_FLANNERY_1"
+  ],
+  "notes": "Draft (build mode, 6 Dec 2026). Idea: Flannery's sun: Drought Torkoal opens five turns of sun that halve your Water moves, and every Pokémon behind it answers Water, Ground or Rock: Rotom-Heat's Thunderbolt and Levitate, Ninetales's Solar Beam, Volcarona's Giga Drain, Camerupt's Earth Power. TRAP: Camerupt Mega Evolves (Sheer Force); Volcarona's Quiver Dance; Arcanine's Intimidate and Will-O-Wisp. Deathless line: Rock, Water and Dragon types that wait out the sun, and Ground types with a way past Rotom-Heat. Sim: average teams 23%, best team 97.5% (45% deathless)."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 118",
+  "trainer": "Bird Keeper Chester",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CHESTER"
+  ],
+  "notes": "Idea: the riverbank lookout. TRAP: Swellow's Guts Facade after a burn; Noctowl's Tinted Lens."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 118",
+  "trainer": "Fisherman Barny",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BARNY"
+  ],
+  "notes": "Idea: river monsters. TRAP: Whiscash's Oblivious and Dragon Dance; Barraskewda's Aqua Jet."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Bug Maniac Taylor",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TAYLOR"
+  ],
+  "notes": "First trainer of the jungle. Idea: webs. TRAP: Galvantula's Sticky Web slows your whole team; Scizor's Technician Bullet Punch."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Fisherman Chris",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CHRIS"
+  ],
+  "notes": "Idea: rain fishing. TRAP: Kingdra's Swift Swim under Pelipper's Drizzle."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Bug Catcher Greg",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GREG"
+  ],
+  "notes": "SPOOK TRAINER (the owner, 6 Dec 2026). Idea: a bug catcher's net of pretty bugs, built like a boss team. TRAP: Illumise's Prankster Tailwind and Encore; Araquanid's Water Bubble and Sticky Web; Vivillon's Compound Eyes Sleep Powder into Quiver Dance; Beedrill Mega Evolves (Adaptability); Galvantula's Compound Eyes Thunder. Deathless line: Rock and Fire types, a Sleep-proof Pokemon for Vivillon, and Taunt or a fast hit for the Prankster."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Pkmn Ranger Jackson",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JACKSON_1"
+  ],
+  "notes": "Idea: the jungle's keeper. TRAP: Tropius's Harvest Sitrus Berry comes back in sun; Lurantis's Contrary Leaf Storm."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Bug Catcher Kent",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KENT"
+  ],
+  "notes": "Idea: the bug swarm. TRAP: Ninjask's Speed Boost and Baton Pass into Shedinja's Wonder Guard."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Kindler Dayton",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DAYTON"
+  ],
+  "notes": "Idea: a fire in the rain. TRAP: Houndoom's Flash Fire; Typhlosion's Eruption at full HP."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Pkmn Ranger Catherine",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CATHERINE_1"
+  ],
+  "notes": "Optional: guards a Heart Scale. Idea: healing berries. TRAP: Bellossom's Quiver Dance; Leech Seed."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Bird Keeper Hugh",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_HUGH"
+  ],
+  "notes": "Optional: guards a Rare Candy in the west pocket. Idea: the hawk. TRAP: Braviary's Sheer Force; Talonflame's Gale Wings Brave Bird goes first."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Weather Institute",
+  "trainer": "Aqua Grunt (1F)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_WEATHER_INST_1"
+  ],
+  "notes": "Idea: Aqua takes the lab. TRAP: Sharpedo's Speed Boost; Mightyena's Intimidate."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Weather Institute",
+  "trainer": "Aqua Grunt (2F)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_WEATHER_INST_2"
+  ],
+  "notes": "Idea: the last guard before Shelly. TRAP: Toxapex's Regenerator; Wailord's Water Spout at full HP."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Weather Institute",
+  "trainer": "Aqua Admin Shelly",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SHELLY_WEATHER_INSTITUTE"
+  ],
+  "notes": "Draft (build mode, 6 Dec 2026). Sim: average teams 27%, best team 97%. Idea: Shelly steals the rain: Drizzle Politoed with a Damp Rock sets eight turns of rain, and three Swift Swim Pokemon double their Speed in it. TRAP: Swift Swim; Crawdaunt's Adaptability; Politoed's Encore locks your setup. Deathless line: Grass and Electric types, or kill Politoed and wait the rain out."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Ninja Boy Yasu",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_YASU"
+  ],
+  "notes": "Idea: the ninja. TRAP: Greninja's Protean; Accelgor's Sticky Web and Final Gambit."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Guitarist Fabian",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_FABIAN"
+  ],
+  "notes": "Idea: rock and roll at the city gate. TRAP: Toxtricity's Punk Rock Boomburst; Noivern's Infiltrator ignores your Substitute."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Rival (you picked Bulbasaur)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRENDAN_ROUTE_119_TREECKO",
+   "TRAINER_MAY_ROUTE_119_TREECKO"
+  ],
+  "notes": "Idea: the rival's full team. TRAP: Staraptor's Intimidate; Gardevoir's Trace; Lucario Mega Evolves (Adaptability) and has Extreme Speed."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Rival (you picked Charmander)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRENDAN_ROUTE_119_TORCHIC",
+   "TRAINER_MAY_ROUTE_119_TORCHIC"
+  ],
+  "notes": "Idea: the rival's full team. TRAP: Lucario Mega Evolves (Adaptability Extreme Speed); Staraptor's Intimidate; Blaziken's Speed Boost."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Rival (you picked Squirtle)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRENDAN_ROUTE_119_MUDKIP",
+   "TRAINER_MAY_ROUTE_119_MUDKIP"
+  ],
+  "notes": "Idea: the rival's full team. TRAP: Lucario Mega Evolves (Adaptability Extreme Speed); Staraptor's Intimidate; Serperior's Contrary Leaf Storm."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Fortree Gym",
+  "trainer": "Bird Keeper Jared",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JARED"
+  ],
+  "notes": "Idea: hit and run. TRAP: Swoobat's Simple Calm Mind; Emolga's Volt Switch."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Fortree Gym",
+  "trainer": "Camper Flint",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_FLINT"
+  ],
+  "notes": "Idea: dragons of the sky. TRAP: Flygon's Levitate; Salamence's Intimidate and Dragon Dance."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Fortree Gym",
+  "trainer": "Picnicker Ashley",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ASHLEY"
+  ],
+  "notes": "Idea: fairy wings. TRAP: Togekiss's Serene Grace Air Slash flinches; Hawlucha's Unburden."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Fortree Gym",
+  "trainer": "Bird Keeper Edwardo",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_EDWARDO"
+  ],
+  "notes": "Idea: steel feathers. TRAP: Skarmory's Sturdy; Corviknight's Mirror Armor bounces your stat drops."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Fortree Gym",
+  "trainer": "Bird Keeper Humberto",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_HUMBERTO"
+  ],
+  "notes": "Idea: the storm crow. TRAP: Honchkrow's Super Luck Night Slash; Sucker Punch."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Fortree Gym",
+  "trainer": "Bird Keeper Darius",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DARIUS"
+  ],
+  "notes": "Idea: the last perch before Winona. TRAP: Gyarados's Moxie; Dragonite's Multiscale."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Fortree Gym",
+  "trainer": "Leader Winona",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WINONA_1"
+  ],
+  "notes": "Draft (build mode, 6 Dec 2026). Idea: Winona owns the sky: Pelipper sets Tailwind and rain (Hurricane never misses), then Multiscale Dragonite, Togekiss, Poison Heal Gliscor, Noivern and Mega Altaria. TRAP: Pelipper's Focus Sash and Tailwind; Mega Altaria becomes Dragon/Fairy with Pixilate; Dragonite's Extreme Speed through Multiscale; Togekiss's flinches. Deathless line: Ice, Rock and Electric types, and a Steel type for Mega Altaria. Sim: average teams 20%, best team 90-92% (56% deathless)."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 120",
+  "trainer": "Parasol Lady Clarissa",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CLARISSA"
+  ],
+  "notes": "Idea: rain dance. TRAP: Swift Swim Ludicolo under Pelipper's rain; Pelipper's U-turn."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 120",
+  "trainer": "Bird Keeper Colin",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_COLIN"
+  ],
+  "notes": "Idea: storm birds. TRAP: Gale Wings Talonflame; Staraptor's Reckless Brave Bird."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 120",
+  "trainer": "Pkmn Ranger Lorenzo",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LORENZO"
+  ],
+  "notes": "SPOOK TRAINER (the owner, 6 Dec 2026). Idea: a ranger's cuddly farm friends, built like a boss team. TRAP: Pachirisu's Nuzzle, Super Fang and Encore; Komala's Comatose ignores status; Dubwool's Cotton Guard into Body Press; Lopunny Mega Evolves (Scrappy Fake Out and High Jump Kick). Deathless line: Fighting and Poison types, Taunt for the setup, and a special attacker for Dubwool. Sim: average teams 52%, best team 99%."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 120",
+  "trainer": "Ruin Maniac Chip",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CHIP"
+  ],
+  "notes": "Idea: fossils of the plain. TRAP: Archeops's Defeatist; Rampardos's Mold Breaker Head Smash ignores Sturdy."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 120",
+  "trainer": "Bug Maniac Jeffrey",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JEFFREY_1"
+  ],
+  "notes": "Idea: the swarm returns. TRAP: Scizor's Technician Bullet Punch; Volcarona's Quiver Dance."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 121",
+  "trainer": "Bug Maniac Cale",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CALE"
+  ],
+  "notes": "Idea: armored bugs. TRAP: Forretress's Sturdy and Spikes; Golisopod's Emergency Exit."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 121",
+  "trainer": "Beauty Jessica",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JESSICA_1"
+  ],
+  "notes": "Idea: charm and grace. TRAP: Sylveon's Pixilate Hyper Voice; Milotic's Competitive."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 121",
+  "trainer": "Cooltrainer Marcel",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MARCEL"
+  ],
+  "notes": "Idea: the coastal ace. TRAP: Gyarados's Intimidate and Dragon Dance; Excadrill's Mold Breaker."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 121",
+  "trainer": "Cooltrainer Cristin",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CRISTIN_1"
+  ],
+  "notes": "Idea: the gate to Lilycove. TRAP: Hydreigon's Draco Meteor; Togekiss's Serene Grace flinches."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Mt. Pyre 2F",
+  "trainer": "Hex Maniac Leah",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LEAH"
+  ],
+  "notes": "Optional: the tower climb leads to a Rare Candy (5F) and a Heart Scale (4F). Idea: curses. TRAP: Banette's Prankster Will-O-Wisp; Gengar's Cursed Body."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Mt. Pyre 3F",
+  "trainer": "Psychic William",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WILLIAM"
+  ],
+  "notes": "Optional. Idea: mind over spirit. TRAP: Reuniclus's Magic Guard Calm Mind; Bronzong's Levitate."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Mt. Pyre 5F",
+  "trainer": "Black Belt Atsushi",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ATSUSHI"
+  ],
+  "notes": "Optional: guards the Rare Candy. Idea: a ghost fighter. TRAP: Hitmontop's Intimidate and Fake Out; Annihilape's Defiant and Rage Fist."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Mt. Pyre 6F",
+  "trainer": "Hex Maniac Valerie",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_VALERIE_1"
+  ],
+  "notes": "Optional: the top of the tower. Idea: the old spirits. TRAP: Mimikyu's Disguise; Dusknoir's Trick Room."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Mt. Pyre Summit",
+  "trainer": "Aqua Grunt (1)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MT_PYRE_1"
+  ],
+  "notes": "Idea: Aqua guards the orb. TRAP: Crawdaunt's Adaptability; Mightyena's Intimidate."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Mt. Pyre Summit",
+  "trainer": "Aqua Grunt (2)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MT_PYRE_2"
+  ],
+  "notes": "Idea: the second line. TRAP: Toxapex's Regenerator; Sharpedo's Speed Boost."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Mt. Pyre Summit",
+  "trainer": "Aqua Admin Matt",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MT_PYRE_4"
+  ],
+  "notes": "Draft (build mode, 6 Dec 2026). Matt replaces the summit's last grunt; cap 58. Idea: brute force from the sea: Mega Sharpedo leads a physical team, with Huntail's Shell Smash and Swampert's bulk. TRAP: Sharpedo Mega Evolves (Strong Jaw); Huntail's White Herb Shell Smash; Kingdra's Sniper. Deathless line: Intimidate and bulky Water or Grass types, priority for Huntail. Sim: average teams 39%, best team 92-99%."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Magma Hideout 1F",
+  "trainer": "Magma Grunt (1F)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MAGMA_HIDEOUT_2"
+  ],
+  "notes": "Idea: the door guard. TRAP: Magcargo's Shell Smash with a White Herb."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Magma Hideout 2F",
+  "trainer": "Magma Grunt (2F, long hall)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MAGMA_HIDEOUT_14"
+  ],
+  "notes": "Idea: the long hall. TRAP: Rhyperior's Solid Rock; Torkoal's Drought powers Magmortar."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Magma Hideout 2F",
+  "trainer": "Magma Grunt (2F, by the stairs)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MAGMA_HIDEOUT_3"
+  ],
+  "notes": "Idea: digging crew. TRAP: Rhyperior's Solid Rock; Krookodile's Moxie."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Magma Hideout 2F",
+  "trainer": "Magma Grunt (2F, east room)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MAGMA_HIDEOUT_8"
+  ],
+  "notes": "Idea: lab guard dogs. TRAP: Houndoom's Flash Fire; Arcanine's Extreme Speed."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Magma Hideout 3F",
+  "trainer": "Magma Grunt (3F)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MAGMA_HIDEOUT_9"
+  ],
+  "notes": "Idea: the last hall. TRAP: Camerupt's Solid Rock; Weezing's Levitate."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Magma Hideout 4F",
+  "trainer": "Magma Grunt (4F)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_MAGMA_HIDEOUT_11"
+  ],
+  "notes": "Idea: the machine room. TRAP: Excadrill's Sand Rush; Hippowdon's Sand Stream."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Magma Hideout 4F",
+  "trainer": "Magma Grunts (4F, the pair)",
+  "role": "Mandatory",
+  "battle": "Two trainers",
+  "ids": [
+   "TRAINER_GRUNT_MAGMA_HIDEOUT_12"
+  ],
+  "notes": "The hideout's one double: two grunts face each other across the hall, so passing between them starts a double battle (three Pokemon each). Idea: fire and ash. TRAP: Torkoal's Drought powers both Fire types; Camerupt's Earthquake doesn't touch its Levitating partner."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Magma Hideout 4F",
+  "trainer": "Magma Grunts (4F, the pair)",
+  "role": "Mandatory",
+  "battle": "Two trainers",
+  "ids": [
+   "TRAINER_GRUNT_MAGMA_HIDEOUT_13"
+  ],
+  "notes": "Second grunt of the 4F double."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Magma Hideout 4F",
+  "trainer": "Magma Admin Tabitha",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TABITHA_MAGMA_HIDEOUT"
+  ],
+  "notes": "Idea: Tabitha's last stand before Maxie. TRAP: Coalossal's Steam Engine; Swalot's Liquid Ooze; Golem's Sturdy Explosion."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Magma Hideout 4F",
+  "trainer": "Magma Leader Maxie",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MAXIE_MAGMA_HIDEOUT"
+  ],
+  "notes": "Draft (build mode, 6 Dec 2026). Cap 60; Maxie is three to five levels under it. Sim: average teams 37%, best team 93-95%. Idea: Maxie wakes the land: Drought Torkoal's sun powers Solar Power Heliolisk, Chlorophyll Jumpluff and a Mega Houndoom. TRAP: Houndoom Mega Evolves (Solar Power in sun); Jumpluff's Sleep Powder; Donphan's Sturdy and Ice Shard. Deathless line: Rock and Water types that live a sun-boosted hit, and a Sleep-proof lead."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Aqua Hideout 1F",
+  "trainer": "Aqua Grunt (1F)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_AQUA_HIDEOUT_1"
+  ],
+  "notes": "Idea: the front desk. TRAP: Sharpedo's Speed Boost; Toxapex's Regenerator."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Aqua Hideout B1F",
+  "trainer": "Aqua Grunt (B1F, west)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_AQUA_HIDEOUT_3"
+  ],
+  "notes": "Idea: the warp maze. TRAP: Starmie's Analytic; Lanturn's Volt Absorb."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Aqua Hideout B1F",
+  "trainer": "Aqua Grunt (B1F, east)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_AQUA_HIDEOUT_7"
+  ],
+  "notes": "Idea: dock workers. TRAP: Crawdaunt's Adaptability; Barraskewda's Propeller Tail."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Aqua Hideout B2F",
+  "trainer": "Aqua Grunt (B2F, patrol)",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_AQUA_HIDEOUT_4"
+  ],
+  "notes": "Idea: the submarine pen guard. TRAP: Gastrodon's Storm Drain; Kingdra's Sniper with a Scope Lens."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Aqua Hideout B2F",
+  "trainer": "Aqua Grunts (B2F, the pair)",
+  "role": "Mandatory",
+  "battle": "Two trainers",
+  "ids": [
+   "TRAINER_GRUNT_AQUA_HIDEOUT_6"
+  ],
+  "notes": "The hideout's one double: two grunts face each other in the hall to Matt (three Pokemon each). Idea: rain team. TRAP: Pelipper's Drizzle and Tailwind; Swift Swim partners."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Aqua Hideout B2F",
+  "trainer": "Aqua Grunts (B2F, the pair)",
+  "role": "Mandatory",
+  "battle": "Two trainers",
+  "ids": [
+   "TRAINER_GRUNT_AQUA_HIDEOUT_8"
+  ],
+  "notes": "Second grunt of the B2F double."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Aqua Hideout B2F",
+  "trainer": "Aqua Admin Matt",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MATT"
+  ],
+  "notes": "Draft (build mode, 6 Dec 2026). Cap 62. Sim: average teams 45%, best team 99%. Idea: Matt's rematch at the submarine: Pelipper sets rain and Tailwind, then Mega Gyarados's Mold Breaker Dragon Dance. TRAP: Gyarados Mega Evolves (Mold Breaker, Water/Dark); Primarina's Liquid Voice; Dragalge's Adaptability. Deathless line: Electric and Grass types, and Unaware or priority for the Dragon Dance."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Route 124",
+  "trainer": "Swimmer Grace",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRACE"
+  ],
+  "notes": "Idea: the open sea. TRAP: Lanturn's Volt Absorb; Mantine's Water Absorb."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Route 124",
+  "trainer": "Swimmer Declan",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DECLAN"
+  ],
+  "notes": "Idea: deep-water hunters. TRAP: Barraskewda's Propeller Tail and Aqua Jet; Dhelmise's Steelworker."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Route 125",
+  "trainer": "Swimmer Stan",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_STAN"
+  ],
+  "notes": "Optional: guards the way to Shoal Cave. Idea: the old sea dog. TRAP: Kingler's Sheer Force; Golisopod's Emergency Exit."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Route 125",
+  "trainer": "Sr. and Jr. Kim & Iris",
+  "role": "Optional",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_KIM_AND_IRIS"
+  ],
+  "notes": "Optional double on the rocks. Idea: the swimming twins. TRAP: Pelipper's rain powers Swift Swim Kingdra; Fake Out."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Mossdeep Gym",
+  "trainer": "Psychic Preston",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_PRESTON"
+  ],
+  "notes": "Idea: mind tricks. TRAP: Espeon's Magic Bounce; Alakazam's Focus Sash."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Mossdeep Gym",
+  "trainer": "Psychic Maura",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MAURA"
+  ],
+  "notes": "Idea: dreams. TRAP: Hypno's Insomnia and Hypnosis; Musharna's Calm Mind."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Mossdeep Gym",
+  "trainer": "Psychic Samantha",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SAMANTHA"
+  ],
+  "notes": "Idea: the steel mind. TRAP: Bronzong's Levitate and Trick Room; Slowbro's Regenerator."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Mossdeep Gym",
+  "trainer": "Psychic Virgil",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_VIRGIL"
+  ],
+  "notes": "Idea: blades of the mind. TRAP: Gallade's Sharpness; Medicham's Pure Power."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Mossdeep Gym",
+  "trainer": "Hex Maniac Sylvia",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SYLVIA"
+  ],
+  "notes": "Idea: fairy minds. TRAP: Gardevoir's Trace; Hatterene's Magic Bounce."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Mossdeep Gym",
+  "trainer": "Gentleman Clifford",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CLIFFORD"
+  ],
+  "notes": "Idea: the last test before the twins. TRAP: Starmie's Analytic; Exeggutor's Harvest."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Mossdeep Gym",
+  "trainer": "Leaders Tate & Liza",
+  "role": "Boss",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_TATE_AND_LIZA_1"
+  ],
+  "notes": "Draft (build mode, 6 Dec 2026). Double battle. Idea: the twins bend speed: Indeedee's Follow Me and Psychic Terrain cover Hatterene's Trick Room, then slow, heavy hitters (Solrock, Lunatone, Reuniclus, Mega Metagross) move first. TRAP: Trick Room; Psychic Terrain blocks your priority; Metagross Mega Evolves (Tough Claws); Solrock's Explosion. Deathless line: Taunt or Imprison for Trick Room, fast Dark and Ghost types after it ends, and Wide Guard or Protect for Expanding Force. The sim only plays singles, so this team is not sim-tuned yet."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Space Center 1F",
+  "trainer": "Magma Grunt 1",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_SPACE_CENTER_1"
+  ],
+  "notes": "Idea: launch-pad fire. TRAP: Magcargo's Shell Smash with a White Herb."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Space Center 1F",
+  "trainer": "Magma Grunt 3",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_SPACE_CENTER_3"
+  ],
+  "notes": "Idea: smoke screen. TRAP: Weezing's Neutralizing Gas; Torkoal's Drought."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Space Center 2F",
+  "trainer": "Magma Grunt 5",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_SPACE_CENTER_5"
+  ],
+  "notes": "First of three back-to-back grunts (no healing between). Idea: rockets. TRAP: Sandaconda's Shed Tail; Choice Scarf Krookodile."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Space Center 2F",
+  "trainer": "Magma Grunt 6",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_SPACE_CENTER_6"
+  ],
+  "notes": "Second of three back-to-back grunts. Idea: heat shields. TRAP: Flash Fire Houndoom; Coalossal's Steam Engine."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Space Center 2F",
+  "trainer": "Magma Grunt 7",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_SPACE_CENTER_7"
+  ],
+  "notes": "Third of three back-to-back grunts (no healing between). Idea: the last stand. TRAP: Arcanine's Intimidate and Extreme Speed."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Space Center 2F",
+  "trainer": "Magma Leader Maxie",
+  "role": "Boss",
+  "battle": "Multi",
+  "ids": [
+   "TRAINER_MAXIE_MOSSDEEP"
+  ],
+  "notes": "BOSS (with Tabitha; Steven fights beside you). Idea: Maxie brings the sun. TRAP: Mega Camerupt's Sheer Force Eruption in sun; Torkoal's Drought."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Space Center 2F",
+  "trainer": "Magma Admin Tabitha",
+  "role": "Boss",
+  "battle": "Multi",
+  "ids": [
+   "TRAINER_TABITHA_MOSSDEEP"
+  ],
+  "notes": "BOSS (with Maxie). Idea: Tabitha covers Maxie. TRAP: Talonflame's Gale Wings Tailwind; Fake Out Infernape."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Route 127",
+  "trainer": "Fisherman Camden",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CAMDEN"
+  ],
+  "notes": "Idea: the deep catch. TRAP: Lanturn's Volt Absorb; Wishiwashi's Schooling."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Route 127",
+  "trainer": "Triathlete Athena",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ATHENA"
+  ],
+  "notes": "Idea: pacing. TRAP: Floatzel's Swift Swim Aqua Jet; Sash Ribombee Sticky Web."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Route 128",
+  "trainer": "Swimmer Ruben",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_RUBEN"
+  ],
+  "notes": "Idea: the current. TRAP: Palafin's Zero to Hero (it switches out and comes back as Hero)."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Route 128",
+  "trainer": "Triathlete Wayne",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WAYNE"
+  ],
+  "notes": "Idea: endurance. TRAP: Dewgong's Thick Fat; Cramorant's Gulp Missile on a Surf."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Seafloor Cavern 1",
+  "trainer": "Aqua Grunt 1",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_SEAFLOOR_CAVERN_1"
+  ],
+  "notes": "Idea: guards of the abyss. TRAP: Sharpedo's Speed Boost; Toxapex Regenerator stalls."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Seafloor Cavern 1",
+  "trainer": "Aqua Grunt 2",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_SEAFLOOR_CAVERN_2"
+  ],
+  "notes": "Idea: ink and claws. TRAP: Malamar's Contrary Superpower; Clawitzer's Mega Launcher."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Seafloor Cavern 4",
+  "trainer": "Aqua Grunt 3",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_SEAFLOOR_CAVERN_3"
+  ],
+  "notes": "Idea: the trench. TRAP: Dragalge's Adaptability; Golisopod's Emergency Exit."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Seafloor Cavern 3",
+  "trainer": "Aqua Grunt 5",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_SEAFLOOR_CAVERN_5"
+  ],
+  "notes": "Idea: pressure. TRAP: Basculegion's Adaptability Last Respects after a faint; Jellicent's Cursed Body."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Seafloor Cavern 3",
+  "trainer": "Aqua Admin Shelly",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SHELLY_SEAFLOOR_CAVERN"
+  ],
+  "notes": "Mini-boss. Idea: Shelly's revenge, without rain this time. TRAP: Dondozo's Unaware stops your setup; Crawdaunt's Adaptability Knock Off."
+ },
+ {
+  "split": "13 - Space Center & Seafloor",
+  "location": "Seafloor Cavern 9",
+  "trainer": "Aqua Leader Archie",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ARCHIE"
+  ],
+  "notes": "BOSS. Idea: Archie's rain at the bottom of the sea. TRAP: Pelipper's Drizzle for Swift Swim Mega Swampert and Kingdra; Kingambit's Supreme Overlord grows with each fainted ally, and Sucker Punch."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Route 126",
+  "trainer": "Swimmer Isobel",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ISOBEL"
+  ],
+  "notes": "Idea: the crater's rim. TRAP: Lapras's Water Absorb; Freeze-Dry hits Water types."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Route 126",
+  "trainer": "Swimmer Pablo",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_PABLO_1"
+  ],
+  "notes": "Idea: currents. TRAP: Golduck's Cloud Nine turns off weather and Calm Mind; Starmie's Analytic."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Route 126",
+  "trainer": "Triathlete Leonardo",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LEONARDO"
+  ],
+  "notes": "Idea: the long swim. TRAP: Gyarados's Moxie; Dragon Dance."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Sootopolis Gym",
+  "trainer": "Lass Andrea",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ANDREA"
+  ],
+  "notes": "Idea: the ice floor's first step. TRAP: Alolan Ninetales's Snow Warning sets up Aurora Veil."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Sootopolis Gym",
+  "trainer": "Lady Crissy",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CRISSY"
+  ],
+  "notes": "Idea: elegance. TRAP: Milotic's Competitive punishes Intimidate and drops."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Sootopolis Gym",
+  "trainer": "Beauty Brianna",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRIANNA"
+  ],
+  "notes": "Idea: the Dragon of the lake. TRAP: Kingdra's Sniper with Focus Energy."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Sootopolis Gym",
+  "trainer": "Pokéfan Connie",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CONNIE"
+  ],
+  "notes": "Idea: sea otters. TRAP: Samurott's Sharpness Razor Shell; Azumarill's Huge Power Aqua Jet."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Sootopolis Gym",
+  "trainer": "Beauty Bridget",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRIDGET"
+  ],
+  "notes": "Idea: poison tide. TRAP: Tentacruel's Rapid Spin and Toxic Spikes; Clear Body."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Sootopolis Gym",
+  "trainer": "Lass Olivia",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_OLIVIA"
+  ],
+  "notes": "Idea: last ice before Juan. TRAP: Walrein's Thick Fat; Weavile's Ice Shard priority."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Sootopolis Gym",
+  "trainer": "Leader Juan",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JUAN_1"
+  ],
+  "notes": "GYM 8. Idea: Juan's elegance: bulky Waters, one sharp sweeper, and a Mega that hits from range. TRAP: Toxapex's Toxic Spikes and Haze; Greninja's Protean changes its type with every move; Mega Blastoise's Shell Smash with Mega Launcher."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Route 129",
+  "trainer": "Swimmer Chase",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CHASE"
+  ],
+  "notes": "Idea: southern currents. TRAP: Lanturn's Volt Absorb; Qwilfish's Intimidate, Spikes and Destiny Bond."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Route 129",
+  "trainer": "Swimmer Allison",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ALLISON"
+  ],
+  "notes": "Idea: tide pools. TRAP: Araquanid's Water Bubble; Sticky Web."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Route 130",
+  "trainer": "Swimmer Rodney",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_RODNEY"
+  ],
+  "notes": "Idea: the mirage. TRAP: Slowking's Regenerator and Trick Room; Cursola's Perish Body."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Route 130",
+  "trainer": "Swimmer Katie",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KATIE"
+  ],
+  "notes": "Idea: the jelly sea. TRAP: Jellicent's Cursed Body; Tentacruel's Toxic Spikes."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Route 131",
+  "trainer": "Sis and Bro Reli & Ian",
+  "role": "Mandatory",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_RELI_AND_IAN"
+  ],
+  "notes": "Idea: a double at sea. TRAP: Pelipper's Drizzle and Tailwind; Swift Swim Floatzel."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Route 131",
+  "trainer": "Swimmer Talia",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TALIA"
+  ],
+  "notes": "Idea: the pillar's shadow. TRAP: Gyarados's Intimidate; Dragalge's Adaptability."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Pacifidlog",
+  "trainer": "Elite Four Lucian",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_HERMAN"
+  ],
+  "notes": "BOSS, first of three back to back (no healing). Idea: Sinnoh's Psychic master. TRAP: Bronzong's Trick Room; Gallade's Sharpness."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Pacifidlog",
+  "trainer": "Elite Four Grimsley",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KARA"
+  ],
+  "notes": "BOSS, second of three. Idea: Unova's Dark gambler. TRAP: Kingambit's Sucker Punch; Krookodile's Moxie; Liepard's Prankster."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Pacifidlog",
+  "trainer": "Elite Four Caitlin",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KEVIN"
+  ],
+  "notes": "BOSS, last of three. Idea: Unova's sleepy Psychic lady. TRAP: Reuniclus's Magic Guard Calm Mind; Gothitelle's Shadow Tag with a Choice Specs Trick; Mega Gardevoir's Pixilate Hyper Voice."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Route 132",
+  "trainer": "Expert Gilbert",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GILBERT"
+  ],
+  "notes": "Idea: fighting the currents. TRAP: Conkeldurr's Guts with a Flame Orb and Mach Punch."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Route 132",
+  "trainer": "Expert Dana",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DANA"
+  ],
+  "notes": "Idea: bulk. TRAP: Blissey's Seismic Toss and Soft-Boiled; Clefable's Unaware."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Route 133",
+  "trainer": "Cooltrainer Warren",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WARREN"
+  ],
+  "notes": "Idea: steel walls. TRAP: Corviknight's Mirror Armor reflects your drops; Ferrothorn's Iron Barbs."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Route 133",
+  "trainer": "Cooltrainer Linda",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LINDA"
+  ],
+  "notes": "Idea: speed. TRAP: Choice Scarf Hydreigon's U-turn; Weavile's Ice Shard."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Route 134",
+  "trainer": "Cooltrainer Hudson",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_HUDSON"
+  ],
+  "notes": "Idea: the chamber's guards. TRAP: Aegislash's Stance Change and King's Shield."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Route 134",
+  "trainer": "Cooltrainer Reyna",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_REYNA"
+  ],
+  "notes": "Idea: the last gate before Drayden. TRAP: Volcarona's Quiver Dance; Togekiss's Serene Grace Air Slash flinches."
+ },
+ {
+  "split": "15 - Southern Sea",
+  "location": "Sealed Chamber",
+  "trainer": "Leader Drayden",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_PAXTON"
+  ],
+  "notes": "BOSS. Idea: Unova's dragon master studies the sealed chamber; he lets you into Victory Road once you beat him. TRAP: Druddigon's Rough Skin and Rocky Helmet; Haxorus's Mold Breaker Dragon Dance; Mega Ampharos is a Dragon."
+ },
+ {
+  "split": "16 - Victory Road & League",
+  "location": "Victory Road 1F",
+  "trainer": "Rival Wally",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WALLY_VR_1"
+  ],
+  "notes": "BOSS. Idea: Wally grew up; every Pokémon he met on the way is here. TRAP: Mega Gallade's Swords Dance; Altaria's Dragon Dance; Magnezone's Analytic."
+ },
+ {
+  "split": "16 - Victory Road & League",
+  "location": "Victory Road 1F",
+  "trainer": "Cooltrainer Albert",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ALBERT"
+  ],
+  "notes": "Idea: the road's first wall. TRAP: Hippowdon's sand chips you; Excadrill's Sand Rush."
+ },
+ {
+  "split": "16 - Victory Road & League",
+  "location": "Victory Road 1F",
+  "trainer": "Cooltrainer Edgar",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_EDGAR"
+  ],
+  "notes": "Idea: priority. TRAP: Scizor's Technician Bullet Punch; Breloom's Technician Mach Punch and Spore."
+ },
+ {
+  "split": "16 - Victory Road & League",
+  "location": "Victory Road 1F",
+  "trainer": "Cooltrainer Hope",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_HOPE"
+  ],
+  "notes": "Idea: fairy tale. TRAP: Hatterene's Magic Bounce; Grimmsnarl's Prankster screens."
+ },
+ {
+  "split": "16 - Victory Road & League",
+  "location": "Victory Road B1F",
+  "trainer": "Cooltrainer Samuel",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SAMUEL"
+  ],
+  "notes": "Idea: no room for error. TRAP: Ditto's Imposter copies your sweeper; Choice Scarf."
+ },
+ {
+  "split": "16 - Victory Road & League",
+  "location": "Victory Road B1F",
+  "trainer": "Cooltrainer Shannon",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SHANNON"
+  ],
+  "notes": "Idea: speed control. TRAP: Whimsicott's Prankster Tailwind; Gale Wings Talonflame."
+ },
+ {
+  "split": "16 - Victory Road & League",
+  "location": "Victory Road B1F",
+  "trainer": "Cooltrainer Michelle",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MICHELLE"
+  ],
+  "notes": "Idea: the poison road. TRAP: Toxapex's Toxic Spikes; Salazzle's Corrosion poisons Steel types."
+ },
+ {
+  "split": "16 - Victory Road & League",
+  "location": "Victory Road B2F",
+  "trainer": "Cooltrainer Vito",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_VITO"
+  ],
+  "notes": "Idea: pseudo-legends. TRAP: Dragapult's speed and U-turn; Garchomp's Rough Skin."
+ },
+ {
+  "split": "16 - Victory Road & League",
+  "location": "Victory Road B2F",
+  "trainer": "Cooltrainer Owen",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_OWEN"
+  ],
+  "notes": "Idea: the steel giant. TRAP: Metagross's Clear Body; Aggron's Head Smash with Rock Head."
+ },
+ {
+  "split": "16 - Victory Road & League",
+  "location": "Victory Road B2F",
+  "trainer": "Cooltrainer Dianne",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DIANNE"
+  ],
+  "notes": "Idea: the last test before the League. TRAP: Blissey's Seismic Toss; Volcarona's Quiver Dance."
+ },
+ {
+  "split": "17 - Elite Four",
+  "location": "Elite Four",
+  "trainer": "Elite Four Sidney",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SIDNEY"
+  ],
+  "notes": "BOSS. Idea: Sidney's dark tricks. TRAP: Mega Absol's Magic Bounce; Kingambit's Sucker Punch; Tyranitar's sand and Dragon Dance."
+ },
+ {
+  "split": "17 - Elite Four",
+  "location": "Elite Four",
+  "trainer": "Elite Four Phoebe",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_PHOEBE"
+  ],
+  "notes": "BOSS. Idea: Phoebe's spirits. TRAP: Mega Gengar's Shadow Tag traps you; Mimikyu's Disguise; Dusknoir's Trick Room."
+ },
+ {
+  "split": "17 - Elite Four",
+  "location": "Elite Four",
+  "trainer": "Elite Four Glacia",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GLACIA"
+  ],
+  "notes": "BOSS. Idea: Glacia's blizzard. TRAP: Mega Abomasnow's Snow Warning makes Blizzard never miss and powers Aurora Veil; Slush Rush Beartic; Cloyster's Shell Smash."
+ },
+ {
+  "split": "17 - Elite Four",
+  "location": "Elite Four",
+  "trainer": "Elite Four Drake",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DRAKE"
+  ],
+  "notes": "BOSS. Idea: Drake's dragons. TRAP: Mega Salamence's Aerilate Double-Edge; Dragonite's Multiscale; Kingdra's Sniper."
+ },
+ {
+  "split": "17 - Elite Four",
+  "location": "Champion's Room",
+  "trainer": "Champion Wallace",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WALLACE"
+  ],
+  "notes": "FINAL BOSS. Idea: Wallace's rain team. TRAP: Pelipper's Drizzle for Swift Swim; Mega Gyarados's Mold Breaker Dragon Dance; Milotic's Competitive; Ludicolo's and Kingdra's Swift Swim."
+ },
+ {
+  "split": "3 - Brawly",
+  "location": "Dewford Gym",
+  "trainer": "Leader Brawly",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRAWLY_1"
+  ],
+  "notes": "Draft (hard redesign, 5 Dec 2026). Idea: a fighting dojo that has studied its weaknesses: every Pokémon has an answer to Flying, Psychic or Fairy. Lucario resists all three; Scraggy is immune to Psychic; Croagunk and Hawlucha carry Poison Jab for Fairies; Rock Tomb and Ice Punch hit Flying types. TRAP: Focus Sash Lucario with Bullet Punch; Unburden Hawlucha doubles its Speed once its Sitrus Berry is eaten; Croagunk's Payapa Berry halves the Psychic hit it is 4x weak to; Assault Vest Hariyama shrugs off special attacks. Deathless line: Fire and Ghost types, and bulky Flying types that outspeed."
+ },
+ {
+  "split": "4 - Roxanne",
+  "location": "Rustboro Gym",
+  "trainer": "Leader Roxanne",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ROXANNE_1"
+  ],
+  "notes": "Draft (hard redesign, 5 Dec 2026). Idea: a fossil museum that answers every rock weakness. Probopass traps Steel types and hits them with Earth Power; Storm Drain Lileep soaks up Water moves; Carbink resists Fighting and sets screens; Tyrunt resists Water and Grass and bites with Fire, Ice and Psychic Fangs; Aerodactyl is immune to Ground. TRAP: Sturdy Probopass always gets Stealth Rock up (its Shuca Berry halves your Ground move); Omanyte's Shell Smash with a White Herb; Life Orb Aerodactyl is faster than almost everything. Deathless line: Grass and Fighting types with Ice or Steel coverage."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Mauville Gym",
+  "trainer": "Leader Wattson",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WATTSON_1"
+  ],
+  "notes": "Draft (hard redesign, 5 Dec 2026). Idea: Electric's one weakness is covered: four of six can't be hit by Ground moves (Air Balloon Magneton, Levitate Rotom-Wash and Vikavolt, Flying Kilowattrel), and Energy Ball and Hydro Pump punish Ground types. TRAP: Focus Sash Galvantula always gets Sticky Web up; Magnet Pull Magneton traps Steel types; Tailwind from Kilowattrel; Choice Specs Vikavolt; Throat Spray Toxtricity's sound moves raise its Sp. Atk. Deathless line: Grass types and Ground types with Ice or Rock coverage, and Gligar (immune to Electric)."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Lilycove",
+  "trainer": "Rival (you picked Bulbasaur)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRENDAN_LILYCOVE_TREECKO",
+   "TRAINER_MAY_LILYCOVE_TREECKO"
+  ],
+  "notes": "Idea: the rival in Lilycove, one step stronger. TRAP: Mega Lucario's Adaptability Extreme Speed; Choice Band Staraptor."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Lilycove",
+  "trainer": "Rival (you picked Charmander)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRENDAN_LILYCOVE_TORCHIC",
+   "TRAINER_MAY_LILYCOVE_TORCHIC"
+  ],
+  "notes": "Idea: the rival in Lilycove, one step stronger. TRAP: Mega Lucario's Adaptability Extreme Speed; Speed Boost Blaziken."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Lilycove",
+  "trainer": "Rival (you picked Squirtle)",
+  "role": "Boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRENDAN_LILYCOVE_MUDKIP",
+   "TRAINER_MAY_LILYCOVE_MUDKIP"
+  ],
+  "notes": "Idea: the rival in Lilycove, one step stronger. TRAP: Mega Lucario's Adaptability Extreme Speed; Contrary Serperior."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Camper Drew",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DREW"
+  ],
+  "notes": "Idea: desert campers. TRAP: Sandslash's Sand Rush in the desert's sand."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Picnicker Heidi",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_HEIDI"
+  ],
+  "notes": "Idea: cacti. TRAP: Cacturne's Water Absorb and Sucker Punch."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Ruin Maniac Dusty",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DUSTY_1"
+  ],
+  "notes": "Idea: the ruin digger. TRAP: Claydol's Rapid Spin and Stealth Rock; Sigilyph's Magic Guard."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Picnicker Celia",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CELIA"
+  ],
+  "notes": "Desert trainer. Idea: sun-loving bugs. TRAP: Ninjask's Speed Boost and Baton Pass."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 111",
+  "trainer": "Camper Bryan",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRYAN"
+  ],
+  "notes": "Desert trainer. Idea: buried. TRAP: Hippowdon's Sand Stream; Krookodile's Moxie."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 115",
+  "trainer": "Expert Timothy",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TIMOTHY_1"
+  ],
+  "notes": "Idea: the beach dojo. TRAP: Medicham's Pure Power; Hawlucha's Unburden."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 115",
+  "trainer": "Battle Girl Helene",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_HELENE"
+  ],
+  "notes": "Idea: fists. TRAP: Hitmonlee's Reckless; Lucario's Vacuum Wave."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 115",
+  "trainer": "Black Belt Koichi",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KOICHI"
+  ],
+  "notes": "Idea: the mountain. TRAP: Hariyama's Thick Fat and Fake Out; Pangoro's Iron Fist."
+ },
+ {
+  "split": "7 - Fallarbor",
+  "location": "Route 115",
+  "trainer": "Battle Girl Kyra",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KYRA"
+  ],
+  "notes": "Idea: guard of the north beach. TRAP: Lopunny's Fake Out; Toxicroak's Dry Skin."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 123",
+  "trainer": "Cooltrainer Jonas",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JONAS"
+  ],
+  "notes": "Idea: the berry farm's guard. TRAP: Breloom's Spore; Ferrothorn's Iron Barbs."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 123",
+  "trainer": "Cooltrainer Kayley",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KAYLEY"
+  ],
+  "notes": "Idea: sweet scents. TRAP: Tsareena's Queenly Majesty blocks priority; Comfey's Triage Draining Kiss."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 123",
+  "trainer": "Cooltrainer Fredrick",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_FREDRICK"
+  ],
+  "notes": "Idea: the pond's keeper. TRAP: Araquanid's Water Bubble; Victreebel's Sleep Powder."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 123",
+  "trainer": "Cooltrainer Jacki",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JACKI_1"
+  ],
+  "notes": "Idea: harvest time. TRAP: Appletun's Thick Fat; Flapple's Hustle Choice Band Grav Apple."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 105",
+  "trainer": "Swimmer Dominik",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DOMINIK"
+  ],
+  "notes": "Idea: island hopping. TRAP: Tentacruel's Clear Body and Rapid Spin."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 105",
+  "trainer": "Swimmer Imani",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_IMANI"
+  ],
+  "notes": "Idea: the island cave's guard. TRAP: Mantine's Water Absorb; Starmie's Analytic."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 106",
+  "trainer": "Swimmer Kyla",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KYLA"
+  ],
+  "notes": "Idea: the reef. TRAP: Galarian Corsola's Cursed Body with an Eviolite."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 107",
+  "trainer": "Swimmer Tony",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TONY_1"
+  ],
+  "notes": "Idea: the open water. TRAP: Sharpedo's Speed Boost; Crawdaunt's Adaptability."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 107",
+  "trainer": "Sis and Bro Lisa & Ray",
+  "role": "Optional",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_LISA_AND_RAY"
+  ],
+  "notes": "Optional double. Idea: swim team. TRAP: Pelipper's rain for Swift Swim Floatzel."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 108",
+  "trainer": "Swimmer Matthew",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MATTHEW"
+  ],
+  "notes": "Idea: the ship's wake. TRAP: Jellicent's Cursed Body; Quagsire's Unaware."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 108",
+  "trainer": "Swimmer Missy",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MISSY"
+  ],
+  "notes": "Idea: pearls. TRAP: Gorebyss's Shell Smash with a White Herb."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 109",
+  "trainer": "Swimmer David",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DAVID"
+  ],
+  "notes": "Idea: the south sea. TRAP: Wailord's Specs Water Spout at full HP."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 109",
+  "trainer": "Swimmer Gwen",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GWEN"
+  ],
+  "notes": "Idea: coral. TRAP: Lapras's Water Absorb and Freeze-Dry."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Abandoned Ship",
+  "trainer": "Sailor Charlie",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CHARLIE"
+  ],
+  "notes": "Idea: ghosts aboard. TRAP: Dhelmise's Steelworker; Banette's Cursed Body."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Abandoned Ship",
+  "trainer": "Sailor Demetrius",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DEMETRIUS"
+  ],
+  "notes": "Idea: ship's crew. TRAP: Machamp's No Guard Dynamic Punch confuses every time."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Abandoned Ship",
+  "trainer": "Kira & Dan",
+  "role": "Optional",
+  "battle": "Double",
+  "ids": [
+   "TRAINER_KIRA_AND_DAN_1"
+  ],
+  "notes": "Optional double in the cabins. Idea: a ghost wedding. TRAP: Mimikyu's Disguise and Trick Room with Hatterene."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Jagged Pass",
+  "trainer": "Magma Grunt",
+  "role": "Mandatory",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GRUNT_JAGGED_PASS"
+  ],
+  "notes": "Idea: the hideout's doorman. TRAP: Camerupt's Solid Rock; Houndoom's Flash Fire."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Route 112",
+  "trainer": "Mega Stone guard (Venusaurite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DONALD"
+  ],
+  "notes": "Guards the Venusaurite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Route 111",
+  "trainer": "Mega Stone guard (Charizardite X)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_DOUG"
+  ],
+  "notes": "Guards the Charizardite X: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Route 111",
+  "trainer": "Mega Stone guard (Excadrite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_BRENT"
+  ],
+  "notes": "Guards the Excadrite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Route 113 Hyper",
+  "trainer": "Mega Stone guard (Blastoisinite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LAWRENCE"
+  ],
+  "notes": "Guards the Blastoisinite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Route 113 Super",
+  "trainer": "Mega Stone guard (Mawilite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WYATT"
+  ],
+  "notes": "Guards the Mawilite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Fiery Path Fire",
+  "trainer": "Mega Stone guard (Cameruptite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LAO_1"
+  ],
+  "notes": "Guards the Cameruptite: talk to battle, win to get it. Difficulty: low (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Meteor Falls 1F 1R Moon",
+  "trainer": "Mega Stone guard (Dragoninite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LUNG"
+  ],
+  "notes": "Guards the Dragoninite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Route 115 Super",
+  "trainer": "Mega Stone guard (Beedrillite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KAI"
+  ],
+  "notes": "Guards the Beedrillite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Route 115",
+  "trainer": "Mega Stone guard (Alakazite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_NOLAN"
+  ],
+  "notes": "Guards the Alakazite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Route 115 Great",
+  "trainer": "Mega Stone guard (Slowbronite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_STEVE_1"
+  ],
+  "notes": "Guards the Slowbronite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Route 116 Hp",
+  "trainer": "Mega Stone guard (Pinsirite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SHANE"
+  ],
+  "notes": "Guards the Pinsirite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "8 - Flannery",
+  "location": "Route 117 Great",
+  "trainer": "Mega Stone guard (Pidgeotite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TAMMY"
+  ],
+  "notes": "Guards the Pidgeotite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 118 Hyper",
+  "trainer": "Mega Stone guard (Scizorite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_PERRY"
+  ],
+  "notes": "Guards the Scizorite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119",
+  "trainer": "Mega Stone guard (Altarianite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_PHIL"
+  ],
+  "notes": "Guards the Altarianite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 119 Hyper Potion",
+  "trainer": "Mega Stone guard (Heracronite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_RACHEL"
+  ],
+  "notes": "Guards the Heracronite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "New Mauville Ultra",
+  "trainer": "Mega Stone guard (Ampharosite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ROBERT_1"
+  ],
+  "notes": "Guards the Ampharosite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "New Mauville Full",
+  "trainer": "Mega Stone guard (Manectite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_RILEY"
+  ],
+  "notes": "Guards the Manectite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 123 Ultra",
+  "trainer": "Mega Stone guard (Banettite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TAKASHI"
+  ],
+  "notes": "Guards the Banettite: talk to battle, win to get it. Difficulty: low (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 123",
+  "trainer": "Mega Stone guard (Garchompite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_HIDEO"
+  ],
+  "notes": "Guards the Garchompite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 123",
+  "trainer": "Mega Stone guard (Lopunnite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KEIGO"
+  ],
+  "notes": "Guards the Lopunnite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 123 Revival",
+  "trainer": "Mega Stone guard (Lucarionite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_LEONEL"
+  ],
+  "notes": "Guards the Lucarionite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 105",
+  "trainer": "Mega Stone guard (Aggronite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_AURON"
+  ],
+  "notes": "Guards the Aggronite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "9 - Winona",
+  "location": "Route 108 Star",
+  "trainer": "Mega Stone guard (Medichamite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_PRESLEY"
+  ],
+  "notes": "Guards the Medichamite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 120",
+  "trainer": "Mega Stone guard (Gardevoirite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JENNIFER"
+  ],
+  "notes": "Guards the Gardevoirite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 120 Hyper",
+  "trainer": "Mega Stone guard (Galladite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_JENNA"
+  ],
+  "notes": "Guards the Galladite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 121",
+  "trainer": "Mega Stone guard (Absolite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_VANESSA"
+  ],
+  "notes": "Guards the Absolite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Route 121",
+  "trainer": "Mega Stone guard (Salamencite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WALTER_1"
+  ],
+  "notes": "Guards the Salamencite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "10 - Mt. Pyre",
+  "location": "Mt Pyre 3F Super",
+  "trainer": "Mega Stone guard (Gengarite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_KAYLA"
+  ],
+  "notes": "Guards the Gengarite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Magma Hideout 2F 2R Max",
+  "trainer": "Mega Stone guard (Steelixite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_TASHA"
+  ],
+  "notes": "Guards the Steelixite: talk to battle, win to get it. Difficulty: low (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Magma Hideout 3F 3R Ecape",
+  "trainer": "Mega Stone guard (Houndoominite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_GABRIELLE_1"
+  ],
+  "notes": "Guards the Houndoominite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "11 - Hideouts",
+  "location": "Aqua Hideout B1F",
+  "trainer": "Mega Stone guard (Gyaradosite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ZANDER"
+  ],
+  "notes": "Guards the Gyaradosite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Shoal Cave Ice Room Never Melt",
+  "trainer": "Mega Stone guard (Glalitite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SHIRLEY"
+  ],
+  "notes": "Guards the Glalitite: talk to battle, win to get it. Difficulty: low (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Shoal Cave Stairs Room Ice",
+  "trainer": "Mega Stone guard (Barbaracite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SHEILA"
+  ],
+  "notes": "Guards the Barbaracite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Route 124 Blue",
+  "trainer": "Mega Stone guard (Sharpedonite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_SPENCER"
+  ],
+  "notes": "Guards the Sharpedonite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "12 - Tate & Liza",
+  "location": "Route 124 Yellow",
+  "trainer": "Mega Stone guard (Metagrossite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ISABELLA"
+  ],
+  "notes": "Guards the Metagrossite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Route 127",
+  "trainer": "Mega Stone guard (Swampertite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_ROLAND"
+  ],
+  "notes": "Guards the Swampertite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Route 127",
+  "trainer": "Mega Stone guard (Sceptilite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_CHAD"
+  ],
+  "notes": "Guards the Sceptilite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ },
+ {
+  "split": "14 - Juan",
+  "location": "Route 126 Green",
+  "trainer": "Mega Stone guard (Blazikenite)",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_MYLES"
+  ],
+  "notes": "Guards the Blazikenite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery."
+ }
+]
