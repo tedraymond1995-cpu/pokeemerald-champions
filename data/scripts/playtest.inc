@@ -116,6 +116,7 @@ Playtest_EventScript_Setup::
 	@ so the Champions' Hall attendant in the League lobby lets you in.
 	special Playtest_DefeatAllTrainers
 	setflag FLAG_SYS_GAME_CLEAR
+	clearflag FLAG_HIDE_CHAMPIONS_GUIDES
 
 	@ Every town and city can be flown to.
 	setflag FLAG_VISITED_LITTLEROOT_TOWN

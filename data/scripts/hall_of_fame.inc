@@ -1,4 +1,5 @@
 EverGrandeCity_HallOfFame_EventScript_SetGameClearFlags::
+	clearflag FLAG_HIDE_CHAMPIONS_GUIDES @ Pokémon Emerald Champions: the Champions' Hall guides appear
 	special SetChampionSaveWarp
 	setflag FLAG_IS_CHAMPION
 	call EverGrandeCity_HallOfFame_EventScript_ResetDefeatedEventLegendaries
