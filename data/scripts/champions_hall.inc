@@ -30,14 +30,22 @@ ChampionsHall_EventScript_GateKeeper::
 ChampionsHall_EventScript_GateKeeperInfo::
 	goto_if_set FLAG_CHAMPIONS_PEAK_OPEN, ChampionsHall_EventScript_GateKeeperOpen
 	msgbox ChampionsHall_Text_GateKeeperInfo, MSGBOX_DEFAULT
-	release
-	end
+	goto ChampionsHall_EventScript_GateOfferLobby
 ChampionsHall_EventScript_GateKeeperOpen::
 	msgbox ChampionsHall_Text_GateOpen, MSGBOX_DEFAULT
-	release
-	end
+	goto ChampionsHall_EventScript_GateOfferLobby
 ChampionsHall_EventScript_GateGuard::
-	msgbox ChampionsHall_Text_GateGuard, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox ChampionsHall_Text_GateGuard, MSGBOX_DEFAULT
+ChampionsHall_EventScript_GateOfferLobby::
+	msgbox ChampionsHall_Text_GateBackToLobby, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, ChampionsHall_EventScript_GateStay
+	closemessage
+	warp MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F, 17, 6
+	waitstate
+ChampionsHall_EventScript_GateStay::
+	release
 	end
 ChampionsGate::
 	msgbox ChampionsHall_Text_GateReward, MSGBOX_DEFAULT
@@ -547,6 +555,10 @@ ChampionsHall_Text_GateOpen:
 ChampionsHall_Text_GateGuard:
 	.string "Only one who has beaten all fifteen\n"
 	.string "leaders may challenge CYNTHIA.$"
+
+ChampionsHall_Text_GateBackToLobby:
+	.string "Shall I take you back to the\n"
+	.string "POKéMON LEAGUE lobby?$"
 
 ChampionsHall_Text_PeakOpen:
 	.string "That was the last of the fifteen!\p"
