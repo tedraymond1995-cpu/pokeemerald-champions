@@ -1418,7 +1418,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Garchomp** @ Focus Sash, Lv 46, Rough Skin, (fits its moves): Earthquake, Dragon Claw, Stone Edge, Fire Fang
   - **Excadrill** @ Excadrite, Lv 47, Mold Breaker, Jolly: Swords Dance, Earthquake, Iron Head, Rock Slide
 
-**Mega Stone guard (Blastoisinite)**, Route 113 Hyper (Optional)
+**Mega Stone guard (Blastoisinite)**, Route 113 (Optional)
 
 > Guards the Blastoisinite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1427,7 +1427,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Rotom-Wash** @ Sitrus Berry, Lv 45, Levitate, (fits its moves): Hydro Pump, Thunderbolt, Will-O-Wisp, Volt Switch
   - **Blastoise** @ Blastoisinite, Lv 46, Torrent, Modest: Water Pulse, Dark Pulse, Aura Sphere, Rapid Spin
 
-**Mega Stone guard (Mawilite)**, Route 113 Super (Optional)
+**Mega Stone guard (Mawilite)**, Route 113 (Optional)
 
 > Guards the Mawilite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1438,7 +1438,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Aegislash** @ Leftovers, Lv 46, Stance Change, (fits its moves): King's Shield, Shadow Ball, Flash Cannon, Shadow Sneak
   - **Mawile** @ Mawilite, Lv 47, Intimidate, Adamant: Play Rough, Iron Head, Sucker Punch, Swords Dance
 
-**Mega Stone guard (Cameruptite)**, Fiery Path Fire (Optional)
+**Mega Stone guard (Cameruptite)**, Fiery Path (Optional)
 
 > Guards the Cameruptite: talk to battle, win to get it. Difficulty: low (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1446,7 +1446,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Weezing** @ Black Sludge, Lv 44, Levitate, (fits its moves): Sludge Bomb, Fire Blast, Will-O-Wisp, Pain Split
   - **Camerupt** @ Cameruptite, Lv 44, Solid Rock, Modest: Earth Power, Fire Blast, Ancient Power, Stealth Rock
 
-**Mega Stone guard (Dragoninite)**, Meteor Falls 1F 1R Moon (Optional)
+**Mega Stone guard (Dragoninite)**, Meteor Falls 1F 1R (Optional)
 
 > Guards the Dragoninite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1457,7 +1457,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Druddigon** @ Rocky Helmet, Lv 46, Rough Skin, (fits its moves): Dragon Tail, Gunk Shot, Sucker Punch, Glare
   - **Dragonite** @ Dragoninite, Lv 47, Inner Focus, Adamant: Dragon Dance, Extreme Speed, Earthquake, Fire Punch
 
-**Mega Stone guard (Beedrillite)**, Route 115 Super (Optional)
+**Mega Stone guard (Beedrillite)**, Route 115 (Optional)
 
 > Guards the Beedrillite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1477,7 +1477,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Gallade** @ Sitrus Berry, Lv 46, Sharpness, (fits its moves): Psycho Cut, Sacred Sword, Leaf Blade, Swords Dance
   - **Alakazam** @ Alakazite, Lv 47, Magic Guard, Timid: Psychic, Focus Blast, Shadow Ball, Calm Mind
 
-**Mega Stone guard (Slowbronite)**, Route 115 Great (Optional)
+**Mega Stone guard (Slowbronite)**, Route 115 (Optional)
 
 > Guards the Slowbronite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1486,7 +1486,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Quagsire** @ Leftovers, Lv 45, Unaware, (fits its moves): Earthquake, Scald, Recover, Toxic
   - **Slowbro** @ Slowbronite, Lv 46, Regenerator, Bold: Scald, Psychic, Slack Off, Calm Mind
 
-**Mega Stone guard (Pinsirite)**, Route 116 Hp (Optional)
+**Mega Stone guard (Pinsirite)**, Route 116 (Optional)
 
 > Guards the Pinsirite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1495,7 +1495,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Kleavor** @ Focus Sash, Lv 45, Sharpness, (fits its moves): Stone Axe, X-Scissor, Close Combat, Swords Dance
   - **Pinsir** @ Pinsirite, Lv 46, Hyper Cutter, Jolly: Return, Close Combat, Earthquake, Swords Dance
 
-**Mega Stone guard (Pidgeotite)**, Route 117 Great (Optional)
+**Mega Stone guard (Pidgeotite)**, Route 117 (Optional)
 
 > Guards the Pidgeotite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1860,7 +1860,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Hatterene** @ Sitrus Berry, Lv 49, Magic Bounce, Quiet: Trick Room, Dazzling Gleam, Psychic, Protect
   - **Mimikyu** @ Life Orb, Lv 50, Disguise, Brave: Swords Dance, Play Rough, Shadow Claw, Shadow Sneak
 
-**Mega Stone guard (Scizorite)**, Route 118 Hyper (Optional)
+**Mega Stone guard (Scizorite)**, Route 118 (Optional)
 
 > Guards the Scizorite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1880,7 +1880,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Corviknight** @ Leftovers, Lv 54, Mirror Armor, (fits its moves): Brave Bird, Iron Head, Bulk Up, Roost
   - **Altaria** @ Altarianite, Lv 55, Natural Cure, Adamant: Dragon Dance, Double-Edge, Earthquake, Roost
 
-**Mega Stone guard (Heracronite)**, Route 119 Hyper Potion (Optional)
+**Mega Stone guard (Heracronite)**, Route 119 (Optional)
 
 > Guards the Heracronite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1891,7 +1891,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Volcarona** @ Heavy-Duty Boots, Lv 55, Flame Body, (fits its moves): Quiver Dance, Fiery Dance, Bug Buzz, Giga Drain
   - **Heracross** @ Heracronite, Lv 56, Guts, Jolly: Pin Missile, Close Combat, Rock Blast, Swords Dance
 
-**Mega Stone guard (Ampharosite)**, New Mauville Ultra (Optional)
+**Mega Stone guard (Ampharosite)**, New Mauville (Optional)
 
 > Guards the Ampharosite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1900,7 +1900,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Porygon2** @ Eviolite, Lv 49, Trace, (fits its moves): Tri Attack, Ice Beam, Recover, Thunder Wave
   - **Ampharos** @ Ampharosite, Lv 50, Static, Modest: Thunderbolt, Dragon Pulse, Focus Blast, Volt Switch
 
-**Mega Stone guard (Manectite)**, New Mauville Full (Optional)
+**Mega Stone guard (Manectite)**, New Mauville (Optional)
 
 > Guards the Manectite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1909,7 +1909,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Klinklang** @ Leftovers, Lv 49, Clear Body, (fits its moves): Shift Gear, Gear Grind, Wild Charge, Substitute
   - **Manectric** @ Manectite, Lv 50, Lightning Rod, Timid: Thunderbolt, Flamethrower, Overheat, Volt Switch
 
-**Mega Stone guard (Banettite)**, Route 123 Ultra (Optional)
+**Mega Stone guard (Banettite)**, Route 123 (Optional)
 
 > Guards the Banettite: talk to battle, win to get it. Difficulty: low (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1939,7 +1939,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Lucario** @ Life Orb, Lv 55, Justified, (fits its moves): Close Combat, Extreme Speed, Meteor Mash, Swords Dance
   - **Lopunny** @ Lopunnite, Lv 56, Limber, Jolly: Fake Out, High Jump Kick, Return, Ice Punch
 
-**Mega Stone guard (Lucarionite)**, Route 123 Revival (Optional)
+**Mega Stone guard (Lucarionite)**, Route 123 (Optional)
 
 > Guards the Lucarionite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -1959,7 +1959,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Bastiodon** @ Leftovers, Lv 49, Sturdy, (fits its moves): Stealth Rock, Metal Burst, Roar, Rock Blast
   - **Aggron** @ Aggronite, Lv 50, Sturdy, Impish: Heavy Slam, Earthquake, Stone Edge, Stealth Rock
 
-**Mega Stone guard (Medichamite)**, Route 108 Star (Optional)
+**Mega Stone guard (Medichamite)**, Route 108 (Optional)
 
 > Guards the Medichamite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -2171,7 +2171,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Azumarill** @ Sitrus Berry, Lv 58, Huge Power, (fits its moves): Aqua Jet, Play Rough, Knock Off, Belly Drum
   - **Gardevoir** @ Gardevoirite, Lv 59, Trace, Timid: Hyper Voice, Psyshock, Mystical Fire, Calm Mind
 
-**Mega Stone guard (Galladite)**, Route 120 Hyper (Optional)
+**Mega Stone guard (Galladite)**, Route 120 (Optional)
 
 > Guards the Galladite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -2200,7 +2200,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Goodra** @ Assault Vest, Lv 58, Sap Sipper, (fits its moves): Draco Meteor, Fire Blast, Thunderbolt, Sludge Bomb
   - **Salamence** @ Salamencite, Lv 59, Intimidate, Adamant: Dragon Dance, Double-Edge, Earthquake, Roost
 
-**Mega Stone guard (Gengarite)**, Mt Pyre 3F Super (Optional)
+**Mega Stone guard (Gengarite)**, Mt. Pyre 3F (Optional)
 
 > Guards the Gengarite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -2366,7 +2366,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Camerupt** @ Sitrus Berry, Lv 55, Solid Rock, (fits its moves): Earth Power, Lava Plume, Stealth Rock, Yawn
   - **Houndoom** @ Focus Sash, Lv 56, Flash Fire, Timid: Fire Blast, Dark Pulse, Sludge Bomb, Nasty Plot
 
-**Mega Stone guard (Steelixite)**, Magma Hideout 2F 2R Max (Optional)
+**Mega Stone guard (Steelixite)**, Magma Hideout 2F 2R (Optional)
 
 > Guards the Steelixite: talk to battle, win to get it. Difficulty: low (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -2374,7 +2374,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Camerupt** @ Sitrus Berry, Lv 58, Solid Rock, (fits its moves): Earth Power, Fire Blast, Stealth Rock, Yawn
   - **Steelix** @ Steelixite, Lv 58, Sturdy, Impish: Heavy Slam, Earthquake, Stealth Rock, Roar
 
-**Mega Stone guard (Houndoominite)**, Magma Hideout 3F 3R Ecape (Optional)
+**Mega Stone guard (Houndoominite)**, Magma Hideout 3F 3R (Optional)
 
 > Guards the Houndoominite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -2499,7 +2499,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Reuniclus** @ Life Orb, Lv 65, Magic Guard, Quiet: Expanding Force, Focus Blast, Shadow Ball, Protect
   - **Metagross** @ Metagrossite, Lv 65, Clear Body, Brave: Meteor Mash, Zen Headbutt, Ice Punch, Protect
 
-**Mega Stone guard (Glalitite)**, Shoal Cave Ice Room Never Melt (Optional)
+**Mega Stone guard (Glalitite)**, Shoal Cave Ice Room (Optional)
 
 > Guards the Glalitite: talk to battle, win to get it. Difficulty: low (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -2507,7 +2507,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Cloyster** @ White Herb, Lv 63, Skill Link, (fits its moves): Shell Smash, Icicle Spear, Rock Blast, Liquidation
   - **Glalie** @ Glalitite, Lv 63, Inner Focus, Jolly: Explosion, Return, Earthquake, Freeze-Dry
 
-**Mega Stone guard (Barbaracite)**, Shoal Cave Stairs Room Ice (Optional)
+**Mega Stone guard (Barbaracite)**, Shoal Cave Stairs Room (Optional)
 
 > Guards the Barbaracite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -2516,7 +2516,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Corsola-Galar** @ Eviolite, Lv 64, Cursed Body, (fits its moves): Night Shade, Will-O-Wisp, Strength Sap, Haze
   - **Barbaracle** @ Barbaracite, Lv 65, Tough Claws, Adamant: Shell Smash, Stone Edge, Razor Shell, Earthquake
 
-**Mega Stone guard (Sharpedonite)**, Route 124 Blue (Optional)
+**Mega Stone guard (Sharpedonite)**, Route 124 (Optional)
 
 > Guards the Sharpedonite: talk to battle, win to get it. Difficulty: mid (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -2525,7 +2525,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Toxapex** @ Black Sludge, Lv 64, Regenerator, (fits its moves): Scald, Toxic, Recover, Haze
   - **Sharpedo** @ Sharpedonite, Lv 65, Speed Boost, Adamant: Crunch, Waterfall, Psychic Fangs, Protect
 
-**Mega Stone guard (Metagrossite)**, Route 124 Yellow (Optional)
+**Mega Stone guard (Metagrossite)**, Route 124 (Optional)
 
 > Guards the Metagrossite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
@@ -2802,7 +2802,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Ferrothorn** @ Leftovers, Lv 69, Iron Barbs, (fits its moves): Stealth Rock, Leech Seed, Power Whip, Gyro Ball
   - **Sceptile** @ Sceptilite, Lv 70, Overgrow, Naive: Leaf Blade, Dragon Claw, Earthquake, Focus Blast
 
-**Mega Stone guard (Blazikenite)**, Route 126 Green (Optional)
+**Mega Stone guard (Blazikenite)**, Route 126 (Optional)
 
 > Guards the Blazikenite: talk to battle, win to get it. Difficulty: high (the stone's usefulness). The ace is the stone's Mega. Mega Evolution needs the Mega Ring from Flannery.
 
