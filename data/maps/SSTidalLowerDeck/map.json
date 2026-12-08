@@ -25,14 +25,5 @@
     }
   ],
   "coord_events": [],
-  "bg_events": [
-    {
-      "type": "hidden_item",
-      "x": 0,
-      "y": 2,
-      "elevation": 0,
-      "item": "ITEM_LEFTOVERS",
-      "flag": "FLAG_HIDDEN_ITEM_SS_TIDAL_LOWER_DECK_LEFTOVERS"
-    }
-  ]
+  "bg_events": []
 }

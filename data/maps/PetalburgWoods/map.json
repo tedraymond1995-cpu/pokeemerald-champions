@@ -252,14 +252,6 @@
       "script": "EventScript_HoneyTreeSign"
     },
     {
-      "type": "hidden_item",
-      "x": 4,
-      "y": 19,
-      "elevation": 3,
-      "item": "ITEM_POKE_BALL",
-      "flag": "FLAG_HIDDEN_ITEM_PETALBURG_WOODS_POKE_BALL"
-    },
-    {
       "type": "sign",
       "x": 11,
       "y": 8,
