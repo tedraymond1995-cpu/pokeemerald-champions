@@ -25,10 +25,14 @@ LilycoveCity_DepartmentStore_4F_EventScript_ClerkLeft::
 
 	.align 2
 LilycoveCity_DepartmentStore_4F_Pokemart_AttackTMs:
-	.2byte ITEM_TM_FIRE_BLAST
-	.2byte ITEM_TM_THUNDER
-	.2byte ITEM_TM_BLIZZARD
-	.2byte ITEM_TM_HYPER_BEAM
+	.2byte ITEM_TM_FEINT_ATTACK
+	.2byte ITEM_TM_ELECTROWEB
+	.2byte ITEM_TM_SEISMIC_TOSS
+	.2byte ITEM_TM_NIGHT_SHADE
+	.2byte ITEM_TM_ROCK_TOMB
+	.2byte ITEM_TM_SMART_STRIKE
+	.2byte ITEM_TM_U_TURN
+	.2byte ITEM_TM_VOLT_SWITCH
 	pokemartlistend
 
 LilycoveCity_DepartmentStore_4F_EventScript_ClerkRight::
@@ -43,10 +47,13 @@ LilycoveCity_DepartmentStore_4F_EventScript_ClerkRight::
 
 	.align 2
 LilycoveCity_DepartmentStore_4F_Pokemart_DefenseTMs:
-	.2byte ITEM_TM_PROTECT
 	.2byte ITEM_TM_TAILWIND
-	.2byte ITEM_TM_REFLECT
-	.2byte ITEM_TM_LIGHT_SCREEN
+	.2byte ITEM_TM_THUNDER_WAVE
+	.2byte ITEM_TM_WILL_O_WISP
+	.2byte ITEM_TM_ICY_WIND
+	.2byte ITEM_TM_STEALTH_ROCK
+	.2byte ITEM_TM_TRICK_ROOM
+	.2byte ITEM_TM_HEAL_PULSE
 	pokemartlistend
 
 LilycoveCity_DepartmentStore_4F_Text_AttackOrDefenseTM:

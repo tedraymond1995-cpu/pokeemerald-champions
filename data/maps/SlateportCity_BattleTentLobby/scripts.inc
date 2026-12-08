@@ -370,7 +370,7 @@ SlateportCity_BattleTentLobby_Text_CouldntFindMonForMe:
 	.string "Just, you know, take this!$"
 
 SlateportCity_BattleTentLobby_Text_ExplainTorment:
-	.string "That's, like, TM41, you know?\n"
+	.string "That's, like, TM18, you know?\n"
 	.string "Hey, it's WILL-O-WISP, you hearing me?\p"
 	.string "Like, it burns the other guy,\n"
 	.string "and cuts his ATTACK, see?\p"
