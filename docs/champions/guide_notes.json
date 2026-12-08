@@ -3547,7 +3547,7 @@
  },
  {
   "split": "8 - Flannery",
-  "location": "Route 113 Hyper",
+  "location": "Route 113",
   "trainer": "Mega Stone guard (Blastoisinite)",
   "role": "Optional",
   "battle": "Single",
@@ -3558,7 +3558,7 @@
  },
  {
   "split": "8 - Flannery",
-  "location": "Route 113 Super",
+  "location": "Route 113",
   "trainer": "Mega Stone guard (Mawilite)",
   "role": "Optional",
   "battle": "Single",
@@ -3569,7 +3569,7 @@
  },
  {
   "split": "8 - Flannery",
-  "location": "Fiery Path Fire",
+  "location": "Fiery Path",
   "trainer": "Mega Stone guard (Cameruptite)",
   "role": "Optional",
   "battle": "Single",
@@ -3580,7 +3580,7 @@
  },
  {
   "split": "8 - Flannery",
-  "location": "Meteor Falls 1F 1R Moon",
+  "location": "Meteor Falls 1F 1R",
   "trainer": "Mega Stone guard (Dragoninite)",
   "role": "Optional",
   "battle": "Single",
@@ -3591,7 +3591,7 @@
  },
  {
   "split": "8 - Flannery",
-  "location": "Route 115 Super",
+  "location": "Route 115",
   "trainer": "Mega Stone guard (Beedrillite)",
   "role": "Optional",
   "battle": "Single",
@@ -3613,7 +3613,7 @@
  },
  {
   "split": "8 - Flannery",
-  "location": "Route 115 Great",
+  "location": "Route 115",
   "trainer": "Mega Stone guard (Slowbronite)",
   "role": "Optional",
   "battle": "Single",
@@ -3624,7 +3624,7 @@
  },
  {
   "split": "8 - Flannery",
-  "location": "Route 116 Hp",
+  "location": "Route 116",
   "trainer": "Mega Stone guard (Pinsirite)",
   "role": "Optional",
   "battle": "Single",
@@ -3635,7 +3635,7 @@
  },
  {
   "split": "8 - Flannery",
-  "location": "Route 117 Great",
+  "location": "Route 117",
   "trainer": "Mega Stone guard (Pidgeotite)",
   "role": "Optional",
   "battle": "Single",
@@ -3646,7 +3646,7 @@
  },
  {
   "split": "9 - Winona",
-  "location": "Route 118 Hyper",
+  "location": "Route 118",
   "trainer": "Mega Stone guard (Scizorite)",
   "role": "Optional",
   "battle": "Single",
@@ -3668,7 +3668,7 @@
  },
  {
   "split": "9 - Winona",
-  "location": "Route 119 Hyper Potion",
+  "location": "Route 119",
   "trainer": "Mega Stone guard (Heracronite)",
   "role": "Optional",
   "battle": "Single",
@@ -3679,7 +3679,7 @@
  },
  {
   "split": "9 - Winona",
-  "location": "New Mauville Ultra",
+  "location": "New Mauville",
   "trainer": "Mega Stone guard (Ampharosite)",
   "role": "Optional",
   "battle": "Single",
@@ -3690,7 +3690,7 @@
  },
  {
   "split": "9 - Winona",
-  "location": "New Mauville Full",
+  "location": "New Mauville",
   "trainer": "Mega Stone guard (Manectite)",
   "role": "Optional",
   "battle": "Single",
@@ -3701,7 +3701,7 @@
  },
  {
   "split": "9 - Winona",
-  "location": "Route 123 Ultra",
+  "location": "Route 123",
   "trainer": "Mega Stone guard (Banettite)",
   "role": "Optional",
   "battle": "Single",
@@ -3734,7 +3734,7 @@
  },
  {
   "split": "9 - Winona",
-  "location": "Route 123 Revival",
+  "location": "Route 123",
   "trainer": "Mega Stone guard (Lucarionite)",
   "role": "Optional",
   "battle": "Single",
@@ -3756,7 +3756,7 @@
  },
  {
   "split": "9 - Winona",
-  "location": "Route 108 Star",
+  "location": "Route 108",
   "trainer": "Mega Stone guard (Medichamite)",
   "role": "Optional",
   "battle": "Single",
@@ -3778,7 +3778,7 @@
  },
  {
   "split": "10 - Mt. Pyre",
-  "location": "Route 120 Hyper",
+  "location": "Route 120",
   "trainer": "Mega Stone guard (Galladite)",
   "role": "Optional",
   "battle": "Single",
@@ -3811,7 +3811,7 @@
  },
  {
   "split": "10 - Mt. Pyre",
-  "location": "Mt Pyre 3F Super",
+  "location": "Mt. Pyre 3F",
   "trainer": "Mega Stone guard (Gengarite)",
   "role": "Optional",
   "battle": "Single",
@@ -3822,7 +3822,7 @@
  },
  {
   "split": "11 - Hideouts",
-  "location": "Magma Hideout 2F 2R Max",
+  "location": "Magma Hideout 2F 2R",
   "trainer": "Mega Stone guard (Steelixite)",
   "role": "Optional",
   "battle": "Single",
@@ -3833,7 +3833,7 @@
  },
  {
   "split": "11 - Hideouts",
-  "location": "Magma Hideout 3F 3R Ecape",
+  "location": "Magma Hideout 3F 3R",
   "trainer": "Mega Stone guard (Houndoominite)",
   "role": "Optional",
   "battle": "Single",
@@ -3855,7 +3855,7 @@
  },
  {
   "split": "12 - Tate & Liza",
-  "location": "Shoal Cave Ice Room Never Melt",
+  "location": "Shoal Cave Ice Room",
   "trainer": "Mega Stone guard (Glalitite)",
   "role": "Optional",
   "battle": "Single",
@@ -3866,7 +3866,7 @@
  },
  {
   "split": "12 - Tate & Liza",
-  "location": "Shoal Cave Stairs Room Ice",
+  "location": "Shoal Cave Stairs Room",
   "trainer": "Mega Stone guard (Barbaracite)",
   "role": "Optional",
   "battle": "Single",
@@ -3877,7 +3877,7 @@
  },
  {
   "split": "12 - Tate & Liza",
-  "location": "Route 124 Blue",
+  "location": "Route 124",
   "trainer": "Mega Stone guard (Sharpedonite)",
   "role": "Optional",
   "battle": "Single",
@@ -3888,7 +3888,7 @@
  },
  {
   "split": "12 - Tate & Liza",
-  "location": "Route 124 Yellow",
+  "location": "Route 124",
   "trainer": "Mega Stone guard (Metagrossite)",
   "role": "Optional",
   "battle": "Single",
@@ -3921,7 +3921,7 @@
  },
  {
   "split": "14 - Juan",
-  "location": "Route 126 Green",
+  "location": "Route 126",
   "trainer": "Mega Stone guard (Blazikenite)",
   "role": "Optional",
   "battle": "Single",
