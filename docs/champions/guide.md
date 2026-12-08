@@ -511,7 +511,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Ditto** @ Choice Scarf, Lv 26, Imposter, (fits its moves): Transform
   - **Munchlax** @ Eviolite, Lv 27, Thick Fat, (fits its moves): Body Slam, Curse, Rest, Crunch
 
-**Bug Maniac Derek**, Route 117 (Optional)
+**Bug Maniac Derek**, Route 117
 
 > Optional. Idea: one Quiver Dance. TRAP: Tinted Lens Venomoth hits hard even into resistances; Intimidate Masquerain.
 
@@ -525,7 +525,7 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Clefairy** @ Eviolite, Lv 26, Friend Guard, (fits its moves): Follow Me, Helping Hand, Moonblast, Thunder Wave
   - **Linoone** @ Sitrus Berry, Lv 27, Gluttony, Jolly: Belly Drum, Extreme Speed, Seed Bomb, Protect
 
-**Psychic Brandi**, Route 117 (Optional)
+**Psychic Brandi**, Route 117
 
 > Optional. Idea: you can't leave. TRAP: Shadow Tag Gothorita stops you from switching out; Thick Fat Grumpig.
 
@@ -545,6 +545,14 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
 
   - **Dodrio** @ Oran Berry, Lv 26, Early Bird, (fits its moves): Drill Peck, Jump Kick, Thrash, Quick Attack
   - **Fletchinder** @ Oran Berry, Lv 27, Gale Wings, (fits its moves): Acrobatics, Flame Charge, Roost, U-turn
+
+**Rival Wally**, Mauville City (Mini-boss)
+
+> Wally's first real battle, at the Mauville gym door. Every Pokémon holds an Eviolite. TRAP: Kirlia's Trace copies your lead's ability, and Thunder Wave slows your sweeper.
+
+  - **Kirlia** @ Eviolite, Lv 26, Trace, Modest: Psychic, Dazzling Gleam, Shadow Ball, Thunder Wave
+  - **Roselia** @ Eviolite, Lv 25, Natural Cure, (fits its moves): Giga Drain, Sludge Bomb, Extrasensory, Stun Spore
+  - **Swablu** @ Eviolite, Lv 25, Natural Cure, Bold: Dragon Pulse, Dazzling Gleam, Roost, Cotton Guard
 
 **Guitarist Shawn**, Mauville Gym
 
@@ -886,7 +894,9 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
 - **Meteor Falls 1F 1R**, Grass / cave, level 25: Solrock 10%, Lunatone 10%, Bagon 8%, Gible 8%, Axew 8%, Deino 8%, Jangmo-o 8%, Druddigon 8%, Noibat 8%, Swablu 8%, Cyclizar 8%, Tatsugiri 8%
 - **Meteor Falls 1F 2R**, Fishing (Super Rod), level 25: Barboach 26%, Goldeen 26%, Dratini 16%, Feebas 16%, Poliwag 16%
 - **Meteor Falls 1F 2R**, Grass / cave, level 25: Solrock 10%, Lunatone 10%, Bagon 8%, Gible 8%, Axew 8%, Deino 8%, Jangmo-o 8%, Druddigon 8%, Noibat 8%, Swablu 8%, Cyclizar 8%, Tatsugiri 8%
+- **Meteor Falls B1F 1R**, Fishing (Super Rod), level 25: Barboach 26%, Goldeen 26%, Dratini 16%, Feebas 16%, Poliwag 16%
 - **Meteor Falls B1F 1R**, Grass / cave, level 25: Solrock 10%, Lunatone 10%, Bagon 8%, Gible 8%, Axew 8%, Deino 8%, Jangmo-o 8%, Druddigon 8%, Noibat 8%, Swablu 8%, Cyclizar 8%, Tatsugiri 8%
+- **Meteor Falls B1F 2R**, Fishing (Super Rod), level 25: Barboach 26%, Goldeen 26%, Dratini 16%, Feebas 16%, Poliwag 16%
 - **Meteor Falls B1F 2R**, Grass / cave, level 25: Solrock 10%, Lunatone 10%, Bagon 8%, Gible 8%, Axew 8%, Deino 8%, Jangmo-o 8%, Druddigon 8%, Noibat 8%, Swablu 8%, Cyclizar 8%, Tatsugiri 8%
 - **Route 111**, Fishing (Super Rod), level 25: Barboach 26%, Wooper 26%, Stunfisk 16%, Corphish 16%, Psyduck 16%
 - **Route 111**, Grass / cave, level 25: Cacnea 10%, Hippopotas 10%, Silicobra 8%, Maractus 8%, Rhyhorn 8%, Yamask 8%, Skorupi 8%, Trapinch 8%, Baltoy 8%, Dwebble 8%, Numel 8%, Nosepass 8%
@@ -1215,6 +1225,10 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
 ### Wild Pokémon
 
 - **Jagged Pass**, Grass / cave, level 27: Nidoran F 10%, Nidoran M 10%, Gulpin 8%, Venonat 8%, Shroodle 8%, Ekans 8%, Foongus 8%, Budew 8%, Skrelp 8%, Venipede 8%, Zubat 8%, Croagunk 8%
+- **Mirage Tower 1F**, Grass / cave, level 27: Sandile 10%, Trapinch 10%, Gible 8%, Hippopotas 8%, Silicobra 8%, Sandygast 8%, Drilbur 8%, Baltoy 8%, Helioptile 8%, Dwebble 8%, Cacnea 8%, Skorupi 8%
+- **Mirage Tower 2F**, Grass / cave, level 27: Sandile 10%, Trapinch 10%, Gible 8%, Hippopotas 8%, Silicobra 8%, Sandygast 8%, Drilbur 8%, Baltoy 8%, Helioptile 8%, Dwebble 8%, Cacnea 8%, Skorupi 8%
+- **Mirage Tower 3F**, Grass / cave, level 27: Sandile 10%, Trapinch 10%, Gible 8%, Hippopotas 8%, Silicobra 8%, Sandygast 8%, Drilbur 8%, Baltoy 8%, Helioptile 8%, Dwebble 8%, Cacnea 8%, Skorupi 8%
+- **Mirage Tower 4F**, Grass / cave, level 27: Sandile 10%, Trapinch 10%, Gible 8%, Hippopotas 8%, Silicobra 8%, Sandygast 8%, Drilbur 8%, Baltoy 8%, Helioptile 8%, Dwebble 8%, Cacnea 8%, Skorupi 8%
 
 ### Trainers
 
@@ -1498,10 +1512,13 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
 - **Abandoned Ship Hidden Floor Corridors**, Surf, level 33: Tentacool 30%, Frillish 25%, Shellder 20%, Clauncher 15%, Dhelmise 10%
 - **Abandoned Ship Rooms B1F**, Fishing (Super Rod), level 33: Remoraid 26%, Finneon 26%, Qwilfish 16%, Bruxish 16%, Relicanth 16%
 - **Abandoned Ship Rooms B1F**, Surf, level 33: Tentacool 30%, Frillish 25%, Shellder 20%, Clauncher 15%, Dhelmise 10%
+- **Altering Cave**, Grass / cave, level 33: Smeargle 10%, Ditto 10%, Spinda 8%, Unown 8%, Delibird 8%, Stantler 8%, Dunsparce 8%, Shuckle 8%, Sableye 8%, Mawile 8%, Chatot 8%, Pachirisu 8%
 - **Dewford Town**, Surf, level 33: Tentacool 30%, Wingull 25%, Mantyke 20%, Wailmer 15%, Finizen 10%
 - **Littleroot Town**, Surf, level 33: Psyduck 30%, Marill 25%, Lotad 20%, Wooper 15%, Buizel 10%
 - **Meteor Falls 1F 1R**, Surf, level 33: Psyduck 30%, Marill 25%, Lotad 20%, Wooper 15%, Buizel 10%
 - **Meteor Falls 1F 2R**, Surf, level 33: Psyduck 30%, Marill 25%, Lotad 20%, Wooper 15%, Buizel 10%
+- **Meteor Falls B1F 1R**, Surf, level 33: Psyduck 30%, Marill 25%, Lotad 20%, Wooper 15%, Buizel 10%
+- **Meteor Falls B1F 2R**, Surf, level 33: Psyduck 30%, Marill 25%, Lotad 20%, Wooper 15%, Buizel 10%
 - **New Mauville Entrance**, Grass / cave, level 30: Magnemite 10%, Voltorb 10%, Voltorb Hisui 8%, Rotom 8%, Klink 8%, Porygon 8%, Elekid 8%, Tadbulb 8%, Toxel 8%, Dedenne 8%, Helioptile 8%, Pawmi 8%
 - **New Mauville Inside**, Grass / cave, level 30: Magnemite 10%, Voltorb 10%, Voltorb Hisui 8%, Rotom 8%, Klink 8%, Porygon 8%, Elekid 8%, Tadbulb 8%, Toxel 8%, Dedenne 8%, Helioptile 8%, Pawmi 8%
 - **Petalburg City**, Surf, level 33: Psyduck 30%, Marill 25%, Lotad 20%, Wooper 15%, Buizel 10%
@@ -1973,6 +1990,20 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
 - **Route 121**, Surf, level 34: Tentacool 30%, Wingull 25%, Mantyke 20%, Wailmer 15%, Finizen 10%
 - **Route 122**, Fishing (Super Rod), level 34: Remoraid 26%, Chinchou 26%, Qwilfish 16%, Luvdisc 16%, Skrelp 16%
 - **Route 122**, Surf, level 34: Tentacool 30%, Wingull 25%, Mantyke 20%, Wailmer 15%, Finizen 10%
+- **Safari Zone North**, Grass / cave, level 34: Kangaskhan 10%, Tauros 10%, Chansey 8%, Scyther 8%, Pinsir 8%, Heracross 8%, Nincada 8%, Gligar 8%, Wobbuffet 8%, Natu 8%, Doduo 8%, Exeggcute 8%
+- **Safari Zone North**, Rock Smash, level 34: Roggenrola 30%, Nacli 25%, Dwebble 20%, Larvitar 15%, Carbink 10%
+- **Safari Zone Northeast**, Grass / cave, level 34: Kangaskhan 10%, Tauros 10%, Chansey 8%, Scyther 8%, Pinsir 8%, Heracross 8%, Nincada 8%, Gligar 8%, Wobbuffet 8%, Natu 8%, Doduo 8%, Exeggcute 8%
+- **Safari Zone Northeast**, Rock Smash, level 34: Roggenrola 30%, Nacli 25%, Dwebble 20%, Larvitar 15%, Carbink 10%
+- **Safari Zone Northwest**, Fishing (Super Rod), level 34: Barboach 26%, Goldeen 26%, Poliwag 16%, Basculin 16%, Feebas 16%
+- **Safari Zone Northwest**, Grass / cave, level 34: Kangaskhan 10%, Tauros 10%, Chansey 8%, Scyther 8%, Pinsir 8%, Heracross 8%, Nincada 8%, Gligar 8%, Wobbuffet 8%, Natu 8%, Doduo 8%, Exeggcute 8%
+- **Safari Zone Northwest**, Surf, level 34: Psyduck 30%, Marill 25%, Lotad 20%, Wooper 15%, Buizel 10%
+- **Safari Zone South**, Grass / cave, level 34: Kangaskhan 10%, Tauros 10%, Chansey 8%, Scyther 8%, Pinsir 8%, Heracross 8%, Nincada 8%, Gligar 8%, Wobbuffet 8%, Natu 8%, Doduo 8%, Exeggcute 8%
+- **Safari Zone Southeast**, Fishing (Super Rod), level 34: Barboach 26%, Goldeen 26%, Poliwag 16%, Basculin 16%, Feebas 16%
+- **Safari Zone Southeast**, Grass / cave, level 34: Kangaskhan 10%, Tauros 10%, Chansey 8%, Scyther 8%, Pinsir 8%, Heracross 8%, Nincada 8%, Gligar 8%, Wobbuffet 8%, Natu 8%, Doduo 8%, Exeggcute 8%
+- **Safari Zone Southeast**, Surf, level 34: Psyduck 30%, Marill 25%, Lotad 20%, Wooper 15%, Buizel 10%
+- **Safari Zone Southwest**, Fishing (Super Rod), level 34: Barboach 26%, Goldeen 26%, Poliwag 16%, Basculin 16%, Feebas 16%
+- **Safari Zone Southwest**, Grass / cave, level 34: Kangaskhan 10%, Tauros 10%, Chansey 8%, Scyther 8%, Pinsir 8%, Heracross 8%, Nincada 8%, Gligar 8%, Wobbuffet 8%, Natu 8%, Doduo 8%, Exeggcute 8%
+- **Safari Zone Southwest**, Surf, level 34: Psyduck 30%, Marill 25%, Lotad 20%, Wooper 15%, Buizel 10%
 
 ### Trainers
 
@@ -2661,6 +2692,11 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
 
 ### Wild Pokémon
 
+- **Cave Of Origin 1F**, Grass / cave, level 45: Sableye 10%, Mawile 10%, Zubat 8%, Noibat 8%, Woobat 8%, Carbink 8%, Roggenrola 8%, Lunatone 8%, Solrock 8%, Golett 8%, Duskull 8%, Croagunk 8%
+- **Cave Of Origin Entrance**, Grass / cave, level 45: Sableye 10%, Mawile 10%, Zubat 8%, Noibat 8%, Woobat 8%, Carbink 8%, Roggenrola 8%, Lunatone 8%, Solrock 8%, Golett 8%, Duskull 8%, Croagunk 8%
+- **Cave Of Origin Unused Ruby Sapphire Map 1**, Grass / cave, level 45: Sableye 10%, Mawile 10%, Zubat 8%, Noibat 8%, Woobat 8%, Carbink 8%, Roggenrola 8%, Lunatone 8%, Solrock 8%, Golett 8%, Duskull 8%, Croagunk 8%
+- **Cave Of Origin Unused Ruby Sapphire Map 2**, Grass / cave, level 45: Sableye 10%, Mawile 10%, Zubat 8%, Noibat 8%, Woobat 8%, Carbink 8%, Roggenrola 8%, Lunatone 8%, Solrock 8%, Golett 8%, Duskull 8%, Croagunk 8%
+- **Cave Of Origin Unused Ruby Sapphire Map 3**, Grass / cave, level 45: Sableye 10%, Mawile 10%, Zubat 8%, Noibat 8%, Woobat 8%, Carbink 8%, Roggenrola 8%, Lunatone 8%, Solrock 8%, Golett 8%, Duskull 8%, Croagunk 8%
 - **Route 126**, Fishing (Super Rod), level 45: Feebas 26%, Arrokuda 26%, Qwilfish 16%, Basculin 16%, Relicanth 16%
 - **Route 126**, Surf, level 45: Seel 30%, Clauncher 25%, Wiglett 20%, Veluza 15%, Cramorant 10%
 - **Sky Pillar 1F**, Grass / cave, level 45: Swablu 10%, Noibat 10%, Dreepy 8%, Bagon 8%, Goomy 8%, Jangmo-o 8%, Deino 8%, Druddigon 8%, Drampa 8%, Sigilyph 8%, Bronzor 8%, Golett 8%
@@ -3070,6 +3106,13 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
 
 ## Split 18 - Champions' Hall (cap 100)
 
+### Wild Pokémon
+
+- **Artisan Cave 1F**, Grass / cave, level 60: Smeargle 10%, Ditto 10%, Zorua 8%, Zorua Hisui 8%, Porygon 8%, Eevee 8%, Rotom 8%, Mimikyu 8%, Spinda 8%, Kecleon 8%, Chatot 8%, Smoochum 8%
+- **Artisan Cave B1F**, Grass / cave, level 60: Smeargle 10%, Ditto 10%, Zorua 8%, Zorua Hisui 8%, Porygon 8%, Eevee 8%, Rotom 8%, Mimikyu 8%, Spinda 8%, Kecleon 8%, Chatot 8%, Smoochum 8%
+- **Desert Underpass**, Grass / cave, level 60: Gible 10%, Larvitar 10%, Trapinch 8%, Hippopotas 8%, Sandile 8%, Drilbur 8%, Silicobra 8%, Sandygast 8%, Cacnea 8%, Helioptile 8%, Rolycoly 8%, Skorupi 8%
+- **Meteor Falls Stevens Cave**, Grass / cave, level 60: Beldum 10%, Bagon 10%, Deino 8%, Goomy 8%, Dreepy 8%, Jangmo-o 8%, Frigibax 8%, Larvitar 8%, Gible 8%, Axew 8%, Dratini 8%, Cyclizar 8%
+
 ### Trainers
 
 **Leader Erika**, Scent Garden (guide in the Verdanturf Town Pokémon Center) (Boss)
@@ -3343,4 +3386,4 @@ Every item ball in Hoenn, by map (x, y). There are no hidden items.
 
 These tables still use Emerald's own Pokémon and levels (side areas and the post-game):
 
-Altering Cave (Grass / cave), Artisan Cave 1F (Grass / cave), Artisan Cave B1F (Grass / cave), Cave Of Origin 1F (Grass / cave), Cave Of Origin Entrance (Grass / cave), Cave Of Origin Unused Ruby Sapphire Map 1 (Grass / cave), Cave Of Origin Unused Ruby Sapphire Map 2 (Grass / cave), Cave Of Origin Unused Ruby Sapphire Map 3 (Grass / cave), Desert Underpass (Grass / cave), Littleroot Town (Fishing (Super Rod)), Meteor Falls B1F 1R (Fishing (Super Rod)), Meteor Falls B1F 1R (Surf), Meteor Falls B1F 2R (Fishing (Super Rod)), Meteor Falls B1F 2R (Surf), Meteor Falls Stevens Cave (Grass / cave), Mirage Tower 1F (Grass / cave), Mirage Tower 2F (Grass / cave), Mirage Tower 3F (Grass / cave), Mirage Tower 4F (Grass / cave), Safari Zone North (Grass / cave), Safari Zone North (Rock Smash), Safari Zone Northeast (Grass / cave), Safari Zone Northeast (Rock Smash), Safari Zone Northwest (Fishing (Super Rod)), Safari Zone Northwest (Grass / cave), Safari Zone Northwest (Surf), Safari Zone South (Grass / cave), Safari Zone Southeast (Fishing (Super Rod)), Safari Zone Southeast (Grass / cave), Safari Zone Southeast (Surf), Safari Zone Southwest (Fishing (Super Rod)), Safari Zone Southwest (Grass / cave), Safari Zone Southwest (Surf)
+Littleroot Town (Fishing (Super Rod))
