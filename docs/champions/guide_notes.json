@@ -614,7 +614,7 @@
   "split": "5 - Wattson",
   "location": "Route 117",
   "trainer": "Bug Maniac Derek",
-  "role": "Optional",
+  "role": "Mandatory",
   "battle": "Single",
   "ids": [
    "TRAINER_DEREK"
@@ -636,7 +636,7 @@
   "split": "5 - Wattson",
   "location": "Route 117",
   "trainer": "Psychic Brandi",
-  "role": "Optional",
+  "role": "Mandatory",
   "battle": "Single",
   "ids": [
    "TRAINER_BRANDI"
@@ -664,6 +664,17 @@
    "TRAINER_MELINA"
   ],
   "notes": "Optional. Idea: priority birds. TRAP: Gale Wings Fletchinder's Flying moves go first while it is at full HP."
+ },
+ {
+  "split": "5 - Wattson",
+  "location": "Mauville City",
+  "trainer": "Rival Wally",
+  "role": "Mini-boss",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WALLY_MAUVILLE"
+  ],
+  "notes": "Wally's first real battle, at the Mauville gym door. Every Pokémon holds an Eviolite. TRAP: Kirlia's Trace copies your lead's ability, and Thunder Wave slows your sweeper."
  },
  {
   "split": "5 - Wattson",
