@@ -4,11 +4,8 @@ DewfordTown_House2_MapScripts::
 DewfordTown_House2_EventScript_Man::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_SILK_SCARF, DewfordTown_House2_EventScript_ExplainSilkScarf
-	msgbox DewfordTown_House2_Text_WantYouToHaveSilkScarf, MSGBOX_DEFAULT
-	giveitem ITEM_SILK_SCARF
-	goto_if_eq VAR_RESULT, FALSE, DewfordTown_House2_EventScript_NoRoomForScarf
-	setflag FLAG_RECEIVED_SILK_SCARF
+	@ Pokémon Emerald Champions: no free Silk Scarf (type boosters are placed items)
+	msgbox DewfordTown_House2_Text_ScarfIsMine, MSGBOX_DEFAULT
 	release
 	end
 
@@ -55,3 +52,7 @@ DewfordTown_House2_Text_BrawlySoCool:
 	.string "He's so cool…\n"
 	.string "Everyone idolizes him.$"
 
+
+DewfordTown_House2_Text_ScarfIsMine:
+	.string "This SILK SCARF? It's my own.\n"
+	.string "Find one of your own out there!$"
