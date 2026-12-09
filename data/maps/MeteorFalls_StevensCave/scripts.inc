@@ -3,6 +3,8 @@ MeteorFalls_StevensCave_MapScripts::
 
 MeteorFalls_StevensCave_EventScript_Steven::
 	lock
+	@ Pokémon Emerald Champions: Steven's team is post-game strength, so he waits for the Hall of Fame
+	goto_if_unset FLAG_SYS_GAME_CLEAR, MeteorFalls_StevensCave_EventScript_NotYet
 	goto_if_set FLAG_DEFEATED_METEOR_FALLS_STEVEN, MeteorFalls_StevensCave_EventScript_Defeated
 	waitse
 	playse SE_PIN
@@ -55,3 +57,16 @@ MeteorFalls_StevensCave_Text_MyPredictionCameTrue:
 	.string "… … … … … …\p"
 	.string "Fufufu, even I couldn't tell you that.$"
 
+
+MeteorFalls_StevensCave_EventScript_NotYet::
+	applymovement LOCALID_METEOR_FALLS_STEVEN, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox MeteorFalls_StevensCave_Text_NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+MeteorFalls_StevensCave_Text_NotYet:
+	.string "STEVEN: {PLAYER}{KUN}! You found my\n"
+	.string "hiding place.\p"
+	.string "Become the CHAMPION first. Then come\n"
+	.string "back, and we'll have a real battle.$"
