@@ -16634,49 +16634,62 @@ Class: Rival
 Pic: Wally
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Altaria
-Level: 47
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Aerial Ace
-- Safeguard
-- Dragon Breath
+Altaria @ Leftovers
+Level: 98
+Ability: Natural Cure
+Nature: Jolly
 - Dragon Dance
+- Outrage
+- Earthquake
+- Roost
 
-Delcatty
-Level: 46
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Sing
-- Assist
-- Charm
-- Feint Attack
+Delcatty @ Life Orb
+Level: 97
+Ability: Wonder Skin
+Nature: Jolly
+- Fake Out
+- Double-Edge
+- Sucker Punch
+- Wild Charge
 
-Roselia
-Level: 47
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Magical Leaf
-- Leech Seed
-- Giga Drain
-- Toxic
+Roserade @ Focus Sash
+Level: 98
+Ability: Technician
+Nature: Timid
+- Sleep Powder
+- Leaf Storm
+- Sludge Bomb
+- Spikes
 
-Magneton
-Level: 44
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Supersonic
+Magnezone @ Choice Specs
+Level: 98
+Ability: Analytic
+Nature: Modest
 - Thunderbolt
-- Tri Attack
-- Screech
+- Flash Cannon
+- Volt Switch
+- Body Press
 
-Gardevoir
-Level: 48
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Team
-- Calm Mind
+Gallade @ Life Orb
+Level: 99
+Ability: Sharpness
+Nature: Jolly
+- Swords Dance
+- Sacred Sword
+- Psycho Cut
+- Leaf Blade
+
+Gardevoir @ Gardevoirite
+Level: 100
+Ability: Trace
+Nature: Timid
+- Hyper Voice
 - Psychic
-- Future Sight
+- Focus Blast
+- Calm Mind
 
 === TRAINER_WALLY_VR_3 ===
 Name: WALLY
@@ -21843,57 +21856,62 @@ Class: Rival
 Pic: Steven
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Basic Trainer
 
-Skarmory
-Level: 77
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Toxic
-- Aerial Ace
+Skarmory @ Rocky Helmet
+Level: 98
+Ability: Sturdy
+Nature: Impish
 - Spikes
-- Steel Wing
+- Brave Bird
+- Roost
+- Whirlwind
 
-Claydol
-Level: 75
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Claydol @ Light Clay
+Level: 98
+Ability: Levitate
+Nature: Bold
 - Reflect
 - Light Screen
-- Ancient Power
-- Earthquake
+- Stealth Rock
+- Earth Power
 
-Aggron
-Level: 76
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder
-- Earthquake
-- Solar Beam
-- Dragon Claw
-
-Cradily
-Level: 76
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Cradily @ Leftovers
+Level: 98
+Ability: Storm Drain
+Nature: Calm
 - Giga Drain
+- Recover
+- Toxic
 - Ancient Power
-- Ingrain
-- Confuse Ray
 
-Armaldo
-Level: 76
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Ancient Power
-- Aerial Ace
-- Slash
-
-Metagross @ Sitrus Berry
-Level: 78
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Armaldo @ Life Orb
+Level: 99
+Ability: Battle Armor
+Nature: Adamant
+- Stone Edge
+- X-Scissor
 - Earthquake
-- Psychic
+- Swords Dance
+
+Aggron @ Choice Band
+Level: 99
+Ability: Rock Head
+Nature: Adamant
+- Head Smash
+- Heavy Slam
+- Earthquake
+- Ice Punch
+
+Metagross @ Metagrossite
+Level: 100
+Ability: Clear Body
+Nature: Jolly
 - Meteor Mash
-- Shadow Ball
+- Zen Headbutt
+- Earthquake
+- Bullet Punch
 
 === TRAINER_ANABEL ===
 Name: ANABEL

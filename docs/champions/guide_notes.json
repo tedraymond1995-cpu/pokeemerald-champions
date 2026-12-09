@@ -4105,5 +4105,27 @@
    "TRAINER_JONATHAN"
   ],
   "notes": "FINAL BOSS. IDEA: Cynthia's legendary team at its strongest, and in this one battle she may Mega Evolve more than once. TRAP: Mega Garchomp and Mega Lucario both Mega Evolve; Spiritomb's Will-O-Wisp; Giratina's Shadow Force; Milotic's Competitive. Opens once all fifteen leaders are beaten. Reward: a choice of Dialga, Palkia, Giratina (level 90)."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Victory Road, at the Ever Grande end (after the Hall of Fame)",
+  "trainer": "Wally",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_WALLY_VR_2"
+  ],
+  "notes": "Post-game rematch. IDEA: Wally's grown-up team, all at 97-100. TRAP: Delcatty's Fake Out and Sucker Punch, Roserade's Focus Sash into Sleep Powder, Gallade's Sharpness Sacred Sword, and Mega Gardevoir last with Calm Mind."
+ },
+ {
+  "split": "18 - Champions' Hall",
+  "location": "Meteor Falls, Steven's cave (after the Hall of Fame)",
+  "trainer": "Steven",
+  "role": "Optional",
+  "battle": "Single",
+  "ids": [
+   "TRAINER_STEVEN"
+  ],
+  "notes": "Post-game challenge. IDEA: Steven's steel and fossil wall: Skarmory's Spikes and Claydol's screens, then hard hitters behind them. TRAP: Skarmory's Sturdy and Rocky Helmet, Aggron's Choice Band Head Smash, and Mega Metagross's Bullet Punch."
  }
 ]

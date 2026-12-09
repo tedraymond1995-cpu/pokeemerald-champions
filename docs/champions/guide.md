@@ -3291,6 +3291,28 @@ Rules that apply everywhere: trainer Pokémon have perfect IVs and no EVs, and a
   - **Lucario** @ Lucarionite, Lv 100, Justified, Timid: Aura Sphere, Flash Cannon, Nasty Plot, Vacuum Wave
   - **Garchomp** @ Garchompite, Lv 100, Rough Skin, Jolly: Swords Dance, Earthquake, Dragon Claw, Stone Edge
 
+**Wally**, Victory Road, at the Ever Grande end (after the Hall of Fame) (Optional)
+
+> Post-game rematch. IDEA: Wally's grown-up team, all at 97-100. TRAP: Delcatty's Fake Out and Sucker Punch, Roserade's Focus Sash into Sleep Powder, Gallade's Sharpness Sacred Sword, and Mega Gardevoir last with Calm Mind.
+
+  - **Altaria** @ Leftovers, Lv 98, Natural Cure, Jolly: Dragon Dance, Outrage, Earthquake, Roost
+  - **Delcatty** @ Life Orb, Lv 97, Wonder Skin, Jolly: Fake Out, Double-Edge, Sucker Punch, Wild Charge
+  - **Roserade** @ Focus Sash, Lv 98, Technician, Timid: Sleep Powder, Leaf Storm, Sludge Bomb, Spikes
+  - **Magnezone** @ Choice Specs, Lv 98, Analytic, Modest: Thunderbolt, Flash Cannon, Volt Switch, Body Press
+  - **Gallade** @ Life Orb, Lv 99, Sharpness, Jolly: Swords Dance, Sacred Sword, Psycho Cut, Leaf Blade
+  - **Gardevoir** @ Gardevoirite, Lv 100, Trace, Timid: Hyper Voice, Psychic, Focus Blast, Calm Mind
+
+**Steven**, Meteor Falls, Steven's cave (after the Hall of Fame) (Optional)
+
+> Post-game challenge. IDEA: Steven's steel and fossil wall: Skarmory's Spikes and Claydol's screens, then hard hitters behind them. TRAP: Skarmory's Sturdy and Rocky Helmet, Aggron's Choice Band Head Smash, and Mega Metagross's Bullet Punch.
+
+  - **Skarmory** @ Rocky Helmet, Lv 98, Sturdy, Impish: Spikes, Brave Bird, Roost, Whirlwind
+  - **Claydol** @ Light Clay, Lv 98, Levitate, Bold: Reflect, Light Screen, Stealth Rock, Earth Power
+  - **Cradily** @ Leftovers, Lv 98, Storm Drain, Calm: Giga Drain, Recover, Toxic, Ancient Power
+  - **Armaldo** @ Life Orb, Lv 99, Battle Armor, Adamant: Stone Edge, X-Scissor, Earthquake, Swords Dance
+  - **Aggron** @ Choice Band, Lv 99, Rock Head, Adamant: Head Smash, Heavy Slam, Earthquake, Ice Punch
+  - **Metagross** @ Metagrossite, Lv 100, Clear Body, Jolly: Meteor Mash, Zen Headbutt, Earthquake, Bullet Punch
+
 ## Item balls
 
 Every item ball in Hoenn, by map (x, y). There are no hidden items.
