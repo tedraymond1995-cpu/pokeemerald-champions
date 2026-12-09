@@ -138,3 +138,9 @@ u32 GetCurrentEVCap(void)
 
     return MAX_TOTAL_EVS;
 }
+
+// Pokémon Emerald Champions: lets scripts read the current level cap (Mega guards warn when they're over it)
+void ScriptGetLevelCap(void)
+{
+    gSpecialVar_Result = GetCurrentLevelCap();
+}

@@ -650,3 +650,4 @@ gSpecials::
 	def_special PcServices_GiveStatus @ Pokémon Emerald Champions
 	def_special Playtest_DefeatAllTrainers @ Pokémon Emerald Champions
 	def_special Playtest_SetMaxMoney @ Pokémon Emerald Champions
+	def_special ScriptGetLevelCap @ Pokémon Emerald Champions
